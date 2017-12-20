@@ -4,7 +4,7 @@
 また[himuro\_majika](https://github.com/himuro-majika)氏の[futaba auto reloader](https://github.com/himuro-majika/futaba_auto_reloader)ユーザースクリプトをこしあん向けに改変しています  
 自動更新をはじめ便利な機能が搭載されたユーザースクリプトです  
 ## こしあんアドオン改変版について
-こしあんを使っていて感じるちょっとした要望に向けた改変版です
+こしあんを使っていて感じるちょっとした要望に少しだけ対応した改変版です
 * スレをリロード時にページ下段のスレ消滅時刻を更新したい  
   → [KOSHIAN リロード拡張 改](https://github.com/akoya-tomo/koshian_reload_futaba_kai#koshian-%E3%83%AA%E3%83%AD%E3%83%BC%E3%83%89%E6%8B%A1%E5%BC%B5-%E6%94%B9)  
 * レスを引用するときに画像ファイル名やレスNo.も簡単に引用したい  
