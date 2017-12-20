@@ -2,6 +2,7 @@
 [ふたば☆ちゃんねる](https://www.2chan.net/)をFirefox Quantumで閲覧するのに便利な[Pachira氏のこしあんアドオン](https://addons.mozilla.org/ja/firefox/user/anonymous-a0bba9187b568f98732d22d51c5955a6/)  
 これらの便利なアドオンをちょっとだけ改変してみました  
 また[himuro\_majika](https://github.com/himuro-majika)氏の[futaba auto reloader](https://github.com/himuro-majika/futaba_auto_reloader)ユーザースクリプトをこしあん向けに改変しています  
+自動更新をはじめ便利な機能が搭載されたユーザースクリプトです  
 ## こしあんアドオン改変版について
 こしあんを使っていて感じるちょっとした要望に向けた改変版です
 * スレをリロード時にページ下段のスレ消滅時刻を更新したい  
@@ -13,7 +14,7 @@
 * imgのカタログ画像がポップアップしないときスレが消えたのか通信が悪いのかがわからない  
   → [KOSHIAN カタログの画像をポップアップで表示 改](https://github.com/akoya-tomo/koshian_image_popuper_kai#koshian-%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0%E3%81%AE%E7%94%BB%E5%83%8F%E3%82%92%E3%83%9D%E3%83%83%E3%83%97%E3%82%A2%E3%83%83%E3%83%97%E3%81%A7%E8%A1%A8%E7%A4%BA-%E6%94%B9)
 * Firefox起動時にピン留めタブなどが複数あるとなぜか勝手にタブが閉じてしまう  
-  → [move　to　an　already　opened　tab　kai](https://github.com/akoya-tomo/move_to_an_already_opened_tab_kai#move_to_an_already_opened_tab_kai)  
+  → [Move　to　an　already　opened　tab　kai](https://github.com/akoya-tomo/move_to_an_already_opened_tab_kai#move_to_an_already_opened_tab_kai)  
 * 「合間合間に」アドオンで消したカタログのスレが既読マークされて表示される  
   → [KOSHIAN Catalog Marker kai](https://github.com/akoya-tomo/koshian_catalog_marker_kai#koshian-catalog-marker-kai)  
 ## こしあん用ユーザースクリプトについて
