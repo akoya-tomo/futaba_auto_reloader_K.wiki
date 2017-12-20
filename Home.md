@@ -1,6 +1,7 @@
 ## こしあんアドオン改変版 と こしあん用ユーザースクリプト
 [ふたば☆ちゃんねる](https://www.2chan.net/)をFirefox Quantumで閲覧するのに便利な[Pachira氏のこしあんアドオンたち](https://addons.mozilla.org/ja/firefox/user/anonymous-a0bba9187b568f98732d22d51c5955a6/)  
-これらの便利なアドオンをちょっとだけ改変してみました
+これらの便利なアドオンをちょっとだけ改変してみました  
+また[himuro\_majika](https://github.com/himuro-majika)氏の[futaba auto reloader](https://github.com/himuro-majika/futaba_auto_reloader)ユーザースクリプトをこしあん向けに改変しています  
 ## こしあんアドオン改変版について
 以下のようなちょっとした要望に向けた改変版こしあんです
 * スレをリロード時にページ下段のスレ消滅時刻を更新したい  
@@ -9,11 +10,22 @@
   → [KOSHIAN 引用メニュー 改](https://github.com/akoya-tomo/koshian_quote_futaba_kai#koshian-%E5%BC%95%E7%94%A8%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC-%E6%94%B9)  
 * 塩のファイル名はリンク化したいけど引用符付きまでリンク化されると引用ポップアップ出来なくて邪魔  
   → [KOSHIAN 自動リンク生成 改](https://github.com/akoya-tomo/koshian_autolink_futaba_kai#koshian-%E8%87%AA%E5%8B%95%E3%83%AA%E3%83%B3%E3%82%AF%E7%94%9F%E6%88%90-%E6%94%B9)
-* imgのカタログ画像がポップアップしないときスレが落ちたのか通信が悪いのかがわからない  
+* imgのカタログ画像がポップアップしないときスレが消えたのか通信が悪いのかがわからない  
   → [KOSHIAN カタログの画像をポップアップで表示 改](https://github.com/akoya-tomo/koshian_image_popuper_kai#koshian-%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0%E3%81%AE%E7%94%BB%E5%83%8F%E3%82%92%E3%83%9D%E3%83%83%E3%83%97%E3%82%A2%E3%83%83%E3%83%97%E3%81%A7%E8%A1%A8%E7%A4%BA-%E6%94%B9)
 * 「move to an already opened tab」アドオンでFirefox起動時にピン留めタブなどが複数あると勝手にタブが閉じることがある  
   → [move　to　an　already　opened　tab　kai](https://github.com/akoya-tomo/move_to_an_already_opened_tab_kai#move_to_an_already_opened_tab_kai)  
-
+* 「合間合間に」アドオンで消したカタログのスレが既読マークされて表示されちゃう  
+  → [KOSHIAN Catalog Marker kai](https://github.com/akoya-tomo/koshian_catalog_marker_kai#koshian-catalog-marker-kai)  
+## こしあん用ユーザースクリプトについて
+以下のような要望に応える改変版ユーザースクリプトです
+* スレを自動更新したい  
+* スレを更新しながら自動でスクロールして見たい
+* 未読数をタブに表示したい  
+* スレが消えたことをタブに表示したい
+* 新着があるときに通知してほしい
+* レスフォームのコメントをクリアするボタンがほしい
+* そうだねのついたレスを強調してほしい
+  → [futaba auto reloader K](https://greasyfork.org/ja/scripts/36235-futaba-auto-reloader-k)  
 
 
 
