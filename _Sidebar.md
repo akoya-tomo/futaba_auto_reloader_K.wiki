@@ -1,2 +1,3 @@
 * [Home](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki/)
-* [サイドバーを編集](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki/_Sidebar/_edit)
+* [こしあんアドオン改変版について](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#%E3%81%93%E3%81%97%E3%81%82%E3%82%93%E3%82%A2%E3%83%89%E3%82%AA%E3%83%B3%E6%94%B9%E5%A4%89%E7%89%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+* [こしあん用ユーザースクリプトについて](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#%E3%81%93%E3%81%97%E3%81%82%E3%82%93%E7%94%A8%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
