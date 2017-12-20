@@ -17,7 +17,7 @@
 * 「合間合間に」アドオンで消したカタログのスレが既読マークされて表示される  
   → [KOSHIAN Catalog Marker kai](https://github.com/akoya-tomo/koshian_catalog_marker_kai#koshian-catalog-marker-kai)  
 ## こしあん用ユーザースクリプトについて
-以下のような要望に応えるこしあん用の改変版ユーザースクリプトです
+以下のような要望に応えるこしあん用に改変したユーザースクリプトです
 * スレを自動更新したい  
 * スレを更新しながら自動スクロールで見たい
 * 未読数をタブに表示したい  
