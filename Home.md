@@ -12,7 +12,8 @@
 * imgのカタログ画像がポップアップしないときスレが落ちたのか通信が悪いのかがわからない  
   → [KOSHIAN カタログの画像をポップアップで表示 改](https://github.com/akoya-tomo/koshian_image_popuper_kai#koshian-%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0%E3%81%AE%E7%94%BB%E5%83%8F%E3%82%92%E3%83%9D%E3%83%83%E3%83%97%E3%82%A2%E3%83%83%E3%83%97%E3%81%A7%E8%A1%A8%E7%A4%BA-%E6%94%B9)
 * 「move to an already opened tab」アドオンでFirefox起動時にピン留めタブなどが複数あると勝手にタブが閉じることがある  
-  → [KOSHIAN リロード拡張 改](https://github.com/akoya-tomo/koshian_reload_futaba_kai#koshian-%E3%83%AA%E3%83%AD%E3%83%BC%E3%83%89%E6%8B%A1%E5%BC%B5-%E6%94%B9)  
+  → [move　to　an　already　opened　tab　kai](https://github.com/akoya-tomo/move_to_an_already_opened_tab_kai#move_to_an_already_opened_tab_kai)  
+
 
 
 
