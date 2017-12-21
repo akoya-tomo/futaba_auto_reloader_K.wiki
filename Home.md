@@ -2,7 +2,7 @@
 ふたば☆ちゃんねるをFirefox Quantumで閲覧するのに便利な[Pachira氏のこしあんアドオン](https://addons.mozilla.org/ja/firefox/user/anonymous-a0bba9187b568f98732d22d51c5955a6/)。  
 これらの便利なアドオンをちょっとだけ改変してみました。  
 また[himuro\_majika](https://github.com/himuro-majika)氏の[futaba auto reloader](https://github.com/himuro-majika/futaba_auto_reloader)ユーザースクリプトをこしあん向けに改変しました。  
-自動更新をはじめ便利な機能が搭載されたユーザースクリプトです。  
+スレの自動更新をはじめ便利な機能が搭載されたユーザースクリプトです。  
 ## こしあんアドオン改変版について
 こしあんを使っていると感じるちょっとした要望に少しだけ対応した改変版です。
 * スレをリロード時にページ下段のスレ消滅時刻を更新したい  
