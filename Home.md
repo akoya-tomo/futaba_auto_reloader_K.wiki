@@ -1,10 +1,10 @@
 ## こしあんアドオン改変版 と こしあん用ユーザースクリプト
-ふたば☆ちゃんねるをFirefox Quantumで閲覧するのに便利な[Pachira氏のこしあんアドオン](https://addons.mozilla.org/ja/firefox/user/anonymous-a0bba9187b568f98732d22d51c5955a6/)  
-これらの便利なアドオンをちょっとだけ改変してみました  
-また[himuro\_majika](https://github.com/himuro-majika)氏の[futaba auto reloader](https://github.com/himuro-majika/futaba_auto_reloader)ユーザースクリプトをこしあん向けに改変しました  
-自動更新をはじめ便利な機能が搭載されたユーザースクリプトです  
+ふたば☆ちゃんねるをFirefox Quantumで閲覧するのに便利な[Pachira氏のこしあんアドオン](https://addons.mozilla.org/ja/firefox/user/anonymous-a0bba9187b568f98732d22d51c5955a6/)。  
+これらの便利なアドオンをちょっとだけ改変してみました。  
+また[himuro\_majika](https://github.com/himuro-majika)氏の[futaba auto reloader](https://github.com/himuro-majika/futaba_auto_reloader)ユーザースクリプトをこしあん向けに改変しました。  
+自動更新をはじめ便利な機能が搭載されたユーザースクリプトです。  
 ## こしあんアドオン改変版について
-こしあんを使っていると感じるちょっとした要望に少しだけ対応した改変版です
+こしあんを使っていると感じるちょっとした要望に少しだけ対応した改変版です。
 * スレをリロード時にページ下段のスレ消滅時刻を更新したい  
   → [KOSHIAN リロード拡張 改](https://github.com/akoya-tomo/koshian_reload_futaba_kai#koshian-%E3%83%AA%E3%83%AD%E3%83%BC%E3%83%89%E6%8B%A1%E5%BC%B5-%E6%94%B9)  
 * レスを引用するときに画像ファイル名やレスNo.も簡単に引用したい  
@@ -18,7 +18,7 @@
 * 「合間合間に」アドオンで消したカタログのスレが既読マークされて表示される  
   → [KOSHIAN Catalog Marker kai](https://github.com/akoya-tomo/koshian_catalog_marker_kai#koshian-catalog-marker-kai)  
 ## こしあん用ユーザースクリプトについて
-以下のような要望に応えるhimuro\_majika氏のfutaba auto reloaderユーザースクリプトをこしあん用に改変しました  
+以下のような要望に応えるhimuro\_majika氏のfutaba auto reloaderユーザースクリプトをこしあん用に改変しました。  
 * スレを自動更新したい  
 * スレを更新しながら自動スクロールで見たい
 * 未読数をタブに表示したい  
