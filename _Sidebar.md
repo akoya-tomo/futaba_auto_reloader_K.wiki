@@ -8,7 +8,7 @@
   - [KOSHIAN 自動リンク生成 改 v1.0.1](https://github.com/akoya-tomo/koshian_autolink_futaba_kai)  
 * 2017/12/17  
   - [KOSHIAN Catalog Marker kai v1.0.0](https://github.com/akoya-tomo/koshian_catalog_marker_kai)  
-  - KOSHIAN カタログの画像をポップアップで表示 改 v1.0.1  
+  - [KOSHIAN カタログの画像をポップアップで表示 改 v1.0.1](https://github.com/akoya-tomo/koshian_image_popuper_kai)  
 * 2017/12/16  
   - [futaba auto reloader K v1.7.1rev2](https://github.com/akoya-tomo/futaba_auto_reloader_K)  
   - [KOSHIAN リロード拡張 改 v1.0.0](https://github.com/akoya-tomo/koshian_reload_futaba_kai)  
