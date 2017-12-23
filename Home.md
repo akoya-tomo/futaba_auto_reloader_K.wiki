@@ -9,16 +9,15 @@
   → [KOSHIAN リロード拡張 改](https://github.com/akoya-tomo/koshian_reload_futaba_kai#koshian-%E3%83%AA%E3%83%AD%E3%83%BC%E3%83%89%E6%8B%A1%E5%BC%B5-%E6%94%B9)  
 * レスを引用するときに画像ファイル名やレスNo.も簡単に引用したい  
   → [KOSHIAN 引用メニュー 改](https://github.com/akoya-tomo/koshian_quote_futaba_kai#koshian-%E5%BC%95%E7%94%A8%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC-%E6%94%B9)  
-* カタログで既読スレをピックアップしたい  
-  → [KOSHIAN Catalog Marker kai](https://github.com/akoya-tomo/koshian_catalog_marker_kai#koshian-catalog-marker-kai)（要[futaba thread highlighter K](https://github.com/akoya-tomo/futaba_thread_highlighter_K#futaba-thread-highlighter-k)）  
+* カタログで既読スレをピックアップしたい（要[futaba thread highlighter K](https://github.com/akoya-tomo/futaba_thread_highlighter_K#futaba-thread-highlighter-k)）  
+* 「合間合間に」アドオンでカタログのスレを消したのに既読マークが付いて表示されてしまう  
+  → [KOSHIAN Catalog Marker kai](https://github.com/akoya-tomo/koshian_catalog_marker_kai#koshian-catalog-marker-kai)  
 * 塩のファイル名はリンク化したいけど引用符付きがリンク化されると引用ポップアップ出来なくて邪魔  
   → [KOSHIAN 自動リンク生成 改](https://github.com/akoya-tomo/koshian_autolink_futaba_kai#koshian-%E8%87%AA%E5%8B%95%E3%83%AA%E3%83%B3%E3%82%AF%E7%94%9F%E6%88%90-%E6%94%B9)
 * imgのカタログ画像がポップアップしないときスレが消えたのか反応が遅いのかがわからない  
   → [KOSHIAN カタログの画像をポップアップで表示 改](https://github.com/akoya-tomo/koshian_image_popuper_kai#koshian-%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0%E3%81%AE%E7%94%BB%E5%83%8F%E3%82%92%E3%83%9D%E3%83%83%E3%83%97%E3%82%A2%E3%83%83%E3%83%97%E3%81%A7%E8%A1%A8%E7%A4%BA-%E6%94%B9)
 * Firefox起動時にピン留めタブなどが複数あるとなぜか勝手にタブが閉じてしまう  
   → [Move　to　an　already　opened　tab　kai](https://github.com/akoya-tomo/move_to_an_already_opened_tab_kai#move_to_an_already_opened_tab_kai)  
-* 「合間合間に」アドオンでカタログのスレを消したのに既読マークが付いて表示されてしまう  
-  → [KOSHIAN Catalog Marker kai](https://github.com/akoya-tomo/koshian_catalog_marker_kai#koshian-catalog-marker-kai)  
 ## こしあん用ふたば支援ユーザースクリプトについて
 以下のような要望に応えるhimuro\_majika氏のふたば支援ユーザースクリプトをこしあん用に改変しました。  
 * スレを自動更新したい  
@@ -32,4 +31,4 @@
 * スレ本文を検索してカタログでスレッド監視したい  
 * 既読スレをピックアップしたい（要[KOSHIAN Catalog Marker kai](https://github.com/akoya-tomo/koshian_catalog_marker_kai#koshian-catalog-marker-kai)）  
 * カタログのタブに板名を表示させたい  
-  → [futaba auto reloader K](https://greasyfork.org/ja/scripts/36235-futaba-auto-reloader-k) \(GreasyFork\)  
+  → [futaba thread highlighter K](https://greasyfork.org/ja/scripts/36639-futaba-thread-highlighter-k) \(GreasyFork\)  
