@@ -27,8 +27,9 @@
 * 新着レスがあるときに通知してほしい
 * レスフォームのコメントをクリアするボタンがほしい
 * そうだねのついたレスを強調してほしい  
+* （追加機能）スレのタブに板名を表示させたい  
   → [futaba auto reloader K](https://greasyfork.org/ja/scripts/36235-futaba-auto-reloader-k) \(GreasyFork\)  
 * スレ本文を検索してカタログでスレッド監視したい  
-* 既読スレをピックアップしたい（要[KOSHIAN Catalog Marker kai](https://github.com/akoya-tomo/koshian_catalog_marker_kai#koshian-catalog-marker-kai)）  
-* カタログのタブに板名を表示させたい  
+* （追加機能）既読スレをピックアップしたい（要[KOSHIAN Catalog Marker kai](https://github.com/akoya-tomo/koshian_catalog_marker_kai#koshian-catalog-marker-kai)）  
+* （追加機能）カタログのタブに板名を表示させたい  
   → [futaba thread highlighter K](https://greasyfork.org/ja/scripts/36639-futaba-thread-highlighter-k) \(GreasyFork\)  
