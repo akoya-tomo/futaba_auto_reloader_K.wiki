@@ -1,14 +1,16 @@
 ## ふたばツール
 ふたば☆ちゃんねるをFirefox Quantumで閲覧するのに便利な[Pachira氏のこしあんアドオン](https://addons.mozilla.org/ja/firefox/user/anonymous-a0bba9187b568f98732d22d51c5955a6/)。  
 これらの便利なアドオンをちょっとだけ改変してみました。  
-また[himuro\_majika](https://github.com/himuro-majika)氏の[futaba auto reloader](https://github.com/himuro-majika/futaba_auto_reloader)ユーザースクリプトをこしあん向けに改変しました。  
-スレの自動更新をはじめ便利な機能が搭載されたユーザースクリプトです。  
+また[himuro\_majika](https://github.com/himuro-majika)氏の[ふたば支援ユーザースクリプト](https://greasyfork.org/ja/scripts?set=2445)をこしあん向けに改変しました。  
+スレの自動更新やカタログでのスレ本文監視など便利な機能が搭載されたユーザースクリプトです。  
 ## こしあんアドオン改変版について
 こしあんを使っていると感じるちょっとした要望に少しだけ対応した改変版です。
 * スレをリロード時にページ下段のスレ消滅時刻を更新したい  
   → [KOSHIAN リロード拡張 改](https://github.com/akoya-tomo/koshian_reload_futaba_kai#koshian-%E3%83%AA%E3%83%AD%E3%83%BC%E3%83%89%E6%8B%A1%E5%BC%B5-%E6%94%B9)  
 * レスを引用するときに画像ファイル名やレスNo.も簡単に引用したい  
   → [KOSHIAN 引用メニュー 改](https://github.com/akoya-tomo/koshian_quote_futaba_kai#koshian-%E5%BC%95%E7%94%A8%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC-%E6%94%B9)  
+* カタログで既読スレをピックアップしたい  
+  → [KOSHIAN Catalog Marker kai](https://github.com/akoya-tomo/koshian_catalog_marker_kai#koshian-catalog-marker-kai)（要[futaba thread highlighter K](https://github.com/akoya-tomo/futaba_thread_highlighter_K#futaba-thread-highlighter-k)）  
 * 塩のファイル名はリンク化したいけど引用符付きがリンク化されると引用ポップアップ出来なくて邪魔  
   → [KOSHIAN 自動リンク生成 改](https://github.com/akoya-tomo/koshian_autolink_futaba_kai#koshian-%E8%87%AA%E5%8B%95%E3%83%AA%E3%83%B3%E3%82%AF%E7%94%9F%E6%88%90-%E6%94%B9)
 * imgのカタログ画像がポップアップしないときスレが消えたのか反応が遅いのかがわからない  
@@ -17,8 +19,8 @@
   → [Move　to　an　already　opened　tab　kai](https://github.com/akoya-tomo/move_to_an_already_opened_tab_kai#move_to_an_already_opened_tab_kai)  
 * 「合間合間に」アドオンでカタログのスレを消したのに既読マークが付いて表示されてしまう  
   → [KOSHIAN Catalog Marker kai](https://github.com/akoya-tomo/koshian_catalog_marker_kai#koshian-catalog-marker-kai)  
-## こしあん用ユーザースクリプトについて
-以下のような要望に応えるhimuro\_majika氏のfutaba auto reloaderユーザースクリプトをこしあん用に改変しました。  
+## こしあん用ふたば支援ユーザースクリプトについて
+以下のような要望に応えるhimuro\_majika氏のふたば支援ユーザースクリプトをこしあん用に改変しました。  
 * スレを自動更新したい  
 * スレを更新しながら自動スクロールで見たい
 * 未読数をタブに表示したい  
@@ -27,6 +29,7 @@
 * レスフォームのコメントをクリアするボタンがほしい
 * そうだねのついたレスを強調してほしい  
   → [futaba auto reloader K](https://greasyfork.org/ja/scripts/36235-futaba-auto-reloader-k) \(GreasyFork\)  
-
-
-
+* スレ本文を検索してカタログでスレッド監視したい  
+* 既読スレをピックアップしたい（要[KOSHIAN Catalog Marker kai](https://github.com/akoya-tomo/koshian_catalog_marker_kai#koshian-catalog-marker-kai)）  
+* カタログのタブに板名を表示させたい  
+  → [futaba auto reloader K](https://greasyfork.org/ja/scripts/36235-futaba-auto-reloader-k) \(GreasyFork\)  
