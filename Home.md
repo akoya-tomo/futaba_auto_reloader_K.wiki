@@ -1,4 +1,4 @@
-## ふたばツール
+## ふたば支援ツール
 ふたば☆ちゃんねるをFirefox Quantumで閲覧するのに便利な[Pachira氏のこしあんアドオン](https://addons.mozilla.org/ja/firefox/user/anonymous-a0bba9187b568f98732d22d51c5955a6/)。  
 これらの便利なアドオンをちょっとだけ改変してみました。  
 また[himuro\_majika](https://github.com/himuro-majika)氏の[ふたば支援ユーザースクリプト](https://greasyfork.org/ja/scripts?set=2445)をこしあん向けに改変しました。  
@@ -31,5 +31,5 @@
   → [futaba auto reloader K](https://greasyfork.org/ja/scripts/36235-futaba-auto-reloader-k) \(GreasyFork\)  
 * スレ本文を検索してカタログでスレッド監視したい  
 * （追加機能）既読スレをピックアップしたい（要[KOSHIAN Catalog Marker kai](https://github.com/akoya-tomo/koshian_catalog_marker_kai#koshian-catalog-marker-kai)）  
-* （追加機能）カタログのタブに板名を表示させたい  
+* （追加機能）カタログのタブに板名やソート名（新順・古順etc）を表示させたい  
   → [futaba thread highlighter K](https://greasyfork.org/ja/scripts/36639-futaba-thread-highlighter-k) \(GreasyFork\)  
