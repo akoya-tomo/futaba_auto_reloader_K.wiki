@@ -4,6 +4,7 @@
 ## 更新履歴
 2017/12/23  
 * [KOSHIAN Catalog Marker kai v1.1.0](https://github.com/akoya-tomo/koshian_catalog_marker_kai)  
+* [futaba thread highlighter K v1.6.6rev1](https://github.com/akoya-tomo/futaba_thread_highlighter_K)  
 
 2017/12/20  
 * [KOSHIAN 引用メニュー 改 v1.0.0](https://github.com/akoya-tomo/koshian_quote_futaba_kai)  
