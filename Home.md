@@ -3,8 +3,8 @@
 これらの便利なアドオンをちょっとだけ改変してみました。  
 また[himuro\_majika](https://github.com/himuro-majika)氏の[ふたば支援ユーザースクリプト](https://greasyfork.org/ja/scripts?set=2445)をこしあん向けに改変しました。  
 スレの自動更新やカタログでのスレ本文監視など便利な機能が搭載されたユーザースクリプトです。  
-## こしあんアドオン改変版について
-こしあんを使っていると感じるちょっとした要望に少しだけ対応した改変版です。
+## こしあんアドオン派生版について
+こしあんを使っていると感じるちょっとした要望に少しだけ対応した派生版です。
 * スレをリロード時にページ下段のスレ消滅時刻を更新したい  
   → [KOSHIAN リロード拡張 改](https://github.com/akoya-tomo/koshian_reload_futaba_kai#koshian-%E3%83%AA%E3%83%AD%E3%83%BC%E3%83%89%E6%8B%A1%E5%BC%B5-%E6%94%B9)  
 * レスを引用するときに画像ファイル名やレスNo.も簡単に引用したい  
@@ -20,6 +20,7 @@
   → [Move　to　an　already　opened　tab　kai](https://github.com/akoya-tomo/move_to_an_already_opened_tab_kai#move_to_an_already_opened_tab_kai)  
 ## こしあん用ふたば支援ユーザースクリプトについて
 以下のような要望に応えるhimuro\_majika氏のふたば支援ユーザースクリプトをこしあん用に改変しました。  
+また自作のふたば支援の小物のユーザースクリプトもあります。  
 * スレを自動更新したい  
 * スレを更新しながら自動スクロールで見たい
 * 未読数をタブに表示したい  
@@ -33,3 +34,6 @@
 * （追加機能）既読スレをピックアップしたい（要[KOSHIAN Catalog Marker kai](https://github.com/akoya-tomo/koshian_catalog_marker_kai#koshian-catalog-marker-kai)）  
 * （追加機能）カタログのタブに板名やソート名（新順・古順etc）を表示させたい  
   → [futaba thread highlighter K](https://greasyfork.org/ja/scripts/36639-futaba-thread-highlighter-k) \(GreasyFork\)  
+* 返信フォームの添付ファイルをプレビューしたい  
+* 返信フォームの添付ファイルをクリアしたい  
+  → [futaba form image previewer](https://greasyfork.org/ja/scripts/36659-futaba-form-image-previewer) \(GreasyFork\)  
