@@ -36,4 +36,5 @@
   → [futaba thread highlighter K](https://greasyfork.org/ja/scripts/36639-futaba-thread-highlighter-k) \(GreasyFork\)  
 * 返信フォームの添付ファイルをプレビューしたい  
 * 返信フォームの添付ファイルをクリアしたい  
+* 返信フォームにドラッグ＆ドロップでファイルを添付したい  
   → [futaba form image previewer](https://greasyfork.org/ja/scripts/36659-futaba-form-image-previewer) \(GreasyFork\)  
