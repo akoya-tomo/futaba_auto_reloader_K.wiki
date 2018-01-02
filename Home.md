@@ -33,7 +33,8 @@
 * （追加機能）スレのタブに板名を表示させたい  
   → [futaba auto reloader K](https://greasyfork.org/ja/scripts/36235-futaba-auto-reloader-k) \(GreasyFork\)  
 * スレ本文を検索してカタログでスレッド監視したい  
-* （追加機能）既読スレをピックアップしたい（~~要KOSHIAN Catalog Marker kai~~ 既読スレマークできるふたばアドオンで利用できます）  
+* （追加機能）既読スレをピックアップしたい  
+  （~~要KOSHIAN Catalog Marker kai~~ 既読スレマークできるふたばアドオンで利用できます）  
 * （追加機能）カタログのタブに板名やソート名（新順・古順etc）を表示させたい  
   → [futaba thread highlighter K](https://greasyfork.org/ja/scripts/36639-futaba-thread-highlighter-k) \(GreasyFork\)  
 * 返信フォームの添付ファイルをプレビューしたい  
