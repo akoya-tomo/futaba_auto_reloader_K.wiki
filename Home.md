@@ -42,3 +42,5 @@
 * 返信フォームの添付ファイルをクリアしたい  
 * 返信フォームにドラッグ＆ドロップでファイルを添付したい  
   → [futaba form image previewer](https://greasyfork.org/ja/scripts/36659-futaba-form-image-previewer) \(GreasyFork\)  
+* スレとカタログをダブルクリックで移動したい  
+  → [futaba move to catalog](https://greasyfork.org/ja/scripts/36988-futaba-move-to-catalog) \(GreasyFork\)  
