@@ -3,6 +3,7 @@
 * [ふたば支援ユーザースクリプトについて](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#%E3%81%B5%E3%81%9F%E3%81%B0%E6%94%AF%E6%8F%B4%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 ## 更新履歴
 2018/01/04  
+* [futaba new res counter v1.0.0](https://github.com/akoya-tomo/futaba_new_res_counter)  
 * [futaba move to catalog v1.0.1](https://github.com/akoya-tomo/futaba_move_to_catalog)  
 
 2018/01/02  
