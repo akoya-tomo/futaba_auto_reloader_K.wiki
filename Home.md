@@ -1,8 +1,8 @@
 ## ふたば支援ツール
 ふたば☆ちゃんねるをFirefox Quantumで閲覧するのに便利な[Pachira氏のこしあんアドオン](https://addons.mozilla.org/ja/firefox/user/anonymous-a0bba9187b568f98732d22d51c5955a6/)。  
 これらの便利なアドオンをちょっとだけ改変してみました。  
-また[himuro\_majika](https://github.com/himuro-majika)氏の[ふたば支援ユーザースクリプト](https://greasyfork.org/ja/scripts?set=2445)をこしあん向けとか機能追加の改変をしました。  
-スレの自動更新やカタログでのスレ本文監視など便利な機能が搭載されたユーザースクリプトです。  
+また[himuro\_majika](https://github.com/himuro-majika)氏の[ふたば支援ユーザースクリプト](https://greasyfork.org/ja/scripts?set=2445)の改変版や自作のユーザースクリプトの小物もあります。  
+ふたば支援ユーザースクリプトはスレの自動更新やカタログでのスレ本文監視など便利な機能が搭載されています。  
 ## こしあんアドオン派生版について
 こしあんを使っていると感じるちょっとした要望に少しだけ対応した派生版です。
 * スレをリロード時にページ下段のスレ消滅時刻を更新したい  
@@ -44,3 +44,5 @@
   → [futaba form image previewer](https://greasyfork.org/ja/scripts/36659-futaba-form-image-previewer) \(GreasyFork\)  
 * スレとカタログをダブルクリックで移動したい  
   → [futaba move to catalog](https://greasyfork.org/ja/scripts/36988-futaba-move-to-catalog) \(GreasyFork\)  
+* ふたクロでタブに新着レス数やスレ消滅を表示したい  
+  → [futaba new res counter](https://greasyfork.org/ja/scripts/37021-futaba-new-res-counter) \(GreasyFork\)  
