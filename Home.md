@@ -21,8 +21,8 @@
   → [~~Move　to　an　already　opened　tab　kai~~](https://github.com/akoya-tomo/move_to_an_already_opened_tab_kai#move_to_an_already_opened_tab_kai)  
     より高機能な[Duplicate Tabs Closer](https://addons.mozilla.org/ja/firefox/addon/duplicate-tabs-closer/)がおすすめです。  
 ## ふたば支援ユーザースクリプトについて
-以下のような要望に応えるhimuro\_majika氏の[futaba auto reloader](https://github.com/himuro-majika/futaba_auto_reloader)をこしあん用に改変しました。  
-同じくhimuro\_majika氏の[futaba thread highlighter](https://github.com/himuro-majika/futaba_thread_highlighter)には新機能を追加しました。こちらはこしあん以外のふたばアドオンにも対応しています。  
+スレの自動更新ができるhimuro\_majika氏の[futaba auto reloader](https://github.com/himuro-majika/futaba_auto_reloader)をこしあん用に改変しました。  
+検索キーワードでスレをピックアップできるhimuro\_majika氏の[futaba thread highlighter](https://github.com/himuro-majika/futaba_thread_highlighter)に既読スレピックアップ機能を追加しました。こちらはこしあん以外のふたばアドオンにも対応しています。  
 また自作のふたば支援の小物のユーザースクリプトもあります。  
 * スレを自動更新したい  
 * スレを更新しながら自動スクロールで見たい
