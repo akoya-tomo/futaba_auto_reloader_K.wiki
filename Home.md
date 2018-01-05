@@ -6,6 +6,7 @@
 ## こしあんアドオン派生版について
 こしあんを使っていると感じるちょっとした要望に少しだけ対応した派生版です。
 * スレをリロード時にページ下段のスレ消滅時刻を更新したい  
+* リロード時にスレが消えていたら2chinへのリンクを表示したい  
   → [KOSHIAN リロード拡張 改](https://github.com/akoya-tomo/koshian_reload_futaba_kai#koshian-%E3%83%AA%E3%83%AD%E3%83%BC%E3%83%89%E6%8B%A1%E5%BC%B5-%E6%94%B9)  
 * レスを引用するときに画像ファイル名やレスNo.も簡単に引用したい  
   → [KOSHIAN 引用メニュー 改](https://github.com/akoya-tomo/koshian_quote_futaba_kai#koshian-%E5%BC%95%E7%94%A8%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC-%E6%94%B9)  
