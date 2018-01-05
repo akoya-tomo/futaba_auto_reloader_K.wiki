@@ -11,7 +11,7 @@
 * レスを引用するときに画像ファイル名やレスNo.も簡単に引用したい  
   → [**KOSHIAN 引用メニュー 改**](https://github.com/akoya-tomo/koshian_quote_futaba_kai#koshian-%E5%BC%95%E7%94%A8%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC-%E6%94%B9)  
 * ~~カタログで既読スレをピックアップしたい（要futaba thread highlighter K~~）  
-  （futaba thread highlighter K rev5から他のふたばアドオンに対応しました）    
+  （futaba thread highlighter K rev5から他のふたばアドオンにも対応しました）    
 * 「合間合間に」アドオンでカタログのスレを消したのに既読マークが付いて表示されてしまう  
   → [**KOSHIAN Catalog Marker kai**](https://github.com/akoya-tomo/koshian_catalog_marker_kai#koshian-catalog-marker-kai)  
 * 塩のファイル名はリンク化したいけど引用符付きがリンク化されると引用ポップアップ出来なくて邪魔  
