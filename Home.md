@@ -3,7 +3,7 @@
 これらの便利なアドオンをちょっとだけ改変してみました。  
 また[himuro\_majika](https://github.com/himuro-majika)氏の[ふたば支援ユーザースクリプト](https://greasyfork.org/ja/scripts?set=2445)の改変版や自作のユーザースクリプトの小物もあります。  
 ふたば支援ユーザースクリプトはスレの自動更新やカタログでのスレ本文監視など便利な機能が搭載されています。  
-## こしあんアドオン改変版について
+## <a name="section1">こしあんアドオン改変版について
 こしあんを使っていると感じるちょっとした要望に少しだけ対応した改変版です。
 * スレをリロード時にページ下段のスレ消滅時刻を更新したい  
 * リロード時にスレが消えていたら2chinへのリンクを表示したい  
@@ -21,7 +21,7 @@
 * Firefox起動時にピン留めタブなどが複数あるとなぜか勝手にタブが閉じてしまう  
   → [~~Move　to　an　already　opened　tab　kai~~](https://github.com/akoya-tomo/move_to_an_already_opened_tab_kai#move_to_an_already_opened_tab_kai)  
     より高機能な[Duplicate Tabs Closer](https://addons.mozilla.org/ja/firefox/addon/duplicate-tabs-closer/)がおすすめです。  
-## ふたば支援ユーザースクリプトについて
+## <a name="section2">ふたば支援ユーザースクリプトについて
 スレの自動更新ができるhimuro\_majika氏の[futaba auto reloader](https://github.com/himuro-majika/futaba_auto_reloader)をこしあん用に改変しました。  
 検索キーワードでスレをピックアップできるhimuro\_majika氏の[futaba thread highlighter](https://github.com/himuro-majika/futaba_thread_highlighter)に既読スレピックアップ機能を追加しました。こちらはこしあん以外のふたばアドオンにも対応しています。  
 また自作のふたば支援の小物のユーザースクリプトもあります。  
