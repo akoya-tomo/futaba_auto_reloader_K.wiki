@@ -29,7 +29,6 @@
 
 2017/12/16  
 * [futaba auto reloader K v1.7.1rev2](https://github.com/akoya-tomo/futaba_auto_reloader_K/)  
-* [KOSHIAN リロード拡張 改 v1.0.0](https://github.com/akoya-tomo/koshian_reload_futaba_kai/)  
 
 2017/12/15
 * [Move to an already opened tab kai v1.0.0](https://github.com/akoya-tomo/move_to_an_already_opened_tab_kai/)
