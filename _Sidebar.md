@@ -2,8 +2,8 @@
 * [こしあんアドオン改変版について](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#section1)
 * [ふたば支援ユーザースクリプトについて](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#section2)
 ## 更新履歴
-2018/01/05  
-* [KOSHIAN リロード拡張 改 v1.1.0](https://github.com/akoya-tomo/koshian_reload_futaba_kai/)  
+2018/01/08  
+* [KOSHIAN リロード拡張 改 v1.2.0](https://github.com/akoya-tomo/koshian_reload_futaba_kai/)  
 
 2018/01/04  
 * [futaba new res counter v1.0.0](https://github.com/akoya-tomo/futaba_new_res_counter/)  
