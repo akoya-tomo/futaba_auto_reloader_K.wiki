@@ -2,6 +2,9 @@
 * [こしあんアドオン改変版について](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#section1)
 * [ふたば支援ユーザースクリプトについて](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#section2)
 ## 更新履歴
+2018/01/11  
+* [KOSHIAN 引用をポップアップで表示 改 v1.0.0](https://github.com/akoya-tomo/koshian_popup_quote_kai/)  
+
 2018/01/08  
 * [KOSHIAN リロード拡張 改 v1.2.0](https://github.com/akoya-tomo/koshian_reload_futaba_kai/)  
 
