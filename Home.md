@@ -1,7 +1,8 @@
 ## ふたば支援ツール
 ふたば☆ちゃんねるをFirefox Quantumで閲覧するのに便利な[Pachira氏のこしあんアドオン](https://addons.mozilla.org/ja/firefox/user/anonymous-a0bba9187b568f98732d22d51c5955a6/)。  
 これらの便利なアドオンをちょっとだけ改変してみました。  
-また[himuro\_majika](https://github.com/himuro-majika)氏の[ふたば支援ユーザースクリプト](https://greasyfork.org/ja/scripts?set=2445)の改変版や自作の小物のユーザースクリプトもあります。ふたば支援ユーザースクリプトにはスレの自動更新やカタログでのスレ本文監視など便利な機能があります。  
+また[himuro\_majika](https://github.com/himuro-majika)氏の[ふたば支援ユーザースクリプト](https://greasyfork.org/ja/scripts?set=2445)の改変版や自作の小物のユーザースクリプトもあります。  
+スレの自動更新やカタログでのスレ本文監視などの便利な機能が追加できます。  
 ## <a name="section1">こしあんアドオン改変版について
 こしあんを使っていて感じるちょっとした要望に少しだけ対応した改変版です。
 * スレをリロード時にページ下段のスレ消滅時刻を更新したい  
