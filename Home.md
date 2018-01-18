@@ -50,3 +50,5 @@
   → [**futaba move to catalog**](https://greasyfork.org/ja/scripts/36988-futaba-move-to-catalog) \(GreasyFork\)<BR><BR>
 * ふたクロでタブに新着レス数やスレ消滅を表示したい  
   → [**futaba new res counter**](https://greasyfork.org/ja/scripts/37021-futaba-new-res-counter) \(GreasyFork\)<BR><BR>
+* カタログでNGワードのスレを非表示にしたい  
+  → [**futaba catalog NG**](https://greasyfork.org/ja/scripts/37565-futaba-catalog-ng) \(GreasyFork\)<BR><BR>
