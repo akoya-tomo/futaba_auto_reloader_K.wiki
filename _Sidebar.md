@@ -3,7 +3,7 @@
 * [ふたば支援ユーザースクリプトについて](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#section2)
 ## 更新履歴
 2018/01/18  
-* [futaba catalog NG v1.0.0](https://github.com/akoya-tomo/futaba_catalog_NG/)  
+* [futaba catalog NG v1.0.1](https://github.com/akoya-tomo/futaba_catalog_NG/)  
 
 2018/01/11  
 * [KOSHIAN 引用をポップアップで表示 改 v1.0.0](https://github.com/akoya-tomo/koshian_popup_quote_kai/)  
