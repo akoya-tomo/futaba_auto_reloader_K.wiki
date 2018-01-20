@@ -44,7 +44,7 @@
   → [**futaba thread highlighter K**](https://greasyfork.org/ja/scripts/36639-futaba-thread-highlighter-k) \(GreasyFork\)<BR><BR>
 * 返信フォームの添付ファイルをプレビューしたい  
 * 返信フォームの添付ファイルをクリアしたい  
-* 返信フォームにドラッグ＆ドロップでファイルを添付したい  
+* 返信フォームの添付ファイルのドロップエリアを拡大したい  
   → [**futaba form image previewer**](https://greasyfork.org/ja/scripts/36659-futaba-form-image-previewer) \(GreasyFork\)<BR><BR>
 * スレとカタログをダブルクリックで移動したい  
   → [**futaba move to catalog**](https://greasyfork.org/ja/scripts/36988-futaba-move-to-catalog) \(GreasyFork\)<BR><BR>
