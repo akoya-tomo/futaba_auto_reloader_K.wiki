@@ -12,6 +12,7 @@
 * レスを引用するときに画像ファイル名やレスNo.も簡単に引用したい  
   → [**KOSHIAN 引用メニュー 改**](https://github.com/akoya-tomo/koshian_quote_futaba_kai#koshian-%E5%BC%95%E7%94%A8%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC-%E6%94%B9)<BR><BR>
 * レス内の文字列を選択してマウスオーバーで引用元をポップアップさせたい   
+* 数字だけの文字列をレスNo.やファイル名として引用元をポップアップさせたい   
   → [**KOSHIAN 引用をポップアップで表示 改**](https://github.com/akoya-tomo/koshian_popup_quote_kai#koshian-%E5%BC%95%E7%94%A8%E3%82%92%E3%83%9D%E3%83%83%E3%83%97%E3%82%A2%E3%83%83%E3%83%97%E3%81%A7%E8%A1%A8%E7%A4%BA-%E6%94%B9)<BR><BR>
 * ~~カタログで既読スレをピックアップしたい（要futaba thread highlighter K~~）  
   （futaba thread highlighter K rev5から他のふたばアドオンにも対応しました）    
