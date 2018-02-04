@@ -2,16 +2,16 @@
 * [”非公認”です](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#section0)
 * [こしあんアドオン改変版について](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#section1)
 * [ふたば支援ユーザースクリプトについて](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#section2)
-## 更新履歴
+## 更新履歴（最新のみ：詳細は個別ページ参照）
+2018/02/04  
+* [KOSHIAN 引用をポップアップで表示 改 v1.1.1](https://github.com/akoya-tomo/koshian_popup_quote_kai/)  
+
 2018/01/30  
 * [futaba catalog NG v1.1.0](https://github.com/akoya-tomo/futaba_catalog_NG/)  
 * [futaba thread highlighter K v1.6.6rev6](https://github.com/akoya-tomo/futaba_thread_highlighter_K/)  
 
 2017/01/23  
 * [KOSHIAN 引用メニュー 改 v1.0.1](https://github.com/akoya-tomo/koshian_quote_futaba_kai/)  
-
-2018/01/21  
-* [KOSHIAN 引用をポップアップで表示 改 v1.1.0](https://github.com/akoya-tomo/koshian_popup_quote_kai/)  
 
 2018/01/08  
 * [KOSHIAN リロード拡張 改 v1.2.0](https://github.com/akoya-tomo/koshian_reload_futaba_kai/)  
