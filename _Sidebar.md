@@ -2,7 +2,7 @@
 * [”非公認”です](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#section0)
 * [こしあんアドオン改変版について](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#section1)
 * [ふたば支援ユーザースクリプトについて](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#section2)
-## 更新履歴（最新のみ：詳細は個別ページ参照）
+## 更新履歴
 2018/02/04  
 * [KOSHIAN 引用をポップアップで表示 改 v1.1.1](https://github.com/akoya-tomo/koshian_popup_quote_kai/)  
 
