@@ -56,5 +56,6 @@ GitHub上にオリジナル版のリポジトリが無く、またオリジナ�
 * ふたクロでタブに新着レス数やスレ消滅を表示したい  
   → [**futaba new res counter**](https://greasyfork.org/ja/scripts/37021-futaba-new-res-counter) \(GreasyFork\)<BR><BR>
 * カタログでNGワードのスレを非表示にしたい  
+* カタログでNG画像のスレを非表示にしたい  
 * カタログで指定したスレを非表示にしたい  
   → [**futaba catalog NG**](https://greasyfork.org/ja/scripts/37565-futaba-catalog-ng) \(GreasyFork\)<BR><BR>
