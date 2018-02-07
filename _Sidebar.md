@@ -5,6 +5,7 @@
 ## 更新履歴
 2018/02/07  
 * [futaba catalog NG v1.2.0](https://github.com/akoya-tomo/futaba_catalog_NG/)  
+* [futaba move to catalog v1.0.2](https://github.com/akoya-tomo/futaba_move_to_catalog/)  
 
 2018/02/06  
 * [KOSHIAN 引用をポップアップで表示 改 v1.1.3](https://github.com/akoya-tomo/koshian_popup_quote_kai/)  
@@ -21,7 +22,6 @@
 
 2018/01/04  
 * [futaba new res counter v1.0.0](https://github.com/akoya-tomo/futaba_new_res_counter/)  
-* [futaba move to catalog v1.0.1](https://github.com/akoya-tomo/futaba_move_to_catalog/)  
 
 2017/12/28  
 * [futaba form image previewer v0.3.0](https://github.com/akoya-tomo/futaba_form_image_previewer/)  
