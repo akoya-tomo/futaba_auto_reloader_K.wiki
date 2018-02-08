@@ -58,3 +58,5 @@ GitHub上にオリジナル版のリポジトリが無く、またオリジナ�
 * カタログでNGワードやNG画像のスレを非表示にしたい  
 * カタログ上で指定したスレを非表示にしたい  
   → [**futaba catalog NG**](https://greasyfork.org/ja/scripts/37565-futaba-catalog-ng) \(GreasyFork\)<BR><BR>
+* レス返信画面でshift+enterキーで返信したい  
+  → [**futaba quick post NG**](https://greasyfork.org/ja/scripts/38262-futaba-quick-post) \(GreasyFork\)<BR><BR>
