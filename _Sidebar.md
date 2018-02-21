@@ -3,11 +3,13 @@
 * [こしあんアドオン改変版について](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#section1)
 * [ふたば支援ユーザースクリプトについて](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#section2)
 ## 更新履歴
+2018/02/21  
+* [futaba catalog NG v1.2.1](https://github.com/akoya-tomo/futaba_catalog_NG/)  
+
 2018/02/09  
 * [futaba quick post v1.0.2](https://github.com/akoya-tomo/futaba_quick_post/)  
 
 2018/02/07  
-* [futaba catalog NG v1.2.0](https://github.com/akoya-tomo/futaba_catalog_NG/)  
 * [futaba move to catalog v1.0.2](https://github.com/akoya-tomo/futaba_move_to_catalog/)  
 
 2018/02/06  
