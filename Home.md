@@ -23,6 +23,7 @@ GitHub上にオリジナル版のリポジトリが無く、またオリジナ�
 * 「合間合間に」アドオンでカタログのスレを消したのに既読マークが付いて表示されてしまう  
   → [**KOSHIAN Catalog Marker kai**](https://github.com/akoya-tomo/koshian_catalog_marker_kai#koshian-catalog-marker-kai)<BR><BR>
 * 塩のファイル名はリンク化したいけど引用符付きがリンク化されると引用ポップアップ出来なくて邪魔  
+* 画像プレビューをクリックで画像を開きたい  
   → [**KOSHIAN 自動リンク生成 改**](https://github.com/akoya-tomo/koshian_autolink_futaba_kai#koshian-%E8%87%AA%E5%8B%95%E3%83%AA%E3%83%B3%E3%82%AF%E7%94%9F%E6%88%90-%E6%94%B9)<BR><BR>
 * imgのカタログ画像がポップアップしないときスレが消えたのか反応が遅いのかがわからない  
   → [**KOSHIAN カタログの画像をポップアップで表示 改**](https://github.com/akoya-tomo/koshian_image_popuper_kai#koshian-%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0%E3%81%AE%E7%94%BB%E5%83%8F%E3%82%92%E3%83%9D%E3%83%83%E3%83%97%E3%82%A2%E3%83%83%E3%83%97%E3%81%A7%E8%A1%A8%E7%A4%BA-%E6%94%B9)<BR><BR>
