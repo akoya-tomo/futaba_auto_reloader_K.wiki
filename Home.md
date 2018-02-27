@@ -30,9 +30,20 @@ GitHub上にオリジナル版のリポジトリが無く、またオリジナ�
 * Firefox起動時にピン留めタブなどが複数あるとなぜか勝手にタブが閉じてしまう  
   → [~~Move　to　an　already　opened　tab　kai~~](https://github.com/akoya-tomo/move_to_an_already_opened_tab_kai#move_to_an_already_opened_tab_kai)  
     より高機能な[**Duplicate Tabs Closer**](https://addons.mozilla.org/ja/firefox/addon/duplicate-tabs-closer/)がおすすめです。  
+
+なお、改変版が無い、現在公開されているオリジナル版こしあんアドオンは以下になります。  
+
+* [**KOSHIAN メール欄を表示**](https://addons.mozilla.org/ja/firefox/addon/koshian-show-mail/) － メール欄を表示します  
+* [**KOSHIAN NG**](https://addons.mozilla.org/ja/firefox/addon/koshian-ng/) － NGワードを表示しないようにします  
+* [**KOSHIAN 返信フォームを固定**](https://addons.mozilla.org/ja/firefox/addon/koshian-float-form/) － レスフォームの位置を調整します  
+
+* [**KOSHIAN delフォームをポップアップで開く**](https://addons.mozilla.org/ja/firefox/addon/koshian-del%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E3%82%92%E3%83%9D%E3%83%83%E3%83%97%E3%82%A2%E3%83%83%E3%83%97%E3%81%A7%E9%96%8B%E3%81%8F/) － delフォームをポップアップで開きます  
+* [**KOSHIAN 返信フォーム拡張**](https://addons.mozilla.org/ja/firefox/addon/koshian-%E8%BF%94%E4%BF%A1%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E6%8B%A1%E5%BC%B5/) － 返信した後ページをリロードしないようにします  
+* [**KOSHIAN 連投抑制**](https://addons.mozilla.org/ja/firefox/addon/koshian-%E9%80%A3%E6%8A%95%E6%8A%91%E5%88%B6/) － 連投を抑制します  
+
 ## <a name="section2">ふたば支援ユーザースクリプトについて
-スレの自動更新ができるhimuro\_majika氏の[futaba auto reloader](https://github.com/himuro-majika/futaba_auto_reloader)をこしあん用に改変しました。  
-また検索キーワードでスレをピックアップできるhimuro\_majika氏の[futaba thread highlighter](https://github.com/himuro-majika/futaba_thread_highlighter)に既読スレピックアップ機能を追加しました。こちらはこしあん以外のふたばアドオンにも対応しています。  
+スレの自動更新ができる[futaba auto reloader](https://github.com/himuro-majika/futaba_auto_reloader)をこしあん用に改変しました。  
+また検索キーワードでスレをピックアップできる[futaba thread highlighter](https://github.com/himuro-majika/futaba_thread_highlighter)に既読スレピックアップ機能を追加しました。こちらはこしあん以外のふたばアドオンにも対応しています。  
 自作のふたば支援の小物のユーザースクリプトもあります。  
 * スレを自動更新したい  
 * スレを更新しながら自動スクロールで見たい
