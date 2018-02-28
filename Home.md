@@ -31,7 +31,7 @@ GitHub上にオリジナル版のリポジトリが無く、またオリジナ�
   → [~~Move　to　an　already　opened　tab　kai~~](https://github.com/akoya-tomo/move_to_an_already_opened_tab_kai#move_to_an_already_opened_tab_kai)  
     より高機能な[**Duplicate Tabs Closer**](https://addons.mozilla.org/ja/firefox/addon/duplicate-tabs-closer/)がおすすめです。  
 
-なお、現在AMOで公開されている、改変版が無いオリジナル版こしあんアドオンは以下になります。  
+なお、現在AMOで公開されている、改変版が無いオリジナルのこしあんアドオンは以下になります。  
 
 * [**KOSHIAN メール欄を表示**](https://addons.mozilla.org/ja/firefox/addon/koshian-show-mail/) － メール欄を表示します  
 * [**KOSHIAN NG**](https://addons.mozilla.org/ja/firefox/addon/koshian-ng/) － NGワードを表示しないようにします  
