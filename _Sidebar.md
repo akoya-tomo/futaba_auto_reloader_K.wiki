@@ -3,8 +3,8 @@
 * [こしあんアドオン改変版について](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#section1)
 * [ふたば支援ユーザースクリプトについて](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#section2)
 ## 更新履歴
-2018/02/28  
-* [futaba catalog NG v1.2.3](https://github.com/akoya-tomo/futaba_catalog_NG/)  
+2018/03/08  
+* [futaba catalog NG v1.2.4](https://github.com/akoya-tomo/futaba_catalog_NG/)  
 
 2018/02/24  
 * [futaba thread highlighter K v1.6.6rev7](https://github.com/akoya-tomo/futaba_thread_highlighter_K/)  
