@@ -75,4 +75,4 @@ GitHub上にオリジナル版のリポジトリが無く、またオリジナ�
 * レス返信画面でスレ画像をファビコンにしたい  
   → [**futaba favicon changer**](https://greasyfork.org/ja/scripts/39342-futaba-favicon-changer) \(GreasyFork\)<BR><BR>
 ## <a name="section3">お問い合わせ
-[Twitter](https://twitter.com/akoya_tomo/)または各リポジトリのIssuesにお気軽にどうぞ。  
+[Twitter](https://twitter.com/akoya_tomo/)または各リポジトリのIssuesからお気軽にどうぞ。  
