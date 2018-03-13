@@ -17,9 +17,6 @@
 2018/02/22  
 * [KOSHIAN 自動リンク生成 改 v1.1.0](https://github.com/akoya-tomo/koshian_autolink_futaba_kai/)  
 
-2018/02/09  
-* [futaba quick post v1.0.2](https://github.com/akoya-tomo/futaba_quick_post/)  
-
 2018/02/06  
 * [KOSHIAN 引用をポップアップで表示 改 v1.1.3](https://github.com/akoya-tomo/koshian_popup_quote_kai/)  
 
