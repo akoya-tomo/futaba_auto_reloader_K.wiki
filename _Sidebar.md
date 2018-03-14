@@ -4,8 +4,11 @@
 * [ふたば支援ユーザースクリプトについて](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#section2)
 * [お問い合わせ](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#section3)
 ## 更新履歴
+2018/03/15  
+* [futaba catalog NG v1.2.6](https://github.com/akoya-tomo/futaba_catalog_NG/)  
+* [KOSHIAN カタログの画像をポップアップで表示 改 v1.1.0](https://github.com/akoya-tomo/koshian_image_popuper_kai/)  
+
 2018/03/10  
-* [futaba catalog NG v1.2.5](https://github.com/akoya-tomo/futaba_catalog_NG/)  
 * [futaba move to catalog v1.0.3](https://github.com/akoya-tomo/futaba_move_to_catalog/)  
 
 2018/03/09  
@@ -34,9 +37,6 @@
 
 2017/12/23  
 * [KOSHIAN Catalog Marker kai v1.1.0](https://github.com/akoya-tomo/koshian_catalog_marker_kai/)  
-
-2017/12/17  
-* [KOSHIAN カタログの画像をポップアップで表示 改 v1.0.1](https://github.com/akoya-tomo/koshian_image_popuper_kai/)  
 
 2017/12/16  
 * [futaba auto reloader K v1.7.1rev2](https://github.com/akoya-tomo/futaba_auto_reloader_K/)  
