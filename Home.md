@@ -18,8 +18,7 @@
 * [**KOSHIAN Catalog Marker kai**](https://github.com/akoya-tomo/koshian_catalog_marker_kai#koshian-catalog-marker-kai) - カタログで既読スレをマーク・レスの増加数を表示  
   - 修正：「合間合間に」アドオンで消した既読スレが表示される問題  
 * [~~Move　to　an　already　opened　tab　kai~~](https://github.com/akoya-tomo/move_to_an_already_opened_tab_kai#move_to_an_already_opened_tab_kai) - 既に開いている同じタブへ移動  
-  - 修正：Firefox起動時にタブが複数あると閉じてしまう問題を修正  
-    より高機能な[**Duplicate Tabs Closer**](https://addons.mozilla.org/ja/firefox/addon/duplicate-tabs-closer/)がおすすめです。  
+より高機能な[**Duplicate Tabs Closer**](https://addons.mozilla.org/ja/firefox/addon/duplicate-tabs-closer/)がおすすめです。  
 
 なお、現在AMOで公開されている、改変版が無いオリジナルのこしあんアドオンは以下になります。  
 
