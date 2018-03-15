@@ -36,7 +36,7 @@
 #### KOSHIAN リロード拡張（改）アドオン専用
 * [**futaba auto reloader K**](https://greasyfork.org/ja/scripts/36235-futaba-auto-reloader-k) \(GreasyFork\) - スレを自動更新  
 #### 汎用（一部のアドオンを除く）
-* [**futaba thread highlighter K**](https://greasyfork.org/ja/scripts/36639-futaba-thread-highlighter-k) \(GreasyFork\) - カタログでキーワード・既読スレをピックアップ  
+* [**futaba thread highlighter K**](https://greasyfork.org/ja/scripts/36639-futaba-thread-highlighter-k) \(GreasyFork\) - カタログで検索ワードや既読スレをピックアップ  
 * [**futaba form image previewer**](https://greasyfork.org/ja/scripts/36659-futaba-form-image-previewer) \(GreasyFork\) - 返信フォームの添付ファイルをプレビュー  
 * [**futaba catalog NG**](https://greasyfork.org/ja/scripts/37565-futaba-catalog-ng) \(GreasyFork\) - カタログにNG機能を追加  
 * [**futaba move to catalog**](https://greasyfork.org/ja/scripts/36988-futaba-move-to-catalog) \(GreasyFork\) - ダブルクリックでスレとカタログ間を移動  
@@ -46,6 +46,6 @@
 ## <a name="section0">注意事項
 こしあんアドオンの開発者であるPachira氏はこの改変には全く関与しておりません。 全く関係ない人物が勝手に改変しています。  
 Pachira氏は既にオリジナル版の開発の中断を宣言していて、その際の「複製･改造もOK」とのお言葉に甘えて改変を行っています。  
-GitHub上にオリジナル版のリポジトリが無く、またオリジナル版との混同を避けるため、改変したアドオンには区別がつくように名称に「改」などを付けています。  
+GitHub上にオリジナル版のリポジトリが無く、またオリジナル版との混同を避けるため、改変したアドオンには区別がつくように名称に「改」「kai」を付けています。  
 ## <a name="section3">お問い合わせ
 [Twitter](https://twitter.com/akoya_tomo/)または各リポジトリのIssuesからお気軽にどうぞ。  
