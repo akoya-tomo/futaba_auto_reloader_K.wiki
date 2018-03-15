@@ -3,7 +3,7 @@
 これらの便利なアドオンの内のいくつかをちょっとだけ改変してみました。  
 また[himuro\_majika](https://github.com/himuro-majika)氏の[ふたば支援ユーザースクリプト](https://greasyfork.org/ja/scripts?set=2445)の改変版や自作の小物のユーザースクリプトもあります。  
 スレの自動更新やカタログでスレ本文監視してピックアップなどの便利な機能が追加できます。  
-## <a name="section1">こしあんアドオン改変版について
+## <a name="section1">こしあんアドオン改変版
 こしあんを使っていて感じるちょっとした要望にほんの少しだけ対応した改変版です。
 * [**KOSHIAN リロード拡張 改**](https://github.com/akoya-tomo/koshian_reload_futaba_kai#koshian-%E3%83%AA%E3%83%AD%E3%83%BC%E3%83%89%E6%8B%A1%E5%BC%B5-%E6%94%B9) - マウスホイールでリロード・ページ更新せずに新着レス取得
   - 追加：スレ消滅時刻・削除レス情報・そうだねの更新  
@@ -30,7 +30,7 @@
 * [**KOSHIAN 返信フォーム拡張**](https://addons.mozilla.org/ja/firefox/addon/koshian-%E8%BF%94%E4%BF%A1%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E6%8B%A1%E5%BC%B5/) － 返信した後ページをリロードしないようにします  
 * [**KOSHIAN 連投抑制**](https://addons.mozilla.org/ja/firefox/addon/koshian-%E9%80%A3%E6%8A%95%E6%8A%91%E5%88%B6/) － 連投を抑制します  
 
-## <a name="section2">ふたば支援ユーザースクリプトについて
+## <a name="section2">ふたば支援ユーザースクリプト
 ふたば☆ちゃんねるの閲覧を支援するユーザースクリプトです。  
 ユーザースクリプトが動作する環境なら一部を除いてブラウザやアドオンに関わらず利用できます。  
 #### KOSHIAN リロード拡張（改）アドオン専用
