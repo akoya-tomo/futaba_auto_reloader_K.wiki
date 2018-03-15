@@ -1,7 +1,7 @@
 ## [ふたば支援ツール](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki/)
-* [”非公認”です](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#section0)
 * [こしあんアドオン改変版について](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#section1)
 * [ふたば支援ユーザースクリプトについて](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#section2)
+* [注意事項](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#section0)
 * [お問い合わせ](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#section3)
 ## 更新履歴
 2018/03/15  
