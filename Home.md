@@ -3,7 +3,8 @@
 これらの便利なアドオンの内のいくつかをちょっとだけ改変してみました。  
 また[himuro\_majika](https://github.com/himuro-majika)氏の[ふたば支援ユーザースクリプト](https://greasyfork.org/ja/scripts?set=2445)の改変版や自作の小物のユーザースクリプトもあります。スレの自動更新やカタログでスレ本文監視してピックアップなどの便利な機能が追加できます。  
 ## <a name="section1">こしあんアドオン改変版
-こしあんを使っていて感じるちょっとした要望にほんの少しだけ対応した改変版です。
+こしあんを使っていて感じるちょっとした要望にほんの少しだけ対応した改変版です。  
+機能ごとにアドオンが分かれているので、必要な機能のアドオンをインストールして下さい。  
 * [**KOSHIAN リロード拡張 改**](https://github.com/akoya-tomo/koshian_reload_futaba_kai#koshian-%E3%83%AA%E3%83%AD%E3%83%BC%E3%83%89%E6%8B%A1%E5%BC%B5-%E6%94%B9) － マウスホイールでリロード・ページ更新せずに新着レス取得
   - 追加：スレ消滅時刻・削除レス情報・そうだねの更新  
 * [**KOSHIAN 引用メニュー 改**](https://github.com/akoya-tomo/koshian_quote_futaba_kai#koshian-%E5%BC%95%E7%94%A8%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC-%E6%94%B9) － コンテキストメニューに引用メニューを追加  
