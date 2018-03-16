@@ -20,6 +20,7 @@
 より高機能な[**Duplicate Tabs Closer**](https://addons.mozilla.org/ja/firefox/addon/duplicate-tabs-closer/)がおすすめです。  
 
 なお、現在AMOで公開されている、改変版が無いオリジナルのこしあんアドオンは以下になります。  
+改変版と併用してインストールすることが出来ます。
 
 * [**KOSHIAN メール欄を表示**](https://addons.mozilla.org/ja/firefox/addon/koshian-show-mail/) － メール欄を表示します  
 * [**KOSHIAN NG**](https://addons.mozilla.org/ja/firefox/addon/koshian-ng/) － NGワードを表示しないようにします  
