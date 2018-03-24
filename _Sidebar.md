@@ -10,9 +10,7 @@
 * [futaba catalog NG v1.2.7](https://github.com/akoya-tomo/futaba_catalog_NG/)  
 * [futaba favicon changer v1.0.1](https://github.com/akoya-tomo/futaba_favicon_changer/)  
 * [futaba form image previewer v0.3.1](https://github.com/akoya-tomo/futaba_form_image_previewer/)  
-
-2018/03/10  
-* [futaba move to catalog v1.0.3](https://github.com/akoya-tomo/futaba_move_to_catalog/)  
+* [futaba move to catalog v1.0.4](https://github.com/akoya-tomo/futaba_move_to_catalog/)  
 
 2018/02/24  
 * [futaba thread highlighter K v1.6.6rev7](https://github.com/akoya-tomo/futaba_thread_highlighter_K/)  
