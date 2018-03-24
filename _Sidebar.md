@@ -9,6 +9,7 @@
 * [futaba auto reloader K v1.7.1rev3](https://github.com/akoya-tomo/futaba_auto_reloader_K/)  
 * [futaba catalog NG v1.2.7](https://github.com/akoya-tomo/futaba_catalog_NG/)  
 * [futaba favicon changer v1.0.1](https://github.com/akoya-tomo/futaba_favicon_changer/)  
+* [futaba form image previewer v0.3.1](https://github.com/akoya-tomo/futaba_form_image_previewer/)  
 
 2018/03/10  
 * [futaba move to catalog v1.0.3](https://github.com/akoya-tomo/futaba_move_to_catalog/)  
@@ -30,9 +31,6 @@
 
 2018/01/04  
 * [futaba new res counter v1.0.0](https://github.com/akoya-tomo/futaba_new_res_counter/)  
-
-2017/12/28  
-* [futaba form image previewer v0.3.0](https://github.com/akoya-tomo/futaba_form_image_previewer/)  
 
 2017/12/23  
 * [KOSHIAN Catalog Marker kai v1.1.0](https://github.com/akoya-tomo/koshian_catalog_marker_kai/)  
