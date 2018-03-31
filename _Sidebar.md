@@ -5,7 +5,7 @@
 * [お問い合わせ](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#section3)
 ## 更新履歴
 2018/03/31  
-* [KOSHIAN Catalog Marker kai v1.2.0](https://github.com/akoya-tomo/koshian_catalog_marker_kai/)  
+* [KOSHIAN Catalog Marker kai v1.2.1](https://github.com/akoya-tomo/koshian_catalog_marker_kai/)  
 
 2018/03/27  
 * [KOSHIAN リロード拡張 改 v1.3.0](https://github.com/akoya-tomo/koshian_reload_futaba_kai/)  
