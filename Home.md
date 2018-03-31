@@ -17,7 +17,7 @@
 * [**KOSHIAN 自動リンク生成 改**](https://github.com/akoya-tomo/koshian_autolink_futaba_kai#koshian-%E8%87%AA%E5%8B%95%E3%83%AA%E3%83%B3%E3%82%AF%E7%94%9F%E6%88%90-%E6%94%B9) － URLや塩のファイル名からリンクを作成  
   - 追加：引用された塩のファイル名を非リンク化・プレビューをクリックで画像を開く  
 * [**KOSHIAN Catalog Marker kai**](https://github.com/akoya-tomo/koshian_catalog_marker_kai#koshian-catalog-marker-kai) － カタログで開いたスレをマーク・レスの増加数を表示  
-  - 修正：開いたスレやレス数の情報が閲覧中にクリアされやすい現象・「合間合間に」アドオンで消した既読スレが表示される問題  
+  - 修正：開いたスレやレス数の情報が閲覧中にクリアされやすい動作・「合間合間に」アドオンで消した既読スレが表示される問題  
 * [~~Move　to　an　already　opened　tab　kai~~](https://github.com/akoya-tomo/move_to_an_already_opened_tab_kai#move_to_an_already_opened_tab_kai) － 既に開いている同じタブへ移動  
   - 修正：Firefox起動時に複数のタブが存在すると閉じることがある問題  
     より高機能な[**Duplicate Tabs Closer**](https://addons.mozilla.org/ja/firefox/addon/duplicate-tabs-closer/)がおすすめです。  
