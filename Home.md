@@ -48,7 +48,8 @@
 #### ふたクロアドオン専用
 * [**futaba new res counter**](https://greasyfork.org/ja/scripts/37021-futaba-new-res-counter) \(GreasyFork\)　- LIVE中のタブに新着レス数やスレ消滅を表示  
 #### おまけ
-* [**futaba lightbox**](https://github.com/akoya-tomo/futaba_lightbox/)　-  ふたば☆ちゃんねるの画像表示をギャラリー風にするhimuro_majika氏のfutaba lightboxをこしあんに暫定的に対応。  
+* [**futaba lightbox**](https://github.com/akoya-tomo/futaba_lightbox/)　- ふたば☆ちゃんねるの画像をギャラリー風に表示  
+  - himuro_majika氏の[futaba lightbox](https://github.com/himuro-majika/futaba_lightbox)をこしあんに暫定的に対応。  
 ## <a name="section0">注意事項
 * こしあんアドオンの開発者であるPachira氏はこの改変には全く関与しておりません。 全く関係ない人物が勝手に改変しています。Pachira氏はオリジナル版の開発の中断を宣言していて、その際の「複製･改造もOK」とのお言葉に甘えて改変を行っています。  
 * GitHub上にオリジナル版のリポジトリが無く、またオリジナル版との混同を避けるため、改変したアドオンには区別がつくように名称に「改」「kai」を付けています。  
