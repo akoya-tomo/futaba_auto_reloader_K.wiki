@@ -47,7 +47,7 @@
 * [**futaba quick post**](https://greasyfork.org/ja/scripts/38262-futaba-quick-post) \(GreasyFork\) - Shift + Enterキーでレス送信    
 #### ふたクロアドオン専用
 * [**futaba new res counter**](https://greasyfork.org/ja/scripts/37021-futaba-new-res-counter) \(GreasyFork\)　- LIVE中のタブに新着レス数やスレ消滅を表示  
-#### おまけ
+#### おまけ（こしあんアドオン暫定対応）
 * [**futaba lightbox**](https://github.com/akoya-tomo/futaba_lightbox/)　- ふたば☆ちゃんねるの画像をギャラリー風に表示  
   - himuro_majika氏の[futaba lightbox](https://github.com/himuro-majika/futaba_lightbox)をこしあんに暫定的に対応。  
 ## <a name="section0">注意事項
