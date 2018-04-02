@@ -9,7 +9,8 @@
 * [**KOSHIAN 引用メニュー 改**](https://github.com/akoya-tomo/koshian_quote_futaba_kai#koshian-%E5%BC%95%E7%94%A8%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC-%E6%94%B9) － コンテキストメニューに引用メニューを追加  
   - 追加：画像ファイル名やレスNo.の引用  
 * [**KOSHIAN 引用をポップアップで表示 改**](https://github.com/akoya-tomo/koshian_popup_quote_kai#koshian-%E5%BC%95%E7%94%A8%E3%82%92%E3%83%9D%E3%83%83%E3%83%97%E3%82%A2%E3%83%83%E3%83%97%E3%81%A7%E8%A1%A8%E7%A4%BA-%E6%94%B9) － 引用元をポップアップ表示  
-  - 追加：選択文字列の引用元をポップアップ・数字だけの文字列をレスNo.やファイル名として引用元をポップアップ  
+  - 追加：選択文字列の引用元をポップアップ・数字だけの文字列をレスNo.やファイル名として引用元をポップアップ・[futaba lightbox](https://github.com/akoya-tomo/futaba_lightbox)でポップアップ画像を適用外にする  
+  - 変更：引用された文の前後の空白を無視して引用元を検索  
 * [**KOSHIAN カタログの画像をポップアップで表示 改**](https://github.com/akoya-tomo/koshian_image_popuper_kai#koshian-%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0%E3%81%AE%E7%94%BB%E5%83%8F%E3%82%92%E3%83%9D%E3%83%83%E3%83%97%E3%82%A2%E3%83%83%E3%83%97%E3%81%A7%E8%A1%A8%E7%A4%BA-%E6%94%B9) － カタログのスレ画をポップアップ表示  
   - 追加：ポップアップをクリックでスレを開く・ポップアップ画像にサムネを使用・スレ消滅時にNoImage表示  
 * [**KOSHIAN 返信フォーム拡張 改**](https://github.com/akoya-tomo/koshian_form_futaba_kai#koshian-%E8%BF%94%E4%BF%A1%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E6%8B%A1%E5%BC%B5-%E6%94%B9/) － 返信した後のページのリロードを抑制  
@@ -46,6 +47,8 @@
 * [**futaba quick post**](https://greasyfork.org/ja/scripts/38262-futaba-quick-post) \(GreasyFork\) - Shift + Enterキーでレス送信    
 #### ふたクロアドオン専用
 * [**futaba new res counter**](https://greasyfork.org/ja/scripts/37021-futaba-new-res-counter) \(GreasyFork\)　- LIVE中のタブに新着レス数やスレ消滅を表示  
+#### おまけ
+* [**futaba lightbox**](https://github.com/akoya-tomo/futaba_lightbox/)　-  ふたば☆ちゃんねるの画像表示をギャラリー風にするhimuro_majika氏のfutaba lightboxをこしあんに暫定的に対応。  
 ## <a name="section0">注意事項
 * こしあんアドオンの開発者であるPachira氏はこの改変には全く関与しておりません。 全く関係ない人物が勝手に改変しています。Pachira氏はオリジナル版の開発の中断を宣言していて、その際の「複製･改造もOK」とのお言葉に甘えて改変を行っています。  
 * GitHub上にオリジナル版のリポジトリが無く、またオリジナル版との混同を避けるため、改変したアドオンには区別がつくように名称に「改」「kai」を付けています。  
