@@ -6,6 +6,7 @@
 ## 更新履歴
 2018/04/02  
 * [KOSHIAN 引用をポップアップで表示 改 v1.2.0](https://github.com/akoya-tomo/koshian_popup_quote_kai/)  
+* [futaba lightbox （こしあん暫定対応）](https://github.com/akoya-tomo/futaba_lightbox/)  
 
 2018/03/31  
 * [KOSHIAN Catalog Marker kai v1.2.1](https://github.com/akoya-tomo/koshian_catalog_marker_kai/)  
