@@ -4,14 +4,14 @@
 * [注意事項](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#section0)
 * [お問い合わせ](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#section3)
 ## 更新履歴
+2018/04/16  
+* [KOSHIAN リロード拡張 改 v1.4.1](https://github.com/akoya-tomo/koshian_reload_futaba_kai/)  
+
 2018/04/10  
 * [KOSHIAN カタログの画像をポップアップで表示 改 v1.2.1](https://github.com/akoya-tomo/koshian_image_popuper_kai/)  
 
 2018/04/09  
 * [KOSHIAN 引用をポップアップで表示 改 v1.3.0](https://github.com/akoya-tomo/koshian_popup_quote_kai/)  
-
-2018/04/08  
-* [KOSHIAN リロード拡張 改 v1.4.0](https://github.com/akoya-tomo/koshian_reload_futaba_kai/)  
 
 2018/04/02  
 * [futaba lightbox （こしあん暫定対応）](https://github.com/akoya-tomo/futaba_lightbox/)  
