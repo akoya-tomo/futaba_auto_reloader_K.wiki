@@ -16,6 +16,8 @@
   - 修正：返信後に添付ファイルがクリアされない問題  
 * [**KOSHIAN 自動リンク生成 改**](https://github.com/akoya-tomo/koshian_autolink_futaba_kai#koshian-%E8%87%AA%E5%8B%95%E3%83%AA%E3%83%B3%E3%82%AF%E7%94%9F%E6%88%90-%E6%94%B9) － URLや塩のファイル名からリンクを作成  
   - 追加：引用された塩のファイル名を非リンク化・プレビューをクリックで画像を開く  
+* [**KOSHIAN NG 改**](https://github.com/akoya-tomo/koshian_ng_kai#koshian-ng-%E6%94%B9) － NGワードを表示しないようにする  
+  - 追加：NGワードの判定範囲に「メール欄など」を追加・判定に「大文字/小文字を区別しない」設定を追加  
 * [**KOSHIAN Catalog Marker kai**](https://github.com/akoya-tomo/koshian_catalog_marker_kai#koshian-catalog-marker-kai) － カタログで開いたスレをマーク・レスの増加数を表示  
   - 修正：開いたスレやレス数の情報をクリアするタイミング・「合間合間に」アドオンで消した既読スレが表示される問題  
 * [~~Move　to　an　already　opened　tab　kai~~](https://github.com/akoya-tomo/move_to_an_already_opened_tab_kai#move_to_an_already_opened_tab_kai) － 既に開いている同じタブへ移動  
@@ -26,7 +28,6 @@
 上の改変版と併用することが出来ます。
 
 * [**KOSHIAN メール欄を表示**](https://addons.mozilla.org/ja/firefox/addon/koshian-show-mail/) － メール欄を表示します  
-* [**KOSHIAN NG**](https://addons.mozilla.org/ja/firefox/addon/koshian-ng/) － NGワードを表示しないようにします  
 * [**KOSHIAN 返信フォームを固定**](https://addons.mozilla.org/ja/firefox/addon/koshian-float-form/) － レスフォームの位置を調整します  
 
 * [**KOSHIAN delフォームをポップアップで開く**](https://addons.mozilla.org/ja/firefox/addon/koshian-del%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E3%82%92%E3%83%9D%E3%83%83%E3%83%97%E3%82%A2%E3%83%83%E3%83%97%E3%81%A7%E9%96%8B%E3%81%8F/) － delフォームをポップアップで開きます  
