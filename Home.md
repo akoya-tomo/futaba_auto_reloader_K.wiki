@@ -17,7 +17,7 @@
 * [**KOSHIAN 自動リンク生成 改**](https://github.com/akoya-tomo/koshian_autolink_futaba_kai#koshian-%E8%87%AA%E5%8B%95%E3%83%AA%E3%83%B3%E3%82%AF%E7%94%9F%E6%88%90-%E6%94%B9) － URLや塩のファイル名からリンクを作成  
   - 追加：引用された塩のファイル名をリンク生成しない・プレビューをクリックで画像を開く  
 * [**KOSHIAN NG 改**](https://github.com/akoya-tomo/koshian_ng_kai#koshian-ng-%E6%94%B9) － NGワードを表示しないようにする  
-  - 追加：NGワードの判定範囲を「本文」「メール欄など」選択・NGワードの「大文字/小文字を区別しない」設定  
+  - 追加：NGワードの判定範囲をワードごとに「本文」「メール欄など」選択・NGワードの「大文字/小文字を区別しない」設定  
 * [**KOSHIAN Catalog Marker kai**](https://github.com/akoya-tomo/koshian_catalog_marker_kai#koshian-catalog-marker-kai) － カタログで開いたスレをマーク・レスの増加数を表示  
   - 修正：開いたスレやレス数の情報がクリアされるタイミング・「合間合間に」で消した既読スレが表示される問題  
 * [~~Move　to　an　already　opened　tab　kai~~](https://github.com/akoya-tomo/move_to_an_already_opened_tab_kai#move_to_an_already_opened_tab_kai) － 既に開いている同じタブへ移動  
