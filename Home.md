@@ -44,7 +44,7 @@
 * [**futaba catalog NG**](https://greasyfork.org/ja/scripts/37565-futaba-catalog-ng) \(GreasyFork\) - カタログにNG機能を追加  
 * [**futaba move to catalog**](https://greasyfork.org/ja/scripts/36988-futaba-move-to-catalog) \(GreasyFork\) - ダブルクリックでスレとカタログ間を移動  
 * [**futaba favicon changer**](https://greasyfork.org/ja/scripts/39342-futaba-favicon-changer) \(GreasyFork\) - ファビコンをスレ画像に変更  
-* [**futaba quick post**](https://greasyfork.org/ja/scripts/38262-futaba-quick-post) \(GreasyFork\) - Shift + Enterキーでレス送信    
+* [**futaba quick post**](https://greasyfork.org/ja/scripts/38262-futaba-quick-post) \(GreasyFork\) - shift + enterキーでレス送信    
 #### ふたクロアドオン専用
 * [**futaba new res counter**](https://greasyfork.org/ja/scripts/37021-futaba-new-res-counter) \(GreasyFork\)　- LIVE中のタブに新着レス数やスレ消滅を表示  
 #### おまけ（こしあんアドオン暫定対応）
