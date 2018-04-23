@@ -18,7 +18,7 @@
   - 追加：引用された塩のファイル名をリンク生成しない・プレビューをクリックで画像を開く  
 * [**KOSHIAN NG 改**](https://github.com/akoya-tomo/koshian_ng_kai#koshian-ng-%E6%94%B9) － NGワードを表示しないようにする  
   - 追加：判定範囲にメール欄、題名、Name、ID、IPを追加・NGワードの「大文字/小文字を区別しない」設定  
-* [**KOSHIAN delフォームをポップアップで開く 改**](https://github.com/akoya-tomo/koshian_del_kai#koshian-del%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E3%82%92%E3%83%9D%E3%83%83%E3%83%97%E3%82%A2%E3%83%83%E3%83%97%E3%81%A7%E9%96%8B%E3%81%8F-%E6%94%B9) － delフォームをポップアップで開く  
+* \(New\) [**KOSHIAN delフォームをポップアップで開く 改**](https://github.com/akoya-tomo/koshian_del_kai#koshian-del%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E3%82%92%E3%83%9D%E3%83%83%E3%83%97%E3%82%A2%E3%83%83%E3%83%97%E3%81%A7%E9%96%8B%E3%81%8F-%E6%94%B9) － delフォームをポップアップで開く  
   - 追加：カタログからdelフォームをポップアップで開く・カタログでdelしたスレを非表示にする  
 * [**KOSHIAN Catalog Marker kai**](https://github.com/akoya-tomo/koshian_catalog_marker_kai#koshian-catalog-marker-kai) － カタログで開いたスレをマーク・レスの増加数を表示  
   - 修正：開いたスレやレス数の情報がクリアされるタイミング・「合間合間に」で消した既読スレが表示される問題  
