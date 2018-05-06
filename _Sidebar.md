@@ -4,6 +4,9 @@
 * [注意事項](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#section0)
 * [お問い合わせ](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#section3)
 ## 更新履歴
+2018/05/06  
+* [KOSHIAN 返信フォームを固定 改 v1.0.0](https://github.com/akoya-tomo/koshian_float_form_kai/)  
+
 2018/05/03  
 * [futaba auto reloader K v1.7.1rev4](https://github.com/akoya-tomo/futaba_auto_reloader_K/)  
 
