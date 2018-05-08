@@ -6,6 +6,7 @@
 ## 更新履歴
 2018/05/08  
 * [KOSHIAN 自動リンク生成 改 v1.1.2](https://github.com/akoya-tomo/koshian_autolink_futaba_kai/)  
+* [KOSHIAN 引用メニュー 改 v1.1.1](https://github.com/akoya-tomo/koshian_quote_futaba_kai/)  
 
 2018/05/07  
 * [KOSHIAN 引用をポップアップで表示 改 v1.4.1](https://github.com/akoya-tomo/koshian_popup_quote_kai/)  
@@ -26,9 +27,6 @@
 2018/04/23  
 * [KOSHIAN delフォームをポップアップで開く 改 v1.0.0](https://github.com/akoya-tomo/koshian_del_kai/)  
 * [futaba catalog NG v1.3.0](https://github.com/akoya-tomo/futaba_catalog_NG/)  
-
-2018/04/19  
-* [KOSHIAN 引用メニュー 改 v1.0.3](https://github.com/akoya-tomo/koshian_quote_futaba_kai/)  
 
 2018/04/02  
 * [futaba lightbox （こしあん暫定対応）](https://github.com/akoya-tomo/futaba_lightbox/)  
