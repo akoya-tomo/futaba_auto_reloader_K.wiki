@@ -7,7 +7,7 @@
 * [**KOSHIAN リロード拡張 改**](https://github.com/akoya-tomo/koshian_reload_futaba_kai#koshian-%E3%83%AA%E3%83%AD%E3%83%BC%E3%83%89%E6%8B%A1%E5%BC%B5-%E6%94%B9) － マウスホイールでリロード・ページ更新せずに新着レス取得
   - 追加：スレ消滅時刻、削除レス情報、ID表示情報、そうだねの更新  
 * [**KOSHIAN 引用メニュー 改**](https://github.com/akoya-tomo/koshian_quote_futaba_kai#koshian-%E5%BC%95%E7%94%A8%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC-%E6%94%B9) － コンテキストメニューに引用メニューを追加  
-  - 追加：画像ファイル名やレスNo.の引用  
+  - 追加：画像ファイル名やレスNo.の引用・引用メニューに"ID･IP"・"No."を表示するオプション  
 * [**KOSHIAN 引用をポップアップで表示 改**](https://github.com/akoya-tomo/koshian_popup_quote_kai#koshian-%E5%BC%95%E7%94%A8%E3%82%92%E3%83%9D%E3%83%83%E3%83%97%E3%82%A2%E3%83%83%E3%83%97%E3%81%A7%E8%A1%A8%E7%A4%BA-%E6%94%B9) － 引用元をポップアップ表示  
   - 追加：選択文字列から引用元ポップアップ・数字だけの文字列をレスNo.やファイル名として引用元ポップアップ  
 * [**KOSHIAN カタログの画像をポップアップで表示 改**](https://github.com/akoya-tomo/koshian_image_popuper_kai#koshian-%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0%E3%81%AE%E7%94%BB%E5%83%8F%E3%82%92%E3%83%9D%E3%83%83%E3%83%97%E3%82%A2%E3%83%83%E3%83%97%E3%81%A7%E8%A1%A8%E7%A4%BA-%E6%94%B9) － カタログのスレ画をポップアップ表示  
