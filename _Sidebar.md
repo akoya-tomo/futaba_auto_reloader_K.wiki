@@ -5,7 +5,7 @@
 * [お問い合わせ](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#section3)
 ## 更新履歴
 2018/05/10  
-* [futaba thread highlighter K v1.6.6rev8](https://github.com/akoya-tomo/futaba_thread_highlighter_K/)  
+* [futaba thread highlighter K v1.6.6rev9](https://github.com/akoya-tomo/futaba_thread_highlighter_K/)  
 
 2018/05/08  
 * [KOSHIAN 自動リンク生成 改 v1.1.2](https://github.com/akoya-tomo/koshian_autolink_futaba_kai/)  
