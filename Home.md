@@ -14,7 +14,7 @@
   - 追加：ポップアップにスレ本文とレス数表示・ポップアップをクリックでスレを開く・ポップアップ画像にサムネを使用  
 * \(New\) [**KOSHIAN 返信フォームを固定 改**](https://github.com/akoya-tomo/koshian_float_form_kai#koshian-%E8%BF%94%E4%BF%A1%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E3%82%92%E5%9B%BA%E5%AE%9A-%E6%94%B9) － 返信フォームの位置を固定  
   - 追加：返信フォームの幅の設定  
-* [**KOSHIAN 返信フォーム拡張 改**](https://github.com/akoya-tomo/koshian_form_futaba_kai#koshian-%E8%BF%94%E4%BF%A1%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E6%8B%A1%E5%BC%B5-%E6%94%B9/) － 返信した後のページのリロードを抑制  
+* [**KOSHIAN 返信フォーム拡張 改**](https://github.com/akoya-tomo/koshian_form_futaba_kai#koshian-%E8%BF%94%E4%BF%A1%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E6%8B%A1%E5%BC%B5-%E6%94%B9) － 返信した後のページのリロードを抑制  
   - 修正：返信後に添付ファイルがクリアされない問題  
 * [**KOSHIAN 自動リンク生成 改**](https://github.com/akoya-tomo/koshian_autolink_futaba_kai#koshian-%E8%87%AA%E5%8B%95%E3%83%AA%E3%83%B3%E3%82%AF%E7%94%9F%E6%88%90-%E6%94%B9) － URLや塩のファイル名からリンクを作成  
   - 追加：引用された塩のファイル名をリンク作成しない・プレビューをクリックで画像を開く  
@@ -49,7 +49,7 @@
 #### ふたクロアドオン専用
 * [**futaba new res counter**](https://greasyfork.org/ja/scripts/37021-futaba-new-res-counter) \(GreasyFork\)　- LIVE中のタブに新着レス数やスレ消滅を表示  
 #### おまけ（こしあんアドオン暫定対応）
-* [**futaba lightbox**](https://github.com/akoya-tomo/futaba_lightbox/)　- ふたば☆ちゃんねるの画像をギャラリー風に表示  
+* [**futaba lightbox**](https://github.com/akoya-tomo/futaba_lightbox#%E3%81%AA%E3%81%AB%E3%82%B3%E3%83%AC)　- ふたば☆ちゃんねるの画像をギャラリー風に表示  
   - himuro_majika氏の[futaba lightbox](https://github.com/himuro-majika/futaba_lightbox)をこしあんに暫定的に対応。  
 ## <a name="section0">注意事項
 * こしあんアドオンの開発者であるPachira氏はこの改変には全く関与しておりません。 全く関係ない人物が勝手に改変しています。Pachira氏はオリジナル版の開発の中断を宣言していて、その際の「複製･改造もOK」とのお言葉に甘えて改変を行っています。  
