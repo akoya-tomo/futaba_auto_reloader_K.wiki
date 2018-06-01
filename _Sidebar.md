@@ -6,6 +6,7 @@
 ## 更新履歴
 2018/06/01  
 * [KOSHIAN カタログの画像をポップアップで表示 改 v1.3.1](https://github.com/akoya-tomo/koshian_image_popuper_kai/)  
+* [KOSHIAN 自動リンク生成 改 v1.1.3](https://github.com/akoya-tomo/koshian_autolink_futaba_kai/)  
 
 2018/05/14  
 * [KOSHIAN NG 改 v1.2.1](https://github.com/akoya-tomo/koshian_ng_kai/)  
@@ -14,7 +15,6 @@
 * [futaba thread highlighter K v1.6.6rev9](https://github.com/akoya-tomo/futaba_thread_highlighter_K/)  
 
 2018/05/08  
-* [KOSHIAN 自動リンク生成 改 v1.1.2](https://github.com/akoya-tomo/koshian_autolink_futaba_kai/)  
 * [KOSHIAN 引用メニュー 改 v1.1.1](https://github.com/akoya-tomo/koshian_quote_futaba_kai/)  
 
 2018/05/07  
