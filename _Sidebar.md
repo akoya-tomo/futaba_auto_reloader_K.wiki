@@ -6,6 +6,7 @@
 ## 更新履歴
 2018/06/04  
 * [KOSHIAN カタログの画像をポップアップで表示 改 v1.4.0](https://github.com/akoya-tomo/koshian_image_popuper_kai/)  
+* [futaba form image previewer v0.4.0](https://github.com/akoya-tomo/futaba_form_image_previewer/)  
 
 2018/06/01  
 * [KOSHIAN 自動リンク生成 改 v1.1.3](https://github.com/akoya-tomo/koshian_autolink_futaba_kai/)  
@@ -44,7 +45,6 @@
 
 2018/03/24  
 * [futaba favicon changer v1.0.1](https://github.com/akoya-tomo/futaba_favicon_changer/)  
-* [futaba form image previewer v0.3.1](https://github.com/akoya-tomo/futaba_form_image_previewer/)  
 * [futaba move to catalog v1.0.4](https://github.com/akoya-tomo/futaba_move_to_catalog/)  
 * [futaba quick post v1.0.3](https://github.com/akoya-tomo/futaba_quick_post/)  
 
