@@ -28,7 +28,7 @@
   - 修正：Firefox起動時に複数のタブが存在すると閉じることがある問題  
     より高機能な[**Duplicate Tabs Closer**](https://addons.mozilla.org/ja/firefox/addon/duplicate-tabs-closer/)がおすすめです。  
 
-なお、現在AMOで公開されている、改変版が無いオリジナルのこしあんアドオンは以下になります。  
+なお、現在AMOで公開されていて改変版が無いオリジナルのこしあんアドオンは以下の二つになります。  
 上の改変版と併用することが出来ます。
 
 * [**KOSHIAN メール欄を表示**](https://addons.mozilla.org/ja/firefox/addon/koshian-show-mail/) － メール欄を表示します  
