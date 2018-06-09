@@ -1,5 +1,5 @@
 ## ふたば支援ツール
-ふたば☆ちゃんねるをFirefox Quantumで閲覧するのに便利な[Pachira氏の「こしあん」アドオン](https://addons.mozilla.org/ja/firefox/user/anonymous-a0bba9187b568f98732d22d51c5955a6/)の内のいくつかをちょっとだけ改変してみました。  
+ふたば☆ちゃんねるをFirefox Quantumで閲覧するのに便利な[こしあん](https://addons.mozilla.org/ja/firefox/user/anonymous-a0bba9187b568f98732d22d51c5955a6/)アドオンの内のいくつかをちょっとだけ改変してみました。  
 また[himuro\_majika](https://github.com/himuro-majika)氏の[ふたば支援ユーザースクリプト](https://greasyfork.org/ja/scripts?set=2445)の改変版や自作の小物のユーザースクリプトも公開しています。スレの自動更新やカタログでスレ本文を監視してピックアップなどの便利な機能が追加できます。  
 ## <a name="section1">こしあんアドオン改変版
 ふたば閲覧Firefoxアドオン「こしあん」を小改変したもので、オリジナルと置き換えて使用できます。  
