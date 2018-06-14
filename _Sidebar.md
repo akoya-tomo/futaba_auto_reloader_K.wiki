@@ -5,7 +5,7 @@
 * [お問い合わせ](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#section3)
 ## 更新履歴
 2018/06/14  
-* [KOSHIAN リロード拡張 改 v1.6.0](https://github.com/akoya-tomo/koshian_reload_futaba_kai/)  
+* [KOSHIAN リロード拡張 改 v1.6.1](https://github.com/akoya-tomo/koshian_reload_futaba_kai/)  
 
 2018/06/12  
 * [KOSHIAN 引用をポップアップで表示 改 v1.5.0](https://github.com/akoya-tomo/koshian_popup_quote_kai/)  
