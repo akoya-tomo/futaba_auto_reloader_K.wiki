@@ -38,7 +38,7 @@
 ふたば☆ちゃんねるの閲覧を支援するユーザースクリプトです。  
 ユーザースクリプトが動作する環境なら一部を除いてブラウザやアドオンに関わらず使用できます。  
 #### KOSHIAN リロード拡張（改）アドオン専用
-* [**futaba auto reloader K**](https://greasyfork.org/ja/scripts/36235-futaba-auto-reloader-k) \(GreasyFork\) - スレを自動更新し、新着レス数をタブに表示  
+* [**futaba auto reloader K**](https://greasyfork.org/ja/scripts/36235-futaba-auto-reloader-k) \(GreasyFork\) - スレを自動更新し、新着レス数やスレ消滅をタブに表示  
 #### 汎用（一部のアドオンを除く）
 * [**futaba thread highlighter K**](https://greasyfork.org/ja/scripts/36639-futaba-thread-highlighter-k) \(GreasyFork\) - カタログで検索ワードや既読スレをピックアップ  
 * [**futaba form image previewer**](https://greasyfork.org/ja/scripts/36659-futaba-form-image-previewer) \(GreasyFork\) - 返信フォームに添付ファイルのプレビューとクリアボタンを追加  
