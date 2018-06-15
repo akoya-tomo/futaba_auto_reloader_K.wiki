@@ -4,6 +4,9 @@
 * [注意事項](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#section0)
 * [お問い合わせ](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#section3)
 ## 更新履歴
+2018/06/16  
+* [futaba thread highlighter K v1.6.6rev10](https://github.com/akoya-tomo/futaba_thread_highlighter_K/)  
+
 2018/06/15  
 * [futaba form image previewer v0.4.1](https://github.com/akoya-tomo/futaba_form_image_previewer/)  
 
@@ -26,9 +29,6 @@
 
 2018/05/14  
 * [KOSHIAN NG 改 v1.2.1](https://github.com/akoya-tomo/koshian_ng_kai/)  
-
-2018/05/10  
-* [futaba thread highlighter K v1.6.6rev9](https://github.com/akoya-tomo/futaba_thread_highlighter_K/)  
 
 2018/04/23  
 * [KOSHIAN delフォームをポップアップで開く 改 v1.0.0](https://github.com/akoya-tomo/koshian_del_kai/)  
