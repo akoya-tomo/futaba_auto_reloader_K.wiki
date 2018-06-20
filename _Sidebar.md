@@ -4,6 +4,9 @@
 * [注意事項](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#section0)
 * [お問い合わせ](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#section3)
 ## 更新履歴
+2018/06/20  
+* [KOSHIAN 画像保存ボタン v1.0.0](https://github.com/akoya-tomo/koshian_image_save_button/)  
+
 2018/06/16  
 * [futaba thread highlighter K v1.6.6rev10](https://github.com/akoya-tomo/futaba_thread_highlighter_K/)  
 
