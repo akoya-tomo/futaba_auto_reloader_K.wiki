@@ -37,7 +37,7 @@
 下のアドオンは自作ですが、他の「こしあん」と連携しているので「こしあん」の名前で公開しています。  
 * [**KOSHIAN 画像保存ボタン**](https://github.com/akoya-tomo/koshian_image_save_button#-koshian-画像保存ボタン) － 画像（動画）ファイル名の横に保存ボタンを追加  
 
-## <a name="section2">ふたば支援ユーザースクリプト
+## <a name="section2"><sub><img src="images/userscript_icon_48.png"></sub>ふたば支援ユーザースクリプト
 ふたば☆ちゃんねるの閲覧を支援するユーザースクリプトです。  
 ユーザースクリプトが動作する環境なら一部を除いてブラウザやアドオンに関わらず使用できます。  
 #### KOSHIAN リロード拡張（改）専用
