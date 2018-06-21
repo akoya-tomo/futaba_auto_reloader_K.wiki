@@ -20,7 +20,6 @@
 * [futaba auto reloader K v1.7.1rev6](https://github.com/akoya-tomo/futaba_auto_reloader_K/)  
 
 2018/06/12  
-* [KOSHIAN 引用をポップアップで表示 改 v1.5.0](https://github.com/akoya-tomo/koshian_popup_quote_kai/)  
 * [KOSHIAN 引用メニュー 改 v1.3.0](https://github.com/akoya-tomo/koshian_quote_futaba_kai/)  
 
 2018/06/08  
