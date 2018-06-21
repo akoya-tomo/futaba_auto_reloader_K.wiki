@@ -1,9 +1,9 @@
 ## ふたば支援ツール
 ふたば☆ちゃんねるをFirefox Quantumで閲覧するのに便利なアドオン「[こしあん](https://addons.mozilla.org/ja/firefox/user/anonymous-a0bba9187b568f98732d22d51c5955a6/)」の非公式改変版を公開しています。  
 また[himuro\_majika](https://github.com/himuro-majika)氏の[ふたば支援ユーザースクリプト](https://greasyfork.org/ja/scripts?set=2445)の改変版や自作の小物のユーザースクリプトも公開しています。スレの自動更新やカタログでスレ本文を監視してピックアップなどの便利な機能が追加できます。  
-## <a name="section1">こしあん改変版
+## <a name="section1">「こしあん」改変版
 ふたば閲覧Firefoxアドオン「[こしあん](https://addons.mozilla.org/ja/firefox/user/anonymous-a0bba9187b568f98732d22d51c5955a6/)」を小改変したもので、オリジナルと置き換えて使用できます。  
-こしあんは機能ごとにアドオンが分かれているので、必要な機能のアドオンをインストールして下さい。  
+「こしあん」は機能ごとにアドオンが分かれているので、必要な機能のアドオンをインストールして下さい。  
 * [**KOSHIAN リロード拡張 改**](https://github.com/akoya-tomo/koshian_reload_futaba_kai#-koshian-%E3%83%AA%E3%83%AD%E3%83%BC%E3%83%89%E6%8B%A1%E5%BC%B5-%E6%94%B9) － マウスホイールでリロード・ページ更新せずに新着レス取得
   - 追加：スレ消滅時刻、削除レス情報、ID表示情報、そうだねの更新  
 * [**KOSHIAN 引用メニュー 改**](https://github.com/akoya-tomo/koshian_quote_futaba_kai#koshian-%E5%BC%95%E7%94%A8%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC-%E6%94%B9) － コンテキストメニューに引用メニューを追加  
@@ -28,19 +28,19 @@
   - 修正：Firefox起動時に複数のタブが存在すると閉じることがある問題  
     より高機能な[**Duplicate Tabs Closer**](https://addons.mozilla.org/ja/firefox/addon/duplicate-tabs-closer/)がおすすめです。  
 
-なお、現在AMOで公開されていて改変版が無いオリジナルのこしあんアドオンは以下の二つになります。  
+なお、現在AMOで公開されていて改変版が無いオリジナルの「こしあん」は下の二つになります。  
 上の改変版と併用することが出来ます。
 
 * [**KOSHIAN メール欄を表示**](https://addons.mozilla.org/ja/firefox/addon/koshian-show-mail/) － メール欄を表示します  
 * [**KOSHIAN 連投抑制**](https://addons.mozilla.org/ja/firefox/addon/koshian-%E9%80%A3%E6%8A%95%E6%8A%91%E5%88%B6/) － 連投を抑制します  
 
-下のアドオンは自作ですが、こしあんアドオンと連携しているのでこしあん名義で公開しています。  
+下のアドオンは自作ですが、他の「こしあん」と連携しているので「こしあん」の名前で公開しています。  
 * [**KOSHIAN 画像保存ボタン**](https://github.com/akoya-tomo/koshian_image_save_button#-koshian-画像保存ボタン) － 画像（動画）ファイル名の横に保存ボタンを追加  
 
 ## <a name="section2">ふたば支援ユーザースクリプト
 ふたば☆ちゃんねるの閲覧を支援するユーザースクリプトです。  
 ユーザースクリプトが動作する環境なら一部を除いてブラウザやアドオンに関わらず使用できます。  
-#### KOSHIAN リロード拡張（改）アドオン専用
+#### KOSHIAN リロード拡張（改）専用
 * [**futaba auto reloader K**](https://greasyfork.org/ja/scripts/36235-futaba-auto-reloader-k) \(GreasyFork\) - スレを自動更新し、新着レス数やスレ消滅をタブに表示  
 #### 汎用（一部のアドオンを除く）
 * [**futaba thread highlighter K**](https://greasyfork.org/ja/scripts/36639-futaba-thread-highlighter-k) \(GreasyFork\) - カタログで検索ワードや既読スレをピックアップ  
@@ -49,14 +49,14 @@
 * [**futaba move to catalog**](https://greasyfork.org/ja/scripts/36988-futaba-move-to-catalog) \(GreasyFork\) - ダブルクリックでスレとカタログ間を移動  
 * [**futaba favicon changer**](https://greasyfork.org/ja/scripts/39342-futaba-favicon-changer) \(GreasyFork\) - ファビコンをスレ画像に変更  
 * [**futaba quick post**](https://greasyfork.org/ja/scripts/38262-futaba-quick-post) \(GreasyFork\) - shift + enterキーでレス送信    
-#### ふたクロアドオン専用
+#### ふたクロ専用
 * [**futaba new res counter**](https://greasyfork.org/ja/scripts/37021-futaba-new-res-counter) \(GreasyFork\)　- LIVE中のタブに新着レス数やスレ消滅を表示  
-#### おまけ（こしあんアドオン暫定対応）
+#### おまけ（こしあん暫定対応）
 * [**futaba lightbox**](https://github.com/akoya-tomo/futaba_lightbox#%E3%81%AA%E3%81%AB%E3%82%B3%E3%83%AC)　- ふたば☆ちゃんねるの画像をギャラリー風に表示  
-  - himuro_majika氏の[futaba lightbox](https://github.com/himuro-majika/futaba_lightbox)をこしあんに暫定的に対応。  
+  - himuro_majika氏の[futaba lightbox](https://github.com/himuro-majika/futaba_lightbox)を「こしあん」に暫定的に対応。  
 ## <a name="section0">注意事項
-* 2018年3月31日以前にインストールされたこしあん改アドオンはアドオンの自動更新が有効になっていない場合があります。最新バージョンに自動更新されていない場合はお手数ですが手動で最新バージョンを上書きでインストールして下さい。（設定は残るので再設定は不要です）  
-* こしあんアドオンの開発者であるPachira氏はこの改変には全く関与しておりません。 全く関係ない人物が勝手に改変しています。Pachira氏はオリジナル版の開発の中断を宣言していて、その際の「複製･改造もOK」とのお言葉に甘えて改変を行っています。  
+* 2018年3月31日以前にインストールされた「こしあん」改変版はアドオンの自動更新が有効になっていない場合があります。最新バージョンに自動更新されていない場合はお手数ですが手動で最新バージョンを上書きでインストールして下さい。（設定は残るので再設定は不要です）  
+* 「こしあん」の開発者であるPachira氏はこの改変には全く関与しておりません。 全く関係ない人物が勝手に改変しています。Pachira氏はオリジナル版の開発の中断を宣言していて、その際の「複製･改造もOK」とのお言葉に甘えて改変を行っています。  
 * GitHub上にオリジナル版のリポジトリが無く、またオリジナル版との混同を避けるため、改変したアドオンには区別がつくように名称に「改」「kai」を付けています。  
 ## <a name="section3">お問い合わせ
 [Twitter](https://twitter.com/akoya_tomo/)または各リポジトリのIssuesからお気軽にどうぞ。  
