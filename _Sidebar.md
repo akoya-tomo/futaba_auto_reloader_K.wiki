@@ -1,11 +1,11 @@
-## [ふたば支援ツール](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki/)
-* [「こしあん」改変版](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#section1)
-* [ふたば支援ユーザースクリプト](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#section2)
-* [注意事項](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#section0)
-* [お問い合わせ](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#section3)
+## [ふたば支援ツール](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#-ふたば支援ツール)
+* [「こしあん」改変版](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#-「こしあん」改変版)
+* [ふたば支援ユーザースクリプト](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#-ふたば支援ユーザースクリプト)
+* [注意事項](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#注意事項)
+* [お問い合わせ](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#お問い合わせ)
 ## 更新履歴
-2018/06/21  
-* [KOSHIAN 引用をポップアップで表示 改 v1.5.1](https://github.com/akoya-tomo/koshian_popup_quote_kai/)  
+2018/06/22  
+* [KOSHIAN 引用をポップアップで表示 改 v1.5.2](https://github.com/akoya-tomo/koshian_popup_quote_kai/)  
 
 2018/06/20  
 * [KOSHIAN 画像保存ボタン v1.0.0](https://github.com/akoya-tomo/koshian_image_save_button/)  
