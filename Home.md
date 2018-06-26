@@ -1,7 +1,7 @@
 ## <sub><img src="images/futaba_icon_48.png"></sub> ふたば支援ツール
 ふたば☆ちゃんねるをFirefox Quantumで閲覧するのに便利なアドオン「[こしあん](https://addons.mozilla.org/ja/firefox/user/anonymous-a0bba9187b568f98732d22d51c5955a6/)」の非公式改変版を公開しています。  
 また[himuro\_majika](https://github.com/himuro-majika)氏の[ふたば支援ユーザースクリプト](https://greasyfork.org/ja/scripts?set=2445)の改変版や自作の小物のユーザースクリプトも公開しています。スレの自動更新やカタログでスレ本文を監視してピックアップなどの便利な機能が追加できます。  
-## <a name="section1"><sub><img src="images/addon_icon_48.png"></sub>「こしあん」改変版
+## <a name="section1"><sub><img src="images/addon_icon_48.png"></sub> 「こしあん」改変版
 ふたば閲覧Firefoxアドオン「[こしあん](https://addons.mozilla.org/ja/firefox/user/anonymous-a0bba9187b568f98732d22d51c5955a6/)」を小改変したもので、オリジナルと置き換えて使用できます。  
 「こしあん」は機能ごとにアドオンが分かれているので、必要な機能のアドオンをインストールして下さい。  
 * [**KOSHIAN リロード拡張 改**](https://github.com/akoya-tomo/koshian_reload_futaba_kai#-koshian-%E3%83%AA%E3%83%AD%E3%83%BC%E3%83%89%E6%8B%A1%E5%BC%B5-%E6%94%B9) － マウスホイールでリロード・ページ更新せずに新着レス取得
@@ -37,7 +37,7 @@
 下のアドオンは自作ですが、他の「こしあん」と連携しているので「こしあん」の名前で公開しています。  
 * [**KOSHIAN 画像保存ボタン**](https://github.com/akoya-tomo/koshian_image_save_button#-koshian-画像保存ボタン) － 画像（動画）ファイル名の横に保存ボタンを追加  
 
-## <a name="section2"><sub><img src="images/userscript_icon_48.png"></sub>ふたば支援ユーザースクリプト
+## <a name="section2"><sub><img src="images/userscript_icon_48.png"></sub> ふたば支援ユーザースクリプト
 ふたば☆ちゃんねるの閲覧を支援するユーザースクリプトです。  
 ユーザースクリプトが動作する環境なら一部を除いてブラウザやアドオンに関わらず使用できます。  
 #### KOSHIAN リロード拡張（改）専用
