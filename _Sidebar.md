@@ -7,6 +7,7 @@
 2018/06/29  
 * [KOSHIAN リロード拡張 改 v1.6.2](https://github.com/akoya-tomo/koshian_reload_futaba_kai/)  
 * [KOSHIAN カタログの画像をポップアップで表示 改 v1.4.1](https://github.com/akoya-tomo/koshian_image_popuper_kai/)  
+* [KOSHIAN Catalog Marker kai v1.2.2](https://github.com/akoya-tomo/koshian_catalog_marker_kai/)  
 
 2018/06/28  
 * [KOSHIAN 引用をポップアップで表示 改 v1.6.0](https://github.com/akoya-tomo/koshian_popup_quote_kai/)  
@@ -39,9 +40,6 @@
 
 2018/04/02  
 * [futaba lightbox （こしあん暫定対応）](https://github.com/akoya-tomo/futaba_lightbox/)  
-
-2018/03/31  
-* [KOSHIAN Catalog Marker kai v1.2.1](https://github.com/akoya-tomo/koshian_catalog_marker_kai/)  
 
 2018/03/25  
 * [KOSHIAN 返信フォーム拡張 改 v0.1.0](https://github.com/akoya-tomo/koshian_form_futaba_kai/)  
