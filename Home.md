@@ -10,7 +10,7 @@ KOSHIANは機能ごとにアドオンが分かれているので、必要な機�
   - 追加：画像ファイル名やレスNo.の引用・引用メニューに"ID･IP"・"No."を追加  
 * [**KOSHIAN 引用をポップアップで表示 改**](https://github.com/akoya-tomo/koshian_popup_quote_kai#-koshian-引用をポップアップで表示-改) － 引用元をポップアップ表示  
   - 追加：選択文字列から引用元ポップアップ・数字だけの文字列をレスNo.やファイル名として引用元ポップアップ  
-* [**KOSHIAN カタログの画像をポップアップで表示 改**](https://github.com/akoya-tomo/koshian_image_popuper_kai#koshian-%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0%E3%81%AE%E7%94%BB%E5%83%8F%E3%82%92%E3%83%9D%E3%83%83%E3%83%97%E3%82%A2%E3%83%83%E3%83%97%E3%81%A7%E8%A1%A8%E7%A4%BA-%E6%94%B9) － カタログのスレ画をポップアップ表示  
+* [**KOSHIAN カタログの画像をポップアップで表示 改**](https://github.com/akoya-tomo/koshian_image_popuper_kai#-koshian-%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0%E3%81%AE%E7%94%BB%E5%83%8F%E3%82%92%E3%83%9D%E3%83%83%E3%83%97%E3%82%A2%E3%83%83%E3%83%97%E3%81%A7%E8%A1%A8%E7%A4%BA-%E6%94%B9) － カタログのスレ画をポップアップ表示  
   - 追加：ポップアップにスレ本文とレス数表示・ポップアップをクリックでスレを開く・ポップアップ画像にサムネを使用  
 * [**KOSHIAN 返信フォームを固定 改**](https://github.com/akoya-tomo/koshian_float_form_kai#koshian-%E8%BF%94%E4%BF%A1%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E3%82%92%E5%9B%BA%E5%AE%9A-%E6%94%B9) － 返信フォームの位置を固定  
   - 追加：返信フォームの幅の設定  
@@ -20,9 +20,9 @@ KOSHIANは機能ごとにアドオンが分かれているので、必要な機�
   - 追加：引用された塩のファイル名をリンク作成しない・プレビューをクリックで画像を開く  
 * [**KOSHIAN NG 改**](https://github.com/akoya-tomo/koshian_ng_kai#koshian-ng-%E6%94%B9) － NGワードを表示しないようにする  
   - 追加：判定範囲にメール欄、題名、Name、ID、IPを追加・NGワードの「大文字/小文字を区別しない」設定・ツールバーボタンからNGワードを登録  
-* [**KOSHIAN delフォームをポップアップで開く 改**](https://github.com/akoya-tomo/koshian_del_kai#koshian-del%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E3%82%92%E3%83%9D%E3%83%83%E3%83%97%E3%82%A2%E3%83%83%E3%83%97%E3%81%A7%E9%96%8B%E3%81%8F-%E6%94%B9) － delフォームをポップアップで開く  
+* [**KOSHIAN delフォームをポップアップで開く 改**](https://github.com/akoya-tomo/koshian_del_kai#-koshian-del%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E3%82%92%E3%83%9D%E3%83%83%E3%83%97%E3%82%A2%E3%83%83%E3%83%97%E3%81%A7%E9%96%8B%E3%81%8F-%E6%94%B9) － delフォームをポップアップで開く  
   - 追加：カタログからdelフォームをポップアップで開く・カタログでdelしたスレを非表示にする  
-* [**KOSHIAN Catalog Marker kai**](https://github.com/akoya-tomo/koshian_catalog_marker_kai#koshian-catalog-marker-kai) － カタログで開いたスレをマーク・レスの増加数を表示  
+* [**KOSHIAN Catalog Marker kai**](https://github.com/akoya-tomo/koshian_catalog_marker_kai#-koshian-catalog-marker-kai) － カタログで開いたスレをマーク・レスの増加数を表示  
   - 修正：開いたスレやレス数の情報がクリアされるタイミング・「合間合間に」で消した既読スレが表示される問題  
 * [~~Move　to　an　already　opened　tab　kai~~](https://github.com/akoya-tomo/move_to_an_already_opened_tab_kai#move_to_an_already_opened_tab_kai) － 既に開いている同じタブへ移動  
   - 修正：Firefox起動時に複数のタブが存在すると閉じることがある問題  
