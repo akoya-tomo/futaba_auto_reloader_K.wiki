@@ -6,6 +6,7 @@
 ## 更新履歴
 2018/06/29  
 * [KOSHIAN リロード拡張 改 v1.6.2](https://github.com/akoya-tomo/koshian_reload_futaba_kai/)  
+* [KOSHIAN カタログの画像をポップアップで表示 改 v1.4.1](https://github.com/akoya-tomo/koshian_image_popuper_kai/)  
 
 2018/06/28  
 * [KOSHIAN 引用をポップアップで表示 改 v1.6.0](https://github.com/akoya-tomo/koshian_popup_quote_kai/)  
@@ -25,9 +26,6 @@
 
 2018/06/08  
 * [KOSHIAN 返信フォームを固定 改 v1.1.0](https://github.com/akoya-tomo/koshian_float_form_kai/)  
-
-2018/06/04  
-* [KOSHIAN カタログの画像をポップアップで表示 改 v1.4.0](https://github.com/akoya-tomo/koshian_image_popuper_kai/)  
 
 2018/06/01  
 * [KOSHIAN 自動リンク生成 改 v1.1.3](https://github.com/akoya-tomo/koshian_autolink_futaba_kai/)  
