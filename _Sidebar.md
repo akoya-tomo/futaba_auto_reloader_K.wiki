@@ -1,4 +1,4 @@
-## [ふたば支援ツール](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#-ふたば支援ツール)
+## [ふたば閲覧支援ツール](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#-ふたば閲覧支援ツール)
 * [KOSHIAN改変版](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#-koshian改変版)
 * [ふたば支援ユーザースクリプト](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#-ふたば支援ユーザースクリプト)
 * [注意事項](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#注意事項)
