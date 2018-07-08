@@ -1,4 +1,4 @@
-## <sub><img src="images/futaba_icon_48.png"></sub> ふたば閲覧支援ページ
+## <sub><img src="images/futaba_icon_48.png"></sub> ふたば閲覧支援ツール
 ふたば☆ちゃんねるをFirefox Quantumで閲覧するのに便利なアドオン[KOSHIAN](https://addons.mozilla.org/ja/firefox/user/anonymous-a0bba9187b568f98732d22d51c5955a6/)（こしあん）の非公式改変版を公開しています。  
 また[himuro\_majika](https://github.com/himuro-majika)氏の[ふたば支援ユーザースクリプト](https://greasyfork.org/ja/scripts?set=2445)の改変版や自作の小物のユーザースクリプトも公開しています。スレの自動更新やカタログでスレ本文を監視してピックアップなどの便利な機能が追加できます。  
 ## <sub><img src="images/addon_icon_48.png"></sub> KOSHIAN改変版
