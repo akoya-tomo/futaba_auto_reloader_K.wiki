@@ -51,7 +51,7 @@ KOSHIANは機能ごとにアドオンが分かれているので、必要な機�
 * [**futaba quick post**](https://greasyfork.org/ja/scripts/38262-futaba-quick-post) \(GreasyFork\) - shift + enterキーでレス送信    
 #### ふたクロ専用
 * [**futaba new res counter**](https://greasyfork.org/ja/scripts/37021-futaba-new-res-counter) \(GreasyFork\)　- LIVE中のタブに新着レス数やスレ消滅を表示  
-#### おまけ（KOSHIAN暫定対応）
+#### KOSHIAN暫定対応
 * [**futaba lightbox**](https://github.com/akoya-tomo/futaba_lightbox#%E3%81%AA%E3%81%AB%E3%82%B3%E3%83%AC)　- ふたば☆ちゃんねるの画像をギャラリー風に表示  
   - himuro_majika氏の[futaba lightbox](https://github.com/himuro-majika/futaba_lightbox)をKOSHIANに暫定的に対応。  
 ## 注意事項
