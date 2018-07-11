@@ -4,6 +4,9 @@
 * [注意事項](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#注意事項)
 * [お問い合わせ](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#お問い合わせ)
 ## 更新履歴
+2018/07/12  
+* [KOSHIAN delフォームをポップアップで開く 改 v2.0.0](https://github.com/akoya-tomo/koshian_del_kai/)  
+
 2018/07/10  
 * [futaba catalog NG v1.4.1](https://github.com/akoya-tomo/futaba_catalog_NG/)  
 
@@ -16,7 +19,6 @@
 
 2018/06/29  
 * [KOSHIAN リロード拡張 改 v1.6.2](https://github.com/akoya-tomo/koshian_reload_futaba_kai/)  
-* [KOSHIAN delフォームをポップアップで開く 改 v1.0.1](https://github.com/akoya-tomo/koshian_del_kai/)  
 
 2018/06/28  
 * [KOSHIAN 引用をポップアップで表示 改 v1.6.0](https://github.com/akoya-tomo/koshian_popup_quote_kai/)  
