@@ -43,7 +43,7 @@
 * [KOSHIAN NG 改 v1.2.1](https://github.com/akoya-tomo/koshian_ng_kai/)  
 
 2018/04/02  
-* [futaba lightbox （こしあん暫定対応）](https://github.com/akoya-tomo/futaba_lightbox/)  
+* [futaba lightbox （KOSHIAN暫定対応）](https://github.com/akoya-tomo/futaba_lightbox/)  
 
 2018/03/25  
 * [KOSHIAN 返信フォーム拡張 改 v0.1.0](https://github.com/akoya-tomo/koshian_form_futaba_kai/)  
