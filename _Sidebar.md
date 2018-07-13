@@ -5,7 +5,7 @@
 * [お問い合わせ](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#お問い合わせ)
 ## 更新履歴
 2018/07/14  
-* [futaba thread highlighter K v1.6.6rev13](https://github.com/akoya-tomo/futaba_thread_highlighter_K/)  
+* [futaba thread highlighter K v1.6.6rev14](https://github.com/akoya-tomo/futaba_thread_highlighter_K/)  
 
 2018/07/12  
 * [KOSHIAN delフォームをポップアップで開く 改 v2.0.1](https://github.com/akoya-tomo/koshian_del_kai/)  
