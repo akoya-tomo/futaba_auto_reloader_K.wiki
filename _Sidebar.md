@@ -4,8 +4,8 @@
 * [注意事項](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#注意事項)
 * [お問い合わせ](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#お問い合わせ)
 ## 更新履歴
-2018/07/25  
-* [futaba form image previewer v0.4.2](https://github.com/akoya-tomo/futaba_form_image_previewer/)  
+2018/07/26  
+* [futaba form image previewer v0.4.3](https://github.com/akoya-tomo/futaba_form_image_previewer/)  
 
 2018/07/14  
 * [futaba thread highlighter K v1.6.6rev14](https://github.com/akoya-tomo/futaba_thread_highlighter_K/)  
