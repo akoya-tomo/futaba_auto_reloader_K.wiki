@@ -4,6 +4,9 @@
 * [注意事項](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#注意事項)
 * [お問い合わせ](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#お問い合わせ)
 ## 更新履歴
+2018/07/28  
+* [KOSHIAN 返信フォーム拡張 改 v0.2.0](https://github.com/akoya-tomo/koshian_form_futaba_kai/)  
+
 2018/07/26  
 * [futaba form image previewer v0.4.3](https://github.com/akoya-tomo/futaba_form_image_previewer/)  
 
@@ -44,9 +47,6 @@
 
 2018/04/02  
 * [futaba lightbox （KOSHIAN暫定対応）](https://github.com/akoya-tomo/futaba_lightbox/)  
-
-2018/03/25  
-* [KOSHIAN 返信フォーム拡張 改 v0.1.0](https://github.com/akoya-tomo/koshian_form_futaba_kai/)  
 
 2018/03/24  
 * [futaba favicon changer v1.0.1](https://github.com/akoya-tomo/futaba_favicon_changer/)  
