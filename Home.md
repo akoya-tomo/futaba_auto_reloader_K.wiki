@@ -18,6 +18,7 @@ KOSHIANは機能ごとにアドオンが分かれているので、必要な機�
 * [**KOSHIAN 返信フォームを固定 改**](https://github.com/akoya-tomo/koshian_float_form_kai#koshian-%E8%BF%94%E4%BF%A1%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E3%82%92%E5%9B%BA%E5%AE%9A-%E6%94%B9) － 返信フォームの位置を固定  
   - 追加：返信フォームの幅の設定  
 * [**KOSHIAN 返信フォーム拡張 改**](https://github.com/akoya-tomo/koshian_form_futaba_kai#koshian-%E8%BF%94%E4%BF%A1%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E6%8B%A1%E5%BC%B5-%E6%94%B9) － 返信した後のページのリロードを抑制  
+  - 追加：返信時に状態やエラーメッセージを表示  
   - 修正：返信後に添付ファイルがクリアされない問題  
 * [**KOSHIAN 自動リンク生成 改**](https://github.com/akoya-tomo/koshian_autolink_futaba_kai#koshian-%E8%87%AA%E5%8B%95%E3%83%AA%E3%83%B3%E3%82%AF%E7%94%9F%E6%88%90-%E6%94%B9) － URLや塩のファイル名からリンクを作成  
   - 追加：引用された塩のファイル名をリンク作成しない・プレビューをクリックで画像を開く  
