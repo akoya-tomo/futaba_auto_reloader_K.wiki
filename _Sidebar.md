@@ -4,7 +4,7 @@
 * [注意事項](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#注意事項)
 * [お問い合わせ](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#お問い合わせ)
 ## 更新履歴
-2018/07/28  
+2018/07/31  
 * [KOSHIAN 返信フォーム拡張 改 v0.2.1](https://github.com/akoya-tomo/koshian_form_futaba_kai/)  
 
 2018/07/28  
