@@ -56,15 +56,11 @@ KOSHIANは機能ごとにアドオンが分かれているので、必要な機�
 #### KOSHIAN暫定対応
 * [**futaba lightbox**](https://github.com/akoya-tomo/futaba_lightbox#%E3%81%AA%E3%81%AB%E3%82%B3%E3%83%AC)　- ふたば☆ちゃんねるの画像をギャラリー風に表示  
   - himuro_majika氏の[futaba lightbox](https://github.com/himuro-majika/futaba_lightbox)をKOSHIANに暫定的に対応。  
-　  
+　 
 ## 注意事項
 * 2018年3月31日以前にインストールされたKOSHIAN改変版はアドオンの自動更新が有効になっていない場合があります。最新バージョンに自動更新されていない場合はお手数ですが手動で最新バージョンを上書きでインストールして下さい。（設定は残るので再設定は不要です）  
 * KOSHIANの開発者である[Pachira](https://addons.mozilla.org/ja/firefox/user/anonymous-a0bba9187b568f98732d22d51c5955a6/)氏はこの改変には全く関与しておりません。 全く関係ない人物が勝手に改変しています。Pachira氏がimgのKOSHIANスレでオリジナル版の開発の中断を宣言した際の「複製･改造もOK」とのお言葉に甘えて改変を行っています。  
 * GitHub上にオリジナル版のリポジトリが無く、またオリジナル版との混同を避けるため、改変したアドオンには区別がつくように名称に「改」「kai」を付けています。  
-　    
-## お願い
-* ~~Pachira氏が塩に上げていたKOSHIANのソースをお持ちの方がいましたらご連絡下さい。~~  
-  Pachira氏からソースをご提供頂きました。ありがとうございました。  
-　  
+　 
 ## お問い合わせ
 [Twitter](https://twitter.com/akoya_tomo/)または各リポジトリのIssuesからお気軽にどうぞ。  
