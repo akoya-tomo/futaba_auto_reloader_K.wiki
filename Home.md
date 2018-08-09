@@ -26,7 +26,7 @@ KOSHIANは機能ごとにアドオンが分かれているので、必要な機�
   - 追加：判定範囲にメール欄、題名、Name、ID、IPを追加・NGワードの「大文字/小文字を区別しない」設定・ツールバーボタンからNGワードを登録  
 * [**KOSHIAN delフォームをポップアップで開く 改**](https://github.com/akoya-tomo/koshian_del_kai#-koshian-delフォームをポップアップで開く-改) － delフォームをポップアップで開く  
   - 追加：カタログからdelフォームをポップアップで開く・カタログでdelしたスレを非表示にする  
-* [~~Move　to　an　already　opened　tab　kai~~](https://github.com/akoya-tomo/move_to_an_already_opened_tab_kai#move_to_an_already_opened_tab_kai) － 既に開いている同じタブへ移動  
+* [~~Move　to　an　already　opened　tab　kai~~](https://github.com/akoya-tomo/move_to_an_already_opened_tab_kai#-move_to_an_already_opened_tab_kai) － 既に開いている同じタブへ移動  
   - 修正：Firefox起動時に複数のタブが存在すると閉じることがある問題  
     より高機能な[**Duplicate Tabs Closer**](https://addons.mozilla.org/ja/firefox/addon/duplicate-tabs-closer/)がおすすめです。  
 
