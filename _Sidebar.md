@@ -5,7 +5,9 @@
 * [お問い合わせ](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#お問い合わせ)
 ## 更新履歴
 2018/08/06  
-* [KOSHIAN 返信フォームを固定 改 v1.2.1](https://github.com/akoya-tomo/koshian_float_form_kai/)  
+* [KOSHIAN 返信フォームを固定 改 v1.3.0](https://github.com/akoya-tomo/koshian_float_form_kai/)  
+
+2018/08/06  
 * [KOSHIAN 返信フォーム拡張 改 v1.0.1](https://github.com/akoya-tomo/koshian_form_futaba_kai/)  
 
 2018/07/28  
