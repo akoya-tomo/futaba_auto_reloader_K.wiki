@@ -15,16 +15,16 @@ KOSHIANは機能ごとにアドオンが分かれているので、必要な機�
   - 変更：[futaba thread highlighter K](https://greasyfork.org/ja/scripts/36235-futaba-auto-reloader-k)で既読スレをピックアップできるように変更  
 * [**KOSHIAN カタログの画像をポップアップで表示 改**](https://github.com/akoya-tomo/koshian_image_popuper_kai#-koshian-カタログの画像をポップアップで表示-改) － カタログのスレ画をポップアップ表示  
   - 追加：ポップアップにスレ本文とレス数表示・ポップアップをクリックでスレを開く・ポップアップ画像にサムネを使用  
-* [**KOSHIAN 返信フォームを固定 改**](https://github.com/akoya-tomo/koshian_float_form_kai#koshian-%E8%BF%94%E4%BF%A1%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E3%82%92%E5%9B%BA%E5%AE%9A-%E6%94%B9) － 返信フォームの位置を固定  
-  - 追加：返信フォームの幅、位置の変更・返信でフォームを閉じる・スレを開くときフォームをロック  
-* [**KOSHIAN 返信フォーム拡張 改**](https://github.com/akoya-tomo/koshian_form_futaba_kai#koshian-%E8%BF%94%E4%BF%A1%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E6%8B%A1%E5%BC%B5-%E6%94%B9) － 返信した後のページのリロードを抑制  
+* [**KOSHIAN 返信フォームを固定 改**](https://github.com/akoya-tomo/koshian_float_form_kai#-koshian-返信フォームを固定-改) － 返信フォームの位置を固定  
+  - 追加：返信フォームの幅、位置の変更・返信したらフォームを隠す・スレを開くときフォームをロック  
+* [**KOSHIAN 返信フォーム拡張 改**](https://github.com/akoya-tomo/koshian_form_futaba_kai#-koshian-%E8%BF%94%E4%BF%A1%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E6%8B%A1%E5%BC%B5-%E6%94%B9) － 返信した後のページのリロードを抑制  
   - 追加：添付ファイルの[貼り付け][クリア]ボタン、プレビュー、ドロップエリア追加・返信時に状態やエラーメッセージを表示  
   - 修正：返信後に添付ファイルがクリアされない問題  
-* [**KOSHIAN 自動リンク生成 改**](https://github.com/akoya-tomo/koshian_autolink_futaba_kai#koshian-%E8%87%AA%E5%8B%95%E3%83%AA%E3%83%B3%E3%82%AF%E7%94%9F%E6%88%90-%E6%94%B9) － URLや塩のファイル名からリンクを作成  
+* [**KOSHIAN 自動リンク生成 改**](https://github.com/akoya-tomo/koshian_autolink_futaba_kai#-koshian-自動リンク生成-改) － URLや塩のファイル名からリンクを作成  
   - 追加：引用された塩のファイル名をリンク作成しない・プレビューをクリックで画像を開く  
-* [**KOSHIAN NG 改**](https://github.com/akoya-tomo/koshian_ng_kai#koshian-ng-%E6%94%B9) － NGワードを表示しないようにする  
+* [**KOSHIAN NG 改**](https://github.com/akoya-tomo/koshian_ng_kai#-koshian-ng-改) － NGワードを表示しないようにする  
   - 追加：判定範囲にメール欄、題名、Name、ID、IPを追加・NGワードの「大文字/小文字を区別しない」設定・ツールバーボタンからNGワードを登録  
-* [**KOSHIAN delフォームをポップアップで開く 改**](https://github.com/akoya-tomo/koshian_del_kai#-koshian-del%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E3%82%92%E3%83%9D%E3%83%83%E3%83%97%E3%82%A2%E3%83%83%E3%83%97%E3%81%A7%E9%96%8B%E3%81%8F-%E6%94%B9) － delフォームをポップアップで開く  
+* [**KOSHIAN delフォームをポップアップで開く 改**](https://github.com/akoya-tomo/koshian_del_kai#-koshian-delフォームをポップアップで開く-改) － delフォームをポップアップで開く  
   - 追加：カタログからdelフォームをポップアップで開く・カタログでdelしたスレを非表示にする  
 * [~~Move　to　an　already　opened　tab　kai~~](https://github.com/akoya-tomo/move_to_an_already_opened_tab_kai#move_to_an_already_opened_tab_kai) － 既に開いている同じタブへ移動  
   - 修正：Firefox起動時に複数のタブが存在すると閉じることがある問題  
