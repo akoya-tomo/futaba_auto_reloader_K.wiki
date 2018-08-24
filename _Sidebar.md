@@ -4,6 +4,9 @@
 * [注意事項](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#注意事項)
 * [お問い合わせ](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#お問い合わせ)
 ## 更新履歴
+2018/08/25  
+* [KOSHIAN 自動リンク生成 改 v1.2.0](https://github.com/akoya-tomo/koshian_autolink_futaba_kai/)  
+
 2018/08/22  
 * [KOSHIAN delフォームをポップアップで開く 改 v2.0.3](https://github.com/akoya-tomo/koshian_del_kai/)  
 
@@ -12,9 +15,6 @@
 
 2018/08/13  
 * [futaba thread highlighter K v1.6.6rev15](https://github.com/akoya-tomo/futaba_thread_highlighter_K/)  
-
-2018/08/11  
-* [KOSHIAN 自動リンク生成 改 v1.2.0](https://github.com/akoya-tomo/koshian_autolink_futaba_kai/)  
 
 2018/08/09  
 * [KOSHIAN 返信フォームを固定 改 v1.3.5](https://github.com/akoya-tomo/koshian_float_form_kai/)  
