@@ -6,10 +6,10 @@
 ## 更新履歴
 2018/09/07  
 * [KOSHIAN 引用をポップアップで表示 改 v1.6.1](https://github.com/akoya-tomo/koshian_popup_quote_kai/)  
+* [futaba thread highlighter K v1.6.6rev17](https://github.com/akoya-tomo/futaba_thread_highlighter_K/)  
 
 2018/09/04  
 * [futaba catalog NG v1.5.0](https://github.com/akoya-tomo/futaba_catalog_NG/)  
-* [futaba thread highlighter K v1.6.6rev16](https://github.com/akoya-tomo/futaba_thread_highlighter_K/)  
 
 2018/09/02  
 * [KOSHIAN 引用メニュー 改 v1.5.0](https://github.com/akoya-tomo/koshian_quote_futaba_kai/)  
