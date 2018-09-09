@@ -1,9 +1,5 @@
 [赤福Extended版](https://toshiakisp.github.io/akahuku-firefox-sp/)と併用可能なKOSHIAN改アドオンやふたば支援スクリプトは以下の通りです。  
 ## 動作確認できたもの　\(動作環境： Windows10 April 2018 Update + Firefox 62.0\)  
-* [KOSHIAN カタログの画像をポップアップで表示 改](https://github.com/akoya-tomo/koshian_image_popuper_kai/)  
-  カタログの画像ポップアップで動画再生したいときに。
-  - 赤福のオプション「カタログ1 → ズーム」は無効にすること。  
-  - KOSHIAN改の「ポップアップのリンクを有効」オプションは無効を推奨。  
 * [KOSHIAN delフォームをポップアップで開く 改](https://github.com/akoya-tomo/koshian_del_kai/)  
   カタログから直接del送信したいときに。
   - 赤福のオプション「リンク → delフォームをインラインで開く」を有効にすること。  
@@ -21,6 +17,13 @@
   - 赤福の「フォーム → その他 → 添付ファイルをプレビュー」を無効にすること。  
 * [futaba move to catalog](https://github.com/akoya-tomo/futaba_move_to_catalog/)  
   レス送信モードのページからダブルクリックでカタログに移動したいときに。  
+
+## 一部動作に問題があるもの（修正予定）  
+* [KOSHIAN カタログの画像をポップアップで表示 改](https://github.com/akoya-tomo/koshian_image_popuper_kai/)  
+  （不具合）赤福の「最新に更新」で新着したスレの画像がポップアップしない  
+  カタログの画像ポップアップで動画再生したいときに。
+  - 赤福のオプション「カタログ1 → ズーム」は無効にすること。  
+  - KOSHIAN改の「ポップアップのリンクを有効」オプションは無効を推奨。  
 
 ## 動作しないもの
 * KOSHIAN 返信フォーム拡張 改
