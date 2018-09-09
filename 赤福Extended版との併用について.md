@@ -31,7 +31,7 @@
 * futaba auto reloader K
   - KOSHIAN リロード拡張（改）専用の為[futaba auto reloader](https://github.com/himuro-majika/futaba_auto_reloader)をご利用ください。
 
-## 赤福Extended版に実装されていて不要な物
+## 赤福Extended版に実装されていて不要なもの
 * KOSHIAN リロード拡張 改
 * KOSHIAN 引用メニュー 改
 * KOSHIAN 引用をポップアップで表示 改
