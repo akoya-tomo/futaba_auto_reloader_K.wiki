@@ -8,7 +8,7 @@
   カタログから直接del送信したいときに。
 * [KOSHIAN NG 改](https://github.com/akoya-tomo/koshian_ng_kai/)  
   レス送信モードでレスをNGにして非表示にしたいときに。
-* [KOSHIAN 画像保存ボタン](https://github.com/akoya-tomo/koshian_image_save_button/)
+* [KOSHIAN 画像保存ボタン](https://github.com/akoya-tomo/koshian_image_save_button/)  
   ボタンをクリックでファイル保存ダイアログを開きたいときに。
 * [futaba thread highlighter K](https://greasyfork.org/ja/scripts/36639-futaba-thread-highlighter-k)  
   スレ本文をキーワードで検索してピックアップしたり、既読スレをピックアップしたいときに。
