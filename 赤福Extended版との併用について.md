@@ -1,21 +1,34 @@
-[赤福Extended版](https://toshiakisp.github.io/akahuku-firefox-sp/)と併用可能なKOSHIAN改アドオンやふたば支援スクリプトは以下の通りです。
-## 開発者の環境で動作確認できたもの
-* KOSHIAN カタログの画像をポップアップで表示 改
-  - カタログの画像ポップアップで動画再生したいときに。
-* KOSHIAN delフォームをポップアップで開く 改
-  - カタログから直接del送信したいときに。
-* KOSHIAN NG 改
-  - レス送信モードでNG機能を使いたいときに。
-* futaba thread highlighter K
-* futaba catalog NG
-* futaba move to catalog
+[赤福Extended版](https://toshiakisp.github.io/akahuku-firefox-sp/)と併用可能なKOSHIAN改アドオンやふたば支援スクリプトは以下の通りです。  
+## 開発者の環境で動作確認できたもの　\(Windows10 April 2018 Update + Firefox 62.0\)  
+* [KOSHIAN カタログの画像をポップアップで表示 改](https://github.com/akoya-tomo/koshian_image_popuper_kai/)  
+  カタログの画像ポップアップで動画再生したいときに。
+  - 赤福のオプション「カタログ1 → ズーム」は無効を推奨  
+  - KOSHIAN改の「ポップアップのリンクを有効」オプションは無効を推奨  
+* [KOSHIAN delフォームをポップアップで開く 改](https://github.com/akoya-tomo/koshian_del_kai/)  
+  カタログから直接del送信したいときに。
+* [KOSHIAN NG 改](https://github.com/akoya-tomo/koshian_ng_kai/)  
+  レス送信モードでレスをNGにして非表示にしたいときに。
+* [KOSHIAN 画像保存ボタン](https://github.com/akoya-tomo/koshian_image_save_button/)
+  ボタンをクリックでファイル保存ダイアログを開きたいときに。
+* [futaba thread highlighter K](https://greasyfork.org/ja/scripts/36639-futaba-thread-highlighter-k)  
+  スレ本文をキーワードで検索してピックアップしたり、既読スレをピックアップしたいときに。
+* [futaba catalog NG](https://github.com/akoya-tomo/futaba_catalog_NG/)  
+  カタログでスレの本文や画像でNGにして非表示にしたいとき。  
+* [futaba move to catalog](https://github.com/akoya-tomo/futaba_move_to_catalog/)  
+  レス送信モードのページからダブルクリックでカタログに移動したいとき  
 
 ## 動作しないもの
+* KOSHIAN 返信フォーム拡張 改
+  - [貼り付け]ボタン・プレビューは動作しましたが、送信後のページ更新に失敗しました。
 * futaba auto reloader K
-  - KOSHIAN専用の為[futaba auto reloader]()をご利用ください。
+  - KOSHIAN リロード拡張（改）専用の為[futaba auto reloader](https://github.com/himuro-majika/futaba_auto_reloader)をご利用ください。
 
 ## 赤福Extended版に実装されていて不要な物
 * KOSHIAN リロード拡張 改
 * KOSHIAN 引用メニュー 改
-* KOSHIAN 
+* KOSHIAN 引用をポップアップで表示 改
+* KOSHIAN カタログマーカー 改
+* KOSHIAN 返信フォームを固定 改
+* KOSHIAN 自動リンク生成 改
 * futaba quick post
+* futaba favicon changer
