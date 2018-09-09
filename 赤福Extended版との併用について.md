@@ -14,8 +14,11 @@
   ボタンをクリックでファイル保存ダイアログを開きたいときに。
 * [futaba thread highlighter K](https://greasyfork.org/ja/scripts/36639-futaba-thread-highlighter-k)  
   スレ本文をキーワードで検索してピックアップしたり、既読スレをピックアップしたいときに。
-* [futaba catalog NG](https://github.com/akoya-tomo/futaba_catalog_NG/)  
+* [futaba catalog NG](https://greasyfork.org/ja/scripts/37565-futaba-catalog-ng)  
   カタログでスレの本文や画像でNGにして非表示にしたいときに。  
+* [futaba form image previewer](https://greasyfork.org/ja/scripts/36659-futaba-form-image-previewer)  
+  添付ファイルのドロップエリアの設定や添付ファイルの\[クリア\]ボタンを配置したいときに。  
+  - 赤福の「フォーム → その他 → 添付ファイルをプレビュー」を無効にして下さい。    
 * [futaba move to catalog](https://github.com/akoya-tomo/futaba_move_to_catalog/)  
   レス送信モードのページからダブルクリックでカタログに移動したいときに。  
 
