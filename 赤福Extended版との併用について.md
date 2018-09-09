@@ -6,7 +6,7 @@
   - KOSHIAN改の「ポップアップのリンクを有効」オプションは無効を推奨  
 * [KOSHIAN delフォームをポップアップで開く 改](https://github.com/akoya-tomo/koshian_del_kai/)  
   カタログから直接del送信したいときに。
-  - 赤福のオプション「リンク → delフォームをインラインで開く」を有効にすること。
+  - 赤福のオプション「リンク → delフォームをインラインで開く」を有効にすること。  
     （KOSHIAN改だとレス送信モードでリロードで追加されたレスのdelがインラインで開けないため）
 * [KOSHIAN NG 改](https://github.com/akoya-tomo/koshian_ng_kai/)  
   レス送信モードでレスをNGにして非表示にしたいときに。
