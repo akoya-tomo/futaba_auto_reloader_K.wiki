@@ -1,5 +1,5 @@
 [赤福Extended版](https://toshiakisp.github.io/akahuku-firefox-sp/)と併用可能なKOSHIAN改アドオンやふたば支援スクリプトは以下の通りです。  
-## 開発者の環境で動作確認できたもの　\(Windows10 April 2018 Update + Firefox 62.0\)  
+## 動作確認できたもの　\(動作環境： Windows10 April 2018 Update + Firefox 62.0\)  
 * [KOSHIAN カタログの画像をポップアップで表示 改](https://github.com/akoya-tomo/koshian_image_popuper_kai/)  
   カタログの画像ポップアップで動画再生したいときに。
   - 赤福のオプション「カタログ1 → ズーム」は無効を推奨  
