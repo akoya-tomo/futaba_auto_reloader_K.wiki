@@ -13,9 +13,9 @@
 * [futaba thread highlighter K](https://greasyfork.org/ja/scripts/36639-futaba-thread-highlighter-k)  
   スレ本文をキーワードで検索してピックアップしたり、既読スレをピックアップしたいときに。
 * [futaba catalog NG](https://github.com/akoya-tomo/futaba_catalog_NG/)  
-  カタログでスレの本文や画像でNGにして非表示にしたいとき。  
+  カタログでスレの本文や画像でNGにして非表示にしたいときに。  
 * [futaba move to catalog](https://github.com/akoya-tomo/futaba_move_to_catalog/)  
-  レス送信モードのページからダブルクリックでカタログに移動したいとき  
+  レス送信モードのページからダブルクリックでカタログに移動したいときに。  
 
 ## 動作しないもの
 * KOSHIAN 返信フォーム拡張 改
