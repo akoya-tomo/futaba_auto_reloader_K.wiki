@@ -2,8 +2,8 @@
 ## 動作確認できたもの　\(動作環境： Windows10 April 2018 Update + Firefox 62.0\)  
 * [KOSHIAN カタログの画像をポップアップで表示 改](https://github.com/akoya-tomo/koshian_image_popuper_kai/)  
   カタログの画像ポップアップで動画再生したいときに。
-  - 赤福のオプション「カタログ1 → ズーム」は無効を推奨  
-  - KOSHIAN改の「ポップアップのリンクを有効」オプションは無効を推奨  
+  - 赤福のオプション「カタログ1 → ズーム」は無効にすること。  
+  - KOSHIAN改の「ポップアップのリンクを有効」オプションは無効を推奨。  
 * [KOSHIAN delフォームをポップアップで開く 改](https://github.com/akoya-tomo/koshian_del_kai/)  
   カタログから直接del送信したいときに。
   - 赤福のオプション「リンク → delフォームをインラインで開く」を有効にすること。  
@@ -18,7 +18,7 @@
   カタログでスレの本文や画像でNGにして非表示にしたいときに。  
 * [futaba form image previewer](https://greasyfork.org/ja/scripts/36659-futaba-form-image-previewer)  
   添付ファイルのドロップエリアの設定や添付ファイルの\[クリア\]ボタンを配置したいときに。  
-  - 赤福の「フォーム → その他 → 添付ファイルをプレビュー」を無効にして下さい。    
+  - 赤福の「フォーム → その他 → 添付ファイルをプレビュー」を無効にすること。  
 * [futaba move to catalog](https://github.com/akoya-tomo/futaba_move_to_catalog/)  
   レス送信モードのページからダブルクリックでカタログに移動したいときに。  
 
