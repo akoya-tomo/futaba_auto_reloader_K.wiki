@@ -1,42 +1,42 @@
 [赤福Extended版](https://toshiakisp.github.io/akahuku-firefox-sp/)と併用可能なKOSHIAN改アドオンやふたば支援スクリプトは以下の通りです。  
 ## 動作確認できたもの　\(動作環境： Windows10 April 2018 Update + Firefox 62.0\)  
-* [KOSHIAN delフォームをポップアップで開く 改](https://github.com/akoya-tomo/koshian_del_kai/)  
+* [**KOSHIAN delフォームをポップアップで開く 改**](https://github.com/akoya-tomo/koshian_del_kai/)  
   カタログから直接del送信したいときに。
   - 赤福のオプション「リンク → delフォームをインラインで開く」を有効にすること。  
     （KOSHIAN改だとレス送信モードでリロードで追加されたレスのdelがインラインで開けないため）
-* [KOSHIAN NG 改](https://github.com/akoya-tomo/koshian_ng_kai/)  
+* [**KOSHIAN NG 改**](https://github.com/akoya-tomo/koshian_ng_kai/)  
   レス送信モードでレスをNGにして非表示にしたいときに。
-* [KOSHIAN 画像保存ボタン](https://github.com/akoya-tomo/koshian_image_save_button/)  
+* [**KOSHIAN 画像保存ボタン**](https://github.com/akoya-tomo/koshian_image_save_button/)  
   ボタンをクリックでファイル保存ダイアログを開きたいときに。
-* [futaba thread highlighter K](https://greasyfork.org/ja/scripts/36639-futaba-thread-highlighter-k)  
+* [**futaba thread highlighter K**](https://greasyfork.org/ja/scripts/36639-futaba-thread-highlighter-k)  
   スレ本文をキーワードで検索してピックアップしたり、既読スレをピックアップしたいときに。
-* [futaba catalog NG](https://greasyfork.org/ja/scripts/37565-futaba-catalog-ng)  
+* [**futaba catalog NG**](https://greasyfork.org/ja/scripts/37565-futaba-catalog-ng)  
   カタログでスレの本文や画像でNGにして非表示にしたいときに。  
-* [futaba form image previewer](https://greasyfork.org/ja/scripts/36659-futaba-form-image-previewer)  
+* [**futaba form image previewer**](https://greasyfork.org/ja/scripts/36659-futaba-form-image-previewer)  
   添付ファイルのドロップエリアの設定や添付ファイルの\[クリア\]ボタンを配置したいときに。  
   - 赤福の「フォーム → その他 → 添付ファイルをプレビュー」を無効にすること。  
-* [futaba move to catalog](https://github.com/akoya-tomo/futaba_move_to_catalog/)  
+* [**futaba move to catalog**](https://github.com/akoya-tomo/futaba_move_to_catalog/)  
   レス送信モードのページからダブルクリックでカタログに移動したいときに。  
 
 ## 一部動作に問題があるもの（修正予定）  
-* [KOSHIAN カタログの画像をポップアップで表示 改](https://github.com/akoya-tomo/koshian_image_popuper_kai/)  
+* [**KOSHIAN カタログの画像をポップアップで表示 改**](https://github.com/akoya-tomo/koshian_image_popuper_kai/)  
   （不具合）赤福の「最新に更新」で新着したスレの画像がポップアップしない  
   カタログの画像ポップアップで動画再生したいときに。
   - 赤福のオプション「カタログ1 → ズーム」は無効にすること。  
   - KOSHIAN改の「ポップアップのリンクを有効」オプションは無効を推奨。  
 
 ## 動作しないもの
-* KOSHIAN 返信フォーム拡張 改
+* **KOSHIAN 返信フォーム拡張 改**
   - [貼り付け]ボタン・プレビューは動作しましたが、送信後のページ更新に失敗しました。
-* futaba auto reloader K
+* **futaba auto reloader K**
   - KOSHIAN リロード拡張（改）専用の為[futaba auto reloader](https://github.com/himuro-majika/futaba_auto_reloader)をご利用ください。
 
 ## 赤福Extended版に実装されていて不要なもの
-* KOSHIAN リロード拡張 改
-* KOSHIAN 引用メニュー 改
-* KOSHIAN 引用をポップアップで表示 改
-* KOSHIAN カタログマーカー 改
-* KOSHIAN 返信フォームを固定 改
-* KOSHIAN 自動リンク生成 改
-* futaba quick post
-* futaba favicon changer
+* **KOSHIAN リロード拡張 改**
+* **KOSHIAN 引用メニュー 改**
+* **KOSHIAN 引用をポップアップで表示 改**
+* **KOSHIAN カタログマーカー 改**
+* **KOSHIAN 返信フォームを固定 改**
+* **KOSHIAN 自動リンク生成 改**
+* **futaba quick post**
+* **futaba favicon changer**
