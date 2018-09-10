@@ -14,7 +14,7 @@
 * [**KOSHIAN 画像保存ボタン**](https://github.com/akoya-tomo/koshian_image_save_button/)  
   ボタンをクリックでファイル保存ダイアログを開きたいときに。
 * [**futaba thread highlighter K**](https://greasyfork.org/ja/scripts/36639-futaba-thread-highlighter-k)  
-  スレ本文をキーワードで検索してピックアップしたり、既読スレをピックアップしたいときに。
+  スレ本文をキーワードで検索してピックアップしたいときに。
 * [**futaba catalog NG**](https://greasyfork.org/ja/scripts/37565-futaba-catalog-ng)  
   カタログでスレの本文や画像でNGにして非表示にしたいときに。  
 * [**futaba form image previewer**](https://greasyfork.org/ja/scripts/36659-futaba-form-image-previewer)  
