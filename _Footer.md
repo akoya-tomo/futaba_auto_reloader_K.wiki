@@ -1,1 +1,1 @@
-<a href="#start-of-content">Back to Top</a>
+<a href="#start-of-content">ページトップに戻る</a> | <a href="https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki">Wikiトップに戻る</a>
