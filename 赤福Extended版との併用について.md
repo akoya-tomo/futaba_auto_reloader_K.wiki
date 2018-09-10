@@ -2,8 +2,8 @@
 ## 動作確認できたもの　\(動作環境： Windows10 April 2018 Update + Firefox 62.0\)  
 * [**KOSHIAN delフォームをポップアップで開く 改**](https://github.com/akoya-tomo/koshian_del_kai/)  
   カタログから直接del送信したいときに。
-  - 赤福のオプション「リンク → delフォームをインラインで開く」を有効にすること。  
-    （KOSHIAN改だとレス送信モードでリロードで追加されたレスのdelがインラインで開けないため）
+  - ~~赤福のオプション「リンク → delフォームをインラインで開く」を有効にすること。~~  
+    v2.0.5で赤福Extendedのリロードに対応しました。
 * [**KOSHIAN NG 改**](https://github.com/akoya-tomo/koshian_ng_kai/)  
   レス送信モードでレスをNGにして非表示にしたいときに。
 * [**KOSHIAN 画像保存ボタン**](https://github.com/akoya-tomo/koshian_image_save_button/)  
