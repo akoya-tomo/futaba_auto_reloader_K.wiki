@@ -5,6 +5,9 @@
 * [お問い合わせ](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#お問い合わせ)
 #### [赤福Extended版との併用について](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki/赤福Extended版との併用について)
 ## 更新履歴
+2018/09/11  
+* [KOSHIAN カタログの画像をポップアップで表示 改 v1.5.2](https://github.com/akoya-tomo/koshian_image_popuper_kai/)  
+
 2018/09/10  
 * [KOSHIAN delフォームをポップアップで開く 改 v2.0.5](https://github.com/akoya-tomo/koshian_del_kai/)  
 
@@ -35,9 +38,6 @@
 
 2018/07/26  
 * [futaba form image previewer v0.4.3](https://github.com/akoya-tomo/futaba_form_image_previewer/)  
-
-2018/07/12  
-* [KOSHIAN カタログの画像をポップアップで表示 改 v1.5.1](https://github.com/akoya-tomo/koshian_image_popuper_kai/)  
 
 2018/07/05  
 * [KOSHIAN カタログマーカー 改 v2.0.1](https://github.com/akoya-tomo/koshian_catalog_marker_kai/)  
