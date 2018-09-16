@@ -5,8 +5,8 @@
 * [**KOSHIAN カタログの画像をポップアップで表示 改**](https://github.com/akoya-tomo/koshian_image_popuper_kai/)  
   カタログの画像ポップアップで動画再生したいときに。
   - 赤福のオプション「カタログ1 → ズーム」は無効にすること。  
-  - KOSHIAN改の「ポップアップのリンクを有効」オプションは無効を推奨。  
-    （既に開いているスレをポップアップのリンクから開くと別のタブに開いてしまうため）  
+  - ~~KOSHIAN改の「ポップアップのリンクを有効」オプションは無効を推奨。~~  
+    v1.5.4で既に開いているスレをポップアップのリンクから開いても同じタブに移動するように修正しました。  
 * [**KOSHIAN delフォームをポップアップで開く 改**](https://github.com/akoya-tomo/koshian_del_kai/)  
   カタログから直接del送信したいときに。  
   - ~~カタログのdelフォームを開くときは、レス数を右クリックしてdelフォームを開いてください。~~  
@@ -19,7 +19,8 @@
 * [**KOSHIAN 画像保存ボタン**](https://github.com/akoya-tomo/koshian_image_save_button/)  
   ボタンをクリックでファイル保存ダイアログを開きたいときに。
 * [**futaba thread highlighter K**](https://greasyfork.org/ja/scripts/36639-futaba-thread-highlighter-k)  
-  スレ本文をキーワードで検索してピックアップしたいときに。
+  スレ本文をキーワードで検索してピックアップしたいときに。  
+  - 既に開いているスレをピックアップから開くと別のタブに開くのでご注意ください。  
 * [**futaba catalog NG**](https://greasyfork.org/ja/scripts/37565-futaba-catalog-ng)  
   カタログでスレの本文や画像でNGにして非表示にしたいときに。  
 * [**futaba form image previewer**](https://greasyfork.org/ja/scripts/36659-futaba-form-image-previewer)  
