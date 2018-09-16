@@ -28,6 +28,11 @@
 * [**futaba move to catalog**](https://github.com/akoya-tomo/futaba_move_to_catalog/)  
   レス送信モードのページからダブルクリックでカタログに移動したいときに。  
 
+おまけ
+
+* [**赤餡**](https://github.com/akoya-tomo/akaan/)  
+  ちょっとだけおまけ機能を追加します。  
+
 ## 動作しないもの
 * **KOSHIAN 返信フォーム拡張 改**
   - [貼り付け]ボタン・プレビューは動作しましたが、送信後のページ更新に失敗しました。
