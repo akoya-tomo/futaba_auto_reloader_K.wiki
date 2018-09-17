@@ -1,5 +1,5 @@
 [赤福Extended版](https://toshiakisp.github.io/akahuku-firefox-sp/)と併用可能なKOSHIAN改アドオンやふたば支援スクリプトは以下の通りです。  
-\(動作確認環境： Windows10 April 2018 Update + Firefox 62.0 + 赤福Extended 6.0a1\)  
+\(動作確認環境： Windows10 April 2018 Update + Firefox 62.0 + 赤福Extended 6.0a2\)  
 ## 動作確認できたもの  
 一部動作に制限があるアドオンがあるので、以下の説明をご確認ください。  　 
 * [**KOSHIAN カタログの画像をポップアップで表示 改**](https://github.com/akoya-tomo/koshian_image_popuper_kai/)  
@@ -23,9 +23,6 @@
   - 既に開いているスレをピックアップから開くと別のタブに開くので、[Duplicate Tabs Closer](https://addons.mozilla.org/ja/firefox/addon/duplicate-tabs-closer/)などの重複したタブを閉じて既に開いているタブへ移動するアドオンを併用してください。  
 * [**futaba catalog NG**](https://greasyfork.org/ja/scripts/37565-futaba-catalog-ng)  
   カタログでスレの本文や画像でNGにして非表示にしたいときに。  
-* [**futaba form image previewer**](https://greasyfork.org/ja/scripts/36659-futaba-form-image-previewer)  
-  添付ファイルのドロップエリアの設定や添付ファイルの\[クリア\]ボタンを配置したいときに。  
-  - 赤福の「フォーム → その他 → 添付ファイルをプレビュー」を無効にすること。  
 * [**futaba move to catalog**](https://github.com/akoya-tomo/futaba_move_to_catalog/)  
   レス送信モードのページからダブルクリックでカタログに移動したいときに。  
 
@@ -49,3 +46,4 @@
 * **KOSHIAN 自動リンク生成 改**
 * **futaba quick post**
 * **futaba favicon changer**
+* \(New\) **futaba form image previewer**  
