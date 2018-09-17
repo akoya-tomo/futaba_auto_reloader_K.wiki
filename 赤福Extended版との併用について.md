@@ -6,7 +6,7 @@
   カタログの画像ポップアップで動画再生したいときに。
   - 赤福のオプション「カタログ1 → ズーム」は無効にすること。  
   - ~~KOSHIAN改の「ポップアップのリンクを有効」オプションは無効を推奨。~~  
-    v1.5.4で既に開いているスレをポップアップのリンクから開いても同じタブに移動するように修正しました。  
+    v1.5.4で既に開いているスレをポップアップのリンクから開いても同じタブに移動するようになりました。  
 * [**KOSHIAN delフォームをポップアップで開く 改**](https://github.com/akoya-tomo/koshian_del_kai/)  
   カタログから直接del送信したいときに。  
   - ~~カタログのdelフォームを開くときは、レス数を右クリックしてdelフォームを開いてください。~~  
@@ -20,7 +20,9 @@
   ボタンをクリックでファイル保存ダイアログを開きたいときに。
 * [**futaba thread highlighter K**](https://greasyfork.org/ja/scripts/36639-futaba-thread-highlighter-k)  
   スレ本文をキーワードで検索してピックアップしたいときに。  
-  - 既に開いているスレをピックアップから開くと別のタブに開くので、[Duplicate Tabs Closer](https://addons.mozilla.org/ja/firefox/addon/duplicate-tabs-closer/)などの重複したタブを閉じて既に開いているタブへ移動するアドオンを併用してください。  
+  - ピックアップした既読スレのスタイルを`OPENED_THREAD_MARKER_STYLE = "background-color:#ffcc99"`のように設定してください。  
+  - ~~既に開いているスレをピックアップから開くと別のタブに開くので、[Duplicate Tabs Closer](https://addons.mozilla.org/ja/firefox/addon/duplicate-tabs-closer/)などの重複したタブを閉じて既に開いているタブへ移動するアドオンを併用してください。~~  
+    rev18でピックアップから開いても同じタブに移動するようになりました。  
 * [**futaba catalog NG**](https://greasyfork.org/ja/scripts/37565-futaba-catalog-ng)  
   カタログでスレの本文や画像でNGにして非表示にしたいときに。  
 * [**futaba move to catalog**](https://github.com/akoya-tomo/futaba_move_to_catalog/)  
