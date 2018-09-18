@@ -27,7 +27,7 @@
     rev18でピックアップから開いても同じタブに移動するようになりました。  
 * [**futaba catalog NG**](https://greasyfork.org/ja/scripts/37565-futaba-catalog-ng)  
   カタログでスレの本文や画像でNGにして非表示にしたいときに。  
-* [**futaba move to catalog**](https://github.com/akoya-tomo/futaba_move_to_catalog/)  
+* [**futaba move to catalog**](https://greasyfork.org/ja/scripts/36988-futaba-move-to-catalog)  
   レス送信モードのページからダブルクリックでカタログに移動したいときに。  
 
 おまけ
