@@ -1,7 +1,7 @@
 [赤福Extended版](https://toshiakisp.github.io/akahuku-firefox-sp/)と併用可能なKOSHIAN改アドオンやふたば支援スクリプトは以下の通りです。  
 \(動作確認環境： Windows10 April 2018 Update + Firefox 62.0 + 赤福Extended 6.0a2\)  
 ## 動作確認できたもの  
-一部動作に制限があるアドオンがあるので、以下の説明をご確認ください。  　 
+一部動作に制限があるアドオン・スクリプトがあるので、以下の説明をご確認ください。  　 
 * [**KOSHIAN カタログの画像をポップアップで表示 改**](https://github.com/akoya-tomo/koshian_image_popuper_kai/)  
   カタログの画像ポップアップで動画再生したいときに。
   - 赤福のオプション「カタログ1 → ズーム」は無効にすること。  
@@ -18,16 +18,16 @@
   レス送信モードでレスをNGにして非表示にしたいときに。
 * [**KOSHIAN 画像保存ボタン**](https://github.com/akoya-tomo/koshian_image_save_button/)  
   ボタンをクリックでファイル保存ダイアログを開きたいときに。
-* [**futaba thread highlighter K**](https://greasyfork.org/ja/scripts/36639-futaba-thread-highlighter-k)  
+* [**futaba thread highlighter K**](https://greasyfork.org/ja/scripts/36639-futaba-thread-highlighter-k) \(GreasyFork\)  
   スレ本文をキーワードで検索してピックアップしたいときに。  
   - ピックアップした既読スレのスタイルを  
     `OPENED_THREAD_MARKER_STYLE = "background-color:#ffcc99"`  
     のように設定してください。  
   - ~~既に開いているスレをピックアップから開くと別のタブに開くので、[Duplicate Tabs Closer](https://addons.mozilla.org/ja/firefox/addon/duplicate-tabs-closer/)などの重複したタブを閉じて既に開いているタブへ移動するアドオンを併用してください。~~  
     rev18でピックアップから開いても同じタブに移動するようになりました。  
-* [**futaba catalog NG**](https://greasyfork.org/ja/scripts/37565-futaba-catalog-ng)  
+* [**futaba catalog NG**](https://greasyfork.org/ja/scripts/37565-futaba-catalog-ng) \(GreasyFork\)  
   カタログでスレの本文や画像でNGにして非表示にしたいときに。  
-* [**futaba move to catalog**](https://greasyfork.org/ja/scripts/36988-futaba-move-to-catalog)  
+* [**futaba move to catalog**](https://greasyfork.org/ja/scripts/36988-futaba-move-to-catalog) \(GreasyFork\)  
   レス送信モードのページからダブルクリックでカタログに移動したいときに。  
 
 おまけ
