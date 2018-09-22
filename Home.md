@@ -12,7 +12,7 @@ KOSHIANは機能ごとにアドオンが分かれているので、必要な機�
 * [**KOSHIAN 引用メニュー 改**](https://github.com/akoya-tomo/koshian_quote_futaba_kai#-koshian-引用メニュー-改) － コンテキストメニューに引用メニューを追加  
   - 追加：レスNo.をクリックで引用・画像ファイル名やレスNo.の引用・引用メニューに"ID･IP"・"No."を追加  
 * [**KOSHIAN 引用をポップアップで表示 改**](https://github.com/akoya-tomo/koshian_popup_quote_kai#-koshian-引用をポップアップで表示-改) － 引用元をポップアップ表示  
-  - 追加：選択文字列から引用元ポップアップ・数字だけの文字列をレスNo.やファイル名として引用元ポップアップ  
+  - 追加：選択文字列から引用元ポップアップ・数字だけの文字列をレスNo.やファイル名として引用元ポップアップ・レスへの返信を探してレス番号を表示  
 * [**KOSHIAN カタログマーカー 改**](https://github.com/akoya-tomo/koshian_catalog_marker_kai#-koshian-カタログマーカー-改) － 開いたスレや古いスレをマーク・レスの増加数を表示  
   - 変更：[futaba thread highlighter K](https://greasyfork.org/ja/scripts/36235-futaba-auto-reloader-k)で既読スレをピックアップできるように変更  
 * [**KOSHIAN カタログの画像をポップアップで表示 改**](https://github.com/akoya-tomo/koshian_image_popuper_kai#-koshian-カタログの画像をポップアップで表示-改) － カタログのスレ画をポップアップ表示  
