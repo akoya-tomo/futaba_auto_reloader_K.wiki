@@ -6,6 +6,7 @@
 #### [赤福Extended版との併用について](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki/赤福Extended版との併用について)
 ## 更新履歴
 2018/09/23  
+* [赤餡 v1.1.0](https://github.com/akoya-tomo/akaan/)  
 * [KOSHIAN カタログの画像をポップアップで表示 改 v1.5.5](https://github.com/akoya-tomo/koshian_image_popuper_kai/)  
 
 2018/09/22  
