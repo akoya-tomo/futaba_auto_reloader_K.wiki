@@ -70,3 +70,5 @@ KOSHIANは機能ごとにアドオンが分かれているので、必要な機�
 　 
 ## お問い合わせ
 [Twitter](https://twitter.com/akoya_tomo/)または各リポジトリのIssuesからお気軽にどうぞ。  
+* **赤福Extendedと併用できないふたば閲覧支援ツール（対象は[こちら](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki/赤福Extended版との併用について#動作しないもの)）については開発を終了しました。**  
+  （不具合などの対応は継続していますのでお問い合わせください）  
