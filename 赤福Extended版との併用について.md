@@ -50,3 +50,5 @@
 * **futaba quick post**
 * **futaba favicon changer**
 * \(New\) **futaba form image previewer**  
+
+※**動作しないものと赤福Extended版に実装されていて不要なものについては開発を終了しました。**  
