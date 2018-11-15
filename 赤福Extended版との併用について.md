@@ -1,5 +1,9 @@
 [赤福Extended版](https://toshiakisp.github.io/akahuku-firefox-sp/)と併用可能なKOSHIAN改アドオンやふたば支援スクリプトは以下の通りです。  
 \(動作確認環境： Windows10 April 2018 Update + Firefox 63.0.1 + 赤福Extended 6.0a2\)  
+* (18/11/15追加） mayで「フォームを固定」オプションを有効にすると返信フォームが表示されない問題が発生しています。  
+  [KOSHIAN 返信フォームを固定 改](https://github.com/akoya-tomo/koshian_float_form_kai/)をインストールして赤福Extendedのフォームと表示位置をずらすことでとりあえず返信フォームを固定して表示することができます。  
+  - 引用操作でスクロールするのを抑止するため、赤福Extendedの「フォームを固定」オプションは有効のままにしてください。  
+
 ## 動作確認できたもの  
 一部動作に制限があるアドオン・スクリプトがあるので、以下の説明をご確認ください。  　 
 * [**KOSHIAN カタログの画像をポップアップで表示 改**](https://github.com/akoya-tomo/koshian_image_popuper_kai/)  
