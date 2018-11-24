@@ -9,6 +9,7 @@
 KOSHIANは機能ごとにアドオンが分かれているので、必要な機能のアドオンをインストールして下さい。  
 
 ※ふたばのリロードの仕様変更により[リロード]ボタンで追加されたレスへ各KOSHIAN（改）アドオンを機能をさせるには[KOSHIAN リロード拡張 改](https://github.com/akoya-tomo/koshian_reload_futaba_kai#-koshian-リロード拡張-改)のインストールが必要です。  
+（赤福Extended版と併用している場合はKOSHIAN リロード拡張 改のインストールは不要です）
 
 * [**KOSHIAN リロード拡張 改**](https://github.com/akoya-tomo/koshian_reload_futaba_kai#-koshian-リロード拡張-改) － マウスホイールでリロード・ページ更新せずに新着レス取得
   - 追加：スレ消滅時刻、削除レス情報、ID表示情報、そうだねの更新  
