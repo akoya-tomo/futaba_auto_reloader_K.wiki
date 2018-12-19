@@ -1,5 +1,5 @@
 [赤福Extended版](https://toshiakisp.github.io/akahuku-firefox-sp/)と併用可能なKOSHIAN改アドオンやふたば支援スクリプトは以下の通りです。  
-\(動作確認環境： Windows10 April 2018 Update + Firefox 63.0.3 + 赤福Extended 6.0a4\)  
+\(動作確認環境： Windows10 April 2018 Update + Firefox 64.0 + 赤福Extended 6.0a4\)  
 ## 動作確認できたもの  
 一部動作に制限があるアドオン・スクリプトがあるので、以下の説明をご確認ください。  　 
 * [**KOSHIAN カタログの画像をポップアップで表示 改**](https://github.com/akoya-tomo/koshian_image_popuper_kai/)  
