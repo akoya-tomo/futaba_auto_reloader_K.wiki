@@ -20,9 +20,10 @@
   ボタンをクリックでファイル保存ダイアログを開きたいときに。
 * [**futaba thread highlighter K**](https://greasyfork.org/ja/scripts/36639-futaba-thread-highlighter-k) \(GreasyFork\)  
   スレ本文をキーワードで検索してピックアップしたいときに。  
-  - ピックアップした既読スレのスタイルを  
+  - ~~ピックアップした既読スレのスタイルを  
     `OPENED_THREAD_MARKER_STYLE = "background-color:#ffcc99"`  
-    のように設定してください。  
+    のように設定してください。~~  
+    rev21からスタイル未指定のときは赤福の既読背景色のスタイルを使用するようになりました。  
   - ~~既に開いているスレをピックアップから開くと別のタブに開くので、[Duplicate Tabs Closer](https://addons.mozilla.org/ja/firefox/addon/duplicate-tabs-closer/)などの重複したタブを閉じて既に開いているタブへ移動するアドオンを併用してください。~~  
     rev18からピックアップから開いても同じタブに移動するようになりました。  
 * [**futaba catalog NG**](https://greasyfork.org/ja/scripts/37565-futaba-catalog-ng) \(GreasyFork\)  
