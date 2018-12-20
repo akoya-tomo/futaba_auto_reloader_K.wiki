@@ -9,7 +9,7 @@
 * [赤餡 v1.2.1](https://github.com/akoya-tomo/akaan/)  
 * [KOSHIAN 引用をポップアップで表示 改 v1.7.1](https://github.com/akoya-tomo/koshian_popup_quote_kai/)  
 * [KOSHIAN NG 改 v1.5.1](https://github.com/akoya-tomo/koshian_ng_kai/)  
-* [KOSHIAN 返信フォーム拡張 改 v1.2.1](https://github.com/akoya-tomo/koshian_form_futaba_kai/)  
+* [KOSHIAN 返信フォーム拡張 改 v1.2.2](https://github.com/akoya-tomo/koshian_form_futaba_kai/)  
 
 2018/12/13  
 * [futaba thread highlighter K v1.6.6rev21](https://github.com/akoya-tomo/futaba_thread_highlighter_K/)  
