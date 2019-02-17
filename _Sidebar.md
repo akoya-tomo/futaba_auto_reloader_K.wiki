@@ -7,9 +7,7 @@
 ## 更新履歴
 2019/02/17  
 * [KOSHIAN delフォームをポップアップで開く 改 v2.2.0](https://github.com/akoya-tomo/koshian_del_kai/)  
-
-2018/12/31  
-* [futaba catalog NG v1.6.2](https://github.com/akoya-tomo/futaba_catalog_NG/)  
+* [futaba catalog NG v1.6.3](https://github.com/akoya-tomo/futaba_catalog_NG/)  
 
 2018/12/22  
 * [KOSHIAN 返信フォーム拡張 改 v1.2.3](https://github.com/akoya-tomo/koshian_form_futaba_kai/)  
