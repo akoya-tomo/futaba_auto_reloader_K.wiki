@@ -5,27 +5,15 @@
 * [**KOSHIAN カタログの画像をポップアップで表示 改**](https://github.com/akoya-tomo/koshian_image_popuper_kai/)  
   カタログの画像ポップアップで動画再生したいときに。
   - 赤福のオプション「カタログ1 → ズーム」は無効にすること。  
-  - ~~KOSHIAN改の「ポップアップのリンクを有効」オプションは無効を推奨。~~  
-    v1.5.4から既に開いているスレをポップアップのリンクから開いても同じタブに移動するようになりました。  
 * [**KOSHIAN delフォームをポップアップで開く 改**](https://github.com/akoya-tomo/koshian_del_kai/)  
   カタログから直接del送信したいときに。  
-  - ~~カタログのdelフォームを開くときは、レス数を右クリックしてdelフォームを開いてください。~~  
-    - v2.0.6から赤福Extendedのカタログのズームからdelフォームを開けるようになりました。  
-    - KOSHIAN カタログの画像をポップアップで表示 改v1.5.3からリンクを無効にしたポップアップの上からdelフォームが開けるようになりました。  
-  - ~~赤福のオプション「リンク → delフォームをインラインで開く」を有効にすること。~~  
-    v2.0.5から赤福Extendedのリロードに対応しました。
+  - 赤福のオプション「リンク → delフォームをインラインで開く」は無効にすること。  
 * [**KOSHIAN NG 改**](https://github.com/akoya-tomo/koshian_ng_kai/)  
   レス送信モードでレスをNGにして非表示にしたいときに。
 * [**KOSHIAN 画像保存ボタン**](https://github.com/akoya-tomo/koshian_image_save_button/)  
   ボタンをクリックでファイル保存ダイアログを開きたいときに。
 * [**futaba thread highlighter K**](https://greasyfork.org/ja/scripts/36639-futaba-thread-highlighter-k) \(GreasyFork\)  
   スレ本文をキーワードで検索してピックアップしたいときに。  
-  - ~~ピックアップした既読スレのスタイルを  
-    `OPENED_THREAD_MARKER_STYLE = "background-color:#ffcc99"`  
-    のように設定してください。~~  
-    rev21からスタイル未指定のときは赤福の既読背景色のスタイルを使用するようになりました。  
-  - ~~既に開いているスレをピックアップから開くと別のタブに開くので、[Duplicate Tabs Closer](https://addons.mozilla.org/ja/firefox/addon/duplicate-tabs-closer/)などの重複したタブを閉じて既に開いているタブへ移動するアドオンを併用してください。~~  
-    rev18からピックアップから開いても同じタブに移動するようになりました。  
 * [**futaba catalog NG**](https://greasyfork.org/ja/scripts/37565-futaba-catalog-ng) \(GreasyFork\)  
   カタログでスレの本文や画像でNGにして非表示にしたいときに。  
 * [**futaba move to catalog**](https://greasyfork.org/ja/scripts/36988-futaba-move-to-catalog) \(GreasyFork\)  
