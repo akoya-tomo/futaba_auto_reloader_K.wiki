@@ -5,6 +5,9 @@
 * [お問い合わせ](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#お問い合わせ)
 #### [赤福Extended版との併用について](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki/赤福Extended版との併用について)
 ## 更新履歴
+2019/03/05  
+* [KOSHIAN リロード拡張 改 v1.7.2](https://github.com/akoya-tomo/koshian_reload_futaba_kai/)  
+
 2019/02/26  
 * [KOSHIAN 自動リンク生成 改 v1.2.2](https://github.com/akoya-tomo/koshian_autolink_futaba_kai/)  
 
@@ -22,9 +25,6 @@
 
 2018/12/13  
 * [futaba thread highlighter K v1.6.6rev21](https://github.com/akoya-tomo/futaba_thread_highlighter_K/)  
-
-2018/11/02  
-* [KOSHIAN リロード拡張 改 v1.7.1](https://github.com/akoya-tomo/koshian_reload_futaba_kai/)  
 
 2018/10/02  
 * [KOSHIAN カタログの画像をポップアップで表示 改 v1.6.0](https://github.com/akoya-tomo/koshian_image_popuper_kai/)  
