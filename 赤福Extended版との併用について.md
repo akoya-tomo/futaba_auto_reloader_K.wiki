@@ -1,5 +1,5 @@
 [赤福Extended版](https://toshiakisp.github.io/akahuku-firefox-sp/)と併用可能なKOSHIAN改アドオンやふたば支援スクリプトは以下の通りです。  
-\(動作確認環境： Windows10 April 2018 Update + Firefox 65.0.2 + 赤福Extended 6.0a4\)  
+\(動作確認環境： Windows10 April 2018 Update + Firefox 66.0 + 赤福Extended 6.0a5\)  
 ## 動作確認できたもの  
 一部赤福のオプションを変更するアドオンがあるので、以下の説明をご確認ください。  　 
 * [**KOSHIAN カタログの画像をポップアップで表示 改**](https://github.com/akoya-tomo/koshian_image_popuper_kai/)  
@@ -10,8 +10,6 @@
   - 赤福のオプション「リンク → delフォームをインラインで開く」は無効にすること。  
 * [**KOSHIAN NG 改**](https://github.com/akoya-tomo/koshian_ng_kai/)  
   レス送信モードでレスをNGにして非表示にしたいときに。
-* [**KOSHIAN 画像保存ボタン**](https://github.com/akoya-tomo/koshian_image_save_button/)  
-  ボタンをクリックでファイル保存ダイアログを開きたいときに。
 * [**futaba thread highlighter K**](https://greasyfork.org/ja/scripts/36639-futaba-thread-highlighter-k) \(GreasyFork\)  
   スレ本文をキーワードで検索してピックアップしたいときに。  
 * [**futaba catalog NG**](https://greasyfork.org/ja/scripts/37565-futaba-catalog-ng) \(GreasyFork\)  
@@ -36,6 +34,7 @@
 * **KOSHIAN カタログマーカー 改**
 * **KOSHIAN 返信フォームを固定 改**
 * **KOSHIAN 自動リンク生成 改**
+* **KOSHIAN 画像保存ボタン**
 * **futaba quick post**
 * **futaba favicon changer**
 * **futaba form image previewer**  
