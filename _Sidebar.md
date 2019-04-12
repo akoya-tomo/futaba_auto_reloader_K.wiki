@@ -8,6 +8,7 @@
 2019/04/13  
 * [KOSHIAN delフォームをポップアップで開く 改 v2.2.1](https://github.com/akoya-tomo/koshian_del_kai/)  
 * [赤餡 v1.2.2](https://github.com/akoya-tomo/akaan/)  
+* [KOSHIAN 引用をポップアップで表示 改 v1.7.2](https://github.com/akoya-tomo/koshian_popup_quote_kai/)  
 
 2019/03/05  
 * [KOSHIAN リロード拡張 改 v1.7.2](https://github.com/akoya-tomo/koshian_reload_futaba_kai/)  
@@ -22,7 +23,6 @@
 * [KOSHIAN 返信フォーム拡張 改 v1.2.3](https://github.com/akoya-tomo/koshian_form_futaba_kai/)  
 
 2018/12/20  
-* [KOSHIAN 引用をポップアップで表示 改 v1.7.1](https://github.com/akoya-tomo/koshian_popup_quote_kai/)  
 * [KOSHIAN NG 改 v1.5.1](https://github.com/akoya-tomo/koshian_ng_kai/)  
 
 2018/12/13  
