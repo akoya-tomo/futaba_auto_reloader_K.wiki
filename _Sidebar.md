@@ -7,6 +7,7 @@
 ## 更新履歴
 2019/04/29  
 * [KOSHIAN NG 改 v1.5.2](https://github.com/akoya-tomo/koshian_ng_kai/)  
+* [futaba catalog NG v1.6.4](https://github.com/akoya-tomo/futaba_catalog_NG/)  
 
 2019/04/26  
 * [赤餡 v1.3.0](https://github.com/akoya-tomo/akaan/)  
@@ -18,9 +19,6 @@
 
 2019/02/26  
 * [KOSHIAN 自動リンク生成 改 v1.2.2](https://github.com/akoya-tomo/koshian_autolink_futaba_kai/)  
-
-2019/02/17  
-* [futaba catalog NG v1.6.3](https://github.com/akoya-tomo/futaba_catalog_NG/)  
 
 2018/12/22  
 * [KOSHIAN 返信フォーム拡張 改 v1.2.3](https://github.com/akoya-tomo/koshian_form_futaba_kai/)  
