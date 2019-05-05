@@ -1,5 +1,5 @@
 ### ※5/4に発生したアドオンの署名に使用されている証明書の期限切れにより、KOSHIAN改を含むアドオンが無効化されることがあります。またアドオンの新規インストールや更新も出来なくなることがあります。修正プログラムが適用されるまで削除せずにそのままお待ちください。  
-**→問題の対処については[こちら（Mozilla サポート）](https://support.mozilla.org/ja/kb/add-ons-disabled-or-fail-to-install-firefox)**
+**→問題の対処の情報は[こちら（Mozilla サポート）](https://support.mozilla.org/ja/kb/add-ons-disabled-or-fail-to-install-firefox)**
 
 ## <sub><img src="images/futaba_icon_48.png"></sub> ふたば閲覧支援ツール
 ふたば☆ちゃんねるをFirefox Quantumで閲覧するのに便利なアドオン[KOSHIAN](https://addons.mozilla.org/ja/firefox/user/anonymous-a0bba9187b568f98732d22d51c5955a6/)（こしあん）の非公式改変版を公開しています。  
