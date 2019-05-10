@@ -10,6 +10,8 @@
   - 赤福のオプション「リンク → delフォームをインラインで開く」は無効にすること。  
 * [**KOSHIAN NG 改**](https://github.com/akoya-tomo/koshian_ng_kai/)  
   レス送信モードでレスをNGにして非表示にしたいときに。
+* [**futaba auto reloader K**](https://greasyfork.org/ja/scripts/36235-futaba-auto-reloader-k) \(GreasyFork\)
+  スレを自動更新したいときに。  
 * [**futaba thread highlighter K**](https://greasyfork.org/ja/scripts/36639-futaba-thread-highlighter-k) \(GreasyFork\)  
   スレ本文をキーワードで検索してピックアップしたいときに。  
 * [**futaba catalog NG**](https://greasyfork.org/ja/scripts/37565-futaba-catalog-ng) \(GreasyFork\)  
@@ -21,10 +23,6 @@
 
 * [**赤餡**](https://github.com/akoya-tomo/akaan/)  
   ちょっとだけおまけ機能を追加します。  
-
-## 動作しないもの
-* **futaba auto reloader K**
-  - KOSHIAN リロード拡張（改）専用の為[**futaba auto reloader**](https://github.com/himuro-majika/futaba_auto_reloader)をご利用ください。
 
 ## 赤福Extended版に実装されていて不要なもの
 * **KOSHIAN 返信フォーム拡張 改**
@@ -39,4 +37,4 @@
 * **futaba favicon changer**
 * **futaba form image previewer**  
 
-※**動作しないものと赤福Extended版に実装されていて不要なものについては開発を終了しました。**  
+※**赤福Extended版に実装されていて不要なものについては開発を終了しました。**  
