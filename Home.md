@@ -15,7 +15,7 @@ KOSHIANは機能ごとにアドオンが分かれているので、必要な機�
 ※2019/5/9更新のバージョンでふたばのリロードの仕様変更に対応しました。
 
 * [**KOSHIAN リロード拡張 改**](https://github.com/akoya-tomo/koshian_reload_futaba_kai#-koshian-リロード拡張-改) － マウスホイールでリロード・ページ更新せずに新着レス取得
-  - 追加：スレ消滅時刻、削除レス情報、ID表示情報、そうだねの更新  
+  - 追加：スレ消滅時刻、削除レス情報、ID表示情報、そうだねの更新・カタログのページ更新無しのリロード  
 * [**KOSHIAN 引用メニュー 改**](https://github.com/akoya-tomo/koshian_quote_futaba_kai#-koshian-引用メニュー-改) － コンテキストメニューに引用メニューを追加  
   - 追加：レスNo.をクリックで引用・画像ファイル名やレスNo.の引用・引用メニューに"ID･IP"・"No."を追加  
 * [**KOSHIAN 引用をポップアップで表示 改**](https://github.com/akoya-tomo/koshian_popup_quote_kai#-koshian-引用をポップアップで表示-改) － 引用元をポップアップ表示  
