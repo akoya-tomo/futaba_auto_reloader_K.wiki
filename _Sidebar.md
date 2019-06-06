@@ -7,9 +7,7 @@
 ## 更新履歴
 2019/06/07  
 * [KOSHIAN リロード拡張 改 v2.2.1](https://github.com/akoya-tomo/koshian_reload_futaba_kai/)  
-
-2019/05/29  
-* [KOSHIAN 返信フォーム拡張 改 v1.4.3](https://github.com/akoya-tomo/koshian_form_futaba_kai/)  
+* [KOSHIAN 返信フォーム拡張 改 v1.4.4](https://github.com/akoya-tomo/koshian_form_futaba_kai/)  
 
 2019/05/21  
 * [KOSHIAN 引用をポップアップで表示 改 v1.9.0](https://github.com/akoya-tomo/koshian_popup_quote_kai/)  
