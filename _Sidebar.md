@@ -8,6 +8,7 @@
 2019/06/07  
 * [KOSHIAN リロード拡張 改 v2.2.1](https://github.com/akoya-tomo/koshian_reload_futaba_kai/)  
 * [KOSHIAN 返信フォーム拡張 改 v1.4.4](https://github.com/akoya-tomo/koshian_form_futaba_kai/)  
+* [KOSHIAN カタログの画像をポップアップで表示 改 v1.6.3](https://github.com/akoya-tomo/koshian_image_popuper_kai/)  
 
 2019/05/21  
 * [KOSHIAN 引用をポップアップで表示 改 v1.9.0](https://github.com/akoya-tomo/koshian_popup_quote_kai/)  
@@ -16,9 +17,6 @@
 * [KOSHIAN カタログマーカー 改 v2.1.0](https://github.com/akoya-tomo/koshian_catalog_marker_kai/)  
 * [futaba thread highlighter K v1.6.6rev23](https://github.com/akoya-tomo/futaba_thread_highlighter_K/)  
 * [futaba catalog NG v1.6.6](https://github.com/akoya-tomo/futaba_catalog_NG/)  
-
-2019/05/17  
-* [KOSHIAN カタログの画像をポップアップで表示 改 v1.6.2](https://github.com/akoya-tomo/koshian_image_popuper_kai/)  
 
 2019/05/14  
 * [赤餡 v1.5.1](https://github.com/akoya-tomo/akaan/)  
