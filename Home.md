@@ -8,7 +8,7 @@
 ふたば閲覧Firefoxアドオン[KOSHIAN](https://addons.mozilla.org/ja/firefox/user/anonymous-a0bba9187b568f98732d22d51c5955a6/)（こしあん）を小改変したもので、オリジナルと置き換えて使用できます。  
 KOSHIANは機能ごとにアドオンが分かれているので、必要な機能のアドオンをインストールして下さい。  
 
-※2019/5/9更新のバージョンでふたばのリロードの仕様変更に対応しました。
+※ふたばのリロードの仕様変更に対応しました。
 
 * [**KOSHIAN リロード拡張 改**](https://github.com/akoya-tomo/koshian_reload_futaba_kai#-koshian-リロード拡張-改) － マウスホイールでリロード・ページ更新せずに新着レス取得
   - 追加：スレ消滅時刻、削除レス情報、ID表示情報、そうだねの更新・カタログのページ更新無しのリロード  
