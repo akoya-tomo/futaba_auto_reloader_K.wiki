@@ -7,11 +7,11 @@
 ## 更新履歴
 2019/06/24  
 * [KOSHIAN タブ制御 v0.1.1](https://github.com/akoya-tomo/koshian_tab_controller/)  
+* [KOSHIAN 自動リンク生成 改 v1.3.2](https://github.com/akoya-tomo/koshian_autolink_futaba_kai/)  
 
 2019/06/17  
 * [KOSHIAN 引用をポップアップで表示 改 v1.9.1](https://github.com/akoya-tomo/koshian_popup_quote_kai/)  
 * [KOSHIAN NG 改 v1.8.2](https://github.com/akoya-tomo/koshian_ng_kai/)  
-* [KOSHIAN 自動リンク生成 改 v1.3.1](https://github.com/akoya-tomo/koshian_autolink_futaba_kai/)  
 
 2019/06/13  
 * [futaba catalog NG v1.7.0](https://github.com/akoya-tomo/futaba_catalog_NG/)  
