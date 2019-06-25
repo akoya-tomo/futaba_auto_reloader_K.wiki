@@ -16,8 +16,6 @@
   スレ本文をキーワードで検索してピックアップしたいときに。  
 * [**futaba catalog NG**](https://greasyfork.org/ja/scripts/37565-futaba-catalog-ng) \(GreasyFork\)  
   カタログでスレの本文や画像でNGにして非表示にしたいときに。  
-* [**futaba move to catalog**](https://greasyfork.org/ja/scripts/36988-futaba-move-to-catalog) \(GreasyFork\)  
-  レス送信モードのページからダブルクリックでカタログに移動したいときに。  
 
 おまけ
 
@@ -37,4 +35,7 @@
 * **futaba favicon changer**
 * **futaba form image previewer**  
 
-※**赤福Extended版に実装されていて不要なものについては開発を終了しました。**  
+## 赤餡に実装されていて不要なもの
+* **futaba move to catalog**
+
+※**赤福Extended版・赤餡に実装されていて不要なものについては開発を終了しました。**  
