@@ -43,7 +43,7 @@ KOSHIANは機能ごとにアドオンが分かれているので、必要な機�
 
 下のアドオンは自作ですが、他のKOSHIANと連携しているのでKOSHIANの名前で公開しています。  
 * [**KOSHIAN 画像保存ボタン**](https://github.com/akoya-tomo/koshian_image_save_button#-koshian-画像保存ボタン) － 画像（動画）ファイル名の横に保存ボタンを追加  
-* [**KOSHIAN タブ制御**](https://github.com/akoya-tomo/koshian_tab_controller#-koshian-タブ制御) － カタログから既に開いているスレのタブへ移動  
+* [**KOSHIAN タブ制御**](https://github.com/akoya-tomo/koshian_tab_controller#-koshian-タブ制御) － カタログから既に開いているスレのタブへ新しいタブを開かずに移動  
 　  
 ## <sub><img src="images/userscript_icon_48.png"></sub> ふたば支援ユーザースクリプト
 ふたば☆ちゃんねるの閲覧を支援するユーザースクリプトです。  
