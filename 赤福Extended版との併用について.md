@@ -1,7 +1,7 @@
 [赤福Extended版](https://toshiakisp.github.io/akahuku-firefox-sp/)と併用可能なKOSHIAN改アドオンやふたば支援スクリプトは以下の通りです。  
 \(動作確認環境： Windows10 October 2018 Update + Firefox 67.0.4 + 赤福Extended 6.0a6\)  
 ## 動作確認できたもの  
-一部赤福のオプションを変更する必要があるアドオンがあるので、以下の説明をご確認ください。  　 
+一部赤福のオプションを変更する必要があるアドオンがあるので以下の説明をご確認ください。  　 
 * [**KOSHIAN カタログの画像をポップアップで表示 改**](https://github.com/akoya-tomo/koshian_image_popuper_kai/)  
   カタログの画像ポップアップで動画再生したいときに。
   - 赤福のオプション「カタログ1 → ズーム」は無効にすること。  
@@ -10,7 +10,7 @@
   - 赤福のオプション「リンク → delフォームをインラインで開く」は無効にすること。  
 * [**KOSHIAN NG 改**](https://github.com/akoya-tomo/koshian_ng_kai/)  
   レス送信モードでレスをNGにして非表示にしたいときに。
-* [**futaba auto reloader K**](https://greasyfork.org/ja/scripts/36235-futaba-auto-reloader-k) \(GreasyFork\)
+* [**futaba auto reloader K**](https://greasyfork.org/ja/scripts/36235-futaba-auto-reloader-k) \(GreasyFork\)  
   スレを自動更新したいときに。  
 * [**futaba thread highlighter K**](https://greasyfork.org/ja/scripts/36639-futaba-thread-highlighter-k) \(GreasyFork\)  
   スレ本文をキーワードで検索してピックアップしたいときに。  
