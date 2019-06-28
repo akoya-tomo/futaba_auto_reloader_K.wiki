@@ -32,8 +32,8 @@ KOSHIANは機能ごとにアドオンが分かれているので、必要な機�
 * [**KOSHIAN delフォームをポップアップで開く 改**](https://github.com/akoya-tomo/koshian_del_kai#-koshian-delフォームをポップアップで開く-改) － delフォームをポップアップで開く  
   - 追加：カタログからdelフォームをポップアップで開く・delしたスレやレスを非表示にする  
 * [~~Move　to　an　already　opened　tab　kai~~](https://github.com/akoya-tomo/move_to_an_already_opened_tab_kai#-move-to-an-already-opened-tab-kai) － 既に開いている同じタブへ移動  
+→ より高機能な[**Duplicate Tabs Closer**](https://addons.mozilla.org/ja/firefox/addon/duplicate-tabs-closer/)と、ふたば限定で新しいタブを開かずに移動できる[**KOSHIAN タブ制御**](https://github.com/akoya-tomo/koshian_tab_controller#-koshian-タブ制御)がおすすめです。  
   - 修正：Firefox起動時に複数のタブが存在すると閉じることがある問題  
-    より高機能な[**Duplicate Tabs Closer**](https://addons.mozilla.org/ja/firefox/addon/duplicate-tabs-closer/)がおすすめです。  
 
 なお、現在AMOで公開されていて改変版が無いオリジナルのKOSHIANは下の二つになります。  
 上の改変版と併用することが出来ます。
