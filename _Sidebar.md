@@ -9,6 +9,7 @@
 * [futaba catalog NG v1.7.3](https://github.com/akoya-tomo/futaba_catalog_NG/)  
 * [futaba thread highlighter K v1.6.6rev24](https://github.com/akoya-tomo/futaba_thread_highlighter_K/)  
 * [futaba auto reloader K v1.7.1rev8](https://github.com/akoya-tomo/futaba_auto_reloader_K/)  
+* [KOSHIAN 引用メニュー 改 v1.6.1](https://github.com/akoya-tomo/koshian_quote_futaba_kai/)  
 
 2019/06/25  
 * [赤餡 v2.0.0](https://github.com/akoya-tomo/akaan/)  
@@ -35,7 +36,6 @@
 * [KOSHIAN カタログマーカー 改 v2.1.0](https://github.com/akoya-tomo/koshian_catalog_marker_kai/)  
 
 2019/05/09  
-* [KOSHIAN 引用メニュー 改 v1.6.0](https://github.com/akoya-tomo/koshian_quote_futaba_kai/)  
 * [KOSHIAN 画像保存ボタン v1.1.0](https://github.com/akoya-tomo/koshian_image_save_button/)  
 
 2018/09/26  
