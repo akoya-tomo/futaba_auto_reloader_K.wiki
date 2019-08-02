@@ -7,9 +7,7 @@
 ## 更新履歴
 2019/08/02  
 * [KOSHIAN 自動リンク生成 改 v1.3.4](https://github.com/akoya-tomo/koshian_autolink_futaba_kai/)  
-
-2019/08/01  
-* [KOSHIAN NG 改 v1.8.5](https://github.com/akoya-tomo/koshian_ng_kai/)  
+* [KOSHIAN NG 改 v1.8.6](https://github.com/akoya-tomo/koshian_ng_kai/)  
 
 2019/07/18  
 * [KOSHIAN 引用をポップアップで表示 改 v1.10.1](https://github.com/akoya-tomo/koshian_popup_quote_kai/)  
