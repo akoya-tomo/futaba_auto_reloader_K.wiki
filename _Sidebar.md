@@ -7,6 +7,7 @@
 ## 更新履歴
 2019/08/10  
 * [KOSHIAN カタログマーカー 改 v2.2.0](https://github.com/akoya-tomo/koshian_catalog_marker_kai/)  
+* [KOSHIAN リロード拡張 改 v2.3.0](https://github.com/akoya-tomo/koshian_reload_futaba_kai/)  
 
 2019/08/05  
 * [KOSHIAN NG 改 v1.8.7](https://github.com/akoya-tomo/koshian_ng_kai/)  
@@ -28,9 +29,6 @@
 
 2019/06/25  
 * [赤餡 v2.0.0](https://github.com/akoya-tomo/akaan/)  
-
-2019/06/09  
-* [KOSHIAN リロード拡張 改 v2.2.2](https://github.com/akoya-tomo/koshian_reload_futaba_kai/)  
 
 2019/06/08  
 * [KOSHIAN delフォームをポップアップで開く 改 v2.4.0](https://github.com/akoya-tomo/koshian_del_kai/)  
