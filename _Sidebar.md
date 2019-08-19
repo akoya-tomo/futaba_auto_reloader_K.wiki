@@ -6,7 +6,7 @@
 #### [赤福Extended版との併用について](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki/赤福Extended版との併用について)
 ## 更新履歴
 2019/08/20  
-* [KOSHIAN NG 改 v1.10.1](https://github.com/akoya-tomo/koshian_ng_kai/)  
+* [KOSHIAN NG 改 v1.10.2](https://github.com/akoya-tomo/koshian_ng_kai/)  
 
 2019/08/16  
 * [KOSHIAN カタログマーカー 改 v2.2.1](https://github.com/akoya-tomo/koshian_catalog_marker_kai/)  
