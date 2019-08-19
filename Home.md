@@ -28,7 +28,7 @@ KOSHIANは機能ごとにアドオンが分かれているので、必要な機�
 * [**KOSHIAN 自動リンク生成 改**](https://github.com/akoya-tomo/koshian_autolink_futaba_kai#-koshian-自動リンク生成-改) － URLや塩のファイル名からリンクを作成  
   - 追加：YouTubeのプレビューの横幅を設定・引用された塩のファイル名をリンク作成しない    
 * [**KOSHIAN NG 改**](https://github.com/akoya-tomo/koshian_ng_kai#-koshian-ng-改) － NGワードを表示しないようにする  
-  - 追加：判定範囲にメール欄、題名、Name、ID、IPを追加・NGワードの「大文字/小文字を区別しない」設定・ツールバーボタンからNGワードを登録・簡易サムネ画像NG  
+  - 追加：判定範囲にメール欄などを追加・NGワードの「大文字/小文字を区別しない」設定・ツールバーボタンからNGワードを登録・簡易サムネ画像NG・IDが表示されたレスを隠す  
 * [**KOSHIAN delフォームをポップアップで開く 改**](https://github.com/akoya-tomo/koshian_del_kai#-koshian-delフォームをポップアップで開く-改) － delフォームをポップアップで開く  
   - 追加：カタログからdelフォームをポップアップで開く・delしたスレやレスを非表示にする  
 * [~~Move　to　an　already　opened　tab　kai~~](https://github.com/akoya-tomo/move_to_an_already_opened_tab_kai#-move-to-an-already-opened-tab-kai) － 既に開いている同じタブへ移動  
