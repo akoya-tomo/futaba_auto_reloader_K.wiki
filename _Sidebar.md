@@ -5,6 +5,9 @@
 * [お問い合わせ](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#お問い合わせ)
 #### [赤福Extended版との併用について](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki/赤福Extended版との併用について)
 ## 更新履歴
+2019/08/22  
+* [KOSHIAN delフォームをポップアップで開く 改 v2.5.0](https://github.com/akoya-tomo/koshian_del_kai/)  
+
 2019/08/20  
 * [KOSHIAN NG 改 v1.11.0](https://github.com/akoya-tomo/koshian_ng_kai/)  
 * [KOSHIAN リロード拡張 改 v2.3.1](https://github.com/akoya-tomo/koshian_reload_futaba_kai/)  
@@ -31,9 +34,6 @@
 
 2019/06/25  
 * [赤餡 v2.0.0](https://github.com/akoya-tomo/akaan/)  
-
-2019/06/08  
-* [KOSHIAN delフォームをポップアップで開く 改 v2.4.0](https://github.com/akoya-tomo/koshian_del_kai/)  
 
 2019/06/07  
 * [KOSHIAN 返信フォーム拡張 改 v1.4.4](https://github.com/akoya-tomo/koshian_form_futaba_kai/)  
