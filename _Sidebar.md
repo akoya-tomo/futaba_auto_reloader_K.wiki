@@ -6,7 +6,7 @@
 #### [赤福Extended版との併用について](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki/赤福Extended版との併用について)
 ## 更新履歴
 2019/08/22  
-* ~~[KOSHIAN delフォームをポップアップで開く 改 v2.5.0](https://github.com/akoya-tomo/koshian_del_kai/)~~  
+* [KOSHIAN delフォームをポップアップで開く 改 v2.5.1](https://github.com/akoya-tomo/koshian_del_kai/)  
 
 2019/08/20  
 * [KOSHIAN NG 改 v1.11.0](https://github.com/akoya-tomo/koshian_ng_kai/)  
