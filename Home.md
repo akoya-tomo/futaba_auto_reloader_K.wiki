@@ -11,7 +11,7 @@ KOSHIANは機能ごとにアドオンが分かれているので、必要な機�
 ※ふたばのリロードの仕様変更に対応しました。
 
 * [**KOSHIAN リロード拡張 改**](https://github.com/akoya-tomo/koshian_reload_futaba_kai#-koshian-リロード拡張-改) － マウスホイールでリロード
-  - 追加：削除レス情報、ID表示情報、そうだねの更新・カタログの再読み込み無しのリロード・レス増分ソート  
+  - 追加：削除レス情報、ID表示情報、そうだねの更新・カタログを再読み込みしないで更新・レス増分ソート（要 KOSHIAN カタログマーカー 改）  
 * [**KOSHIAN 引用メニュー 改**](https://github.com/akoya-tomo/koshian_quote_futaba_kai#-koshian-引用メニュー-改) － コンテキストメニューに引用メニューを追加  
   - 追加：レスNo.をクリックで引用・画像ファイル名やレスNo.の引用・引用メニューに"ID･IP"・"No."を追加  
 * [**KOSHIAN 引用をポップアップで表示 改**](https://github.com/akoya-tomo/koshian_popup_quote_kai#-koshian-引用をポップアップで表示-改) － 引用元をポップアップ表示  
