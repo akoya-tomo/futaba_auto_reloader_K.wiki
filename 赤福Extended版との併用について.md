@@ -1,4 +1,4 @@
-[赤福Extended版](https://toshiakisp.github.io/akahuku-firefox-sp/)と併用可能なKOSHIAN改アドオンやふたば支援スクリプトは以下の通りです。  
+[赤福Extended版](https://toshiakisp.github.io/akahuku-firefox-sp/)と併用可能なKOSHIAN改アドオンやふたば支援ユーザースクリプトは以下の通りです。  
 \(動作確認環境： Windows10 October 2018 Update + Firefox 68.0.2 + 赤福Extended 6.0a6\)  
 ## 動作確認できたもの  
 一部赤福のオプションを変更する必要があるアドオンがあるので以下の説明をご確認ください。  　 
