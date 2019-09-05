@@ -8,15 +8,13 @@
 2019/09/05  
 * [KOSHIAN NG 改 v1.11.2](https://github.com/akoya-tomo/koshian_ng_kai/)  
 * [KOSHIAN リロード拡張 改 v2.3.2](https://github.com/akoya-tomo/koshian_reload_futaba_kai/)  
+* [KOSHIAN カタログマーカー 改 v2.3.0](https://github.com/akoya-tomo/koshian_catalog_marker_kai/)  
 
 2019/08/27  
 * [KOSHIAN 引用をポップアップで表示 改 v1.10.2](https://github.com/akoya-tomo/koshian_popup_quote_kai/)  
 
 2019/08/22  
 * [KOSHIAN delフォームをポップアップで開く 改 v2.5.1](https://github.com/akoya-tomo/koshian_del_kai/)  
-
-2019/08/16  
-* [KOSHIAN カタログマーカー 改 v2.2.1](https://github.com/akoya-tomo/koshian_catalog_marker_kai/)  
 
 2019/08/13  
 * [futaba catalog NG v1.7.4](https://github.com/akoya-tomo/futaba_catalog_NG/)  
