@@ -7,6 +7,7 @@
 ## 更新履歴
 2019/09/11  
 * [KOSHIAN delフォームをポップアップで開く 改 v2.5.2](https://github.com/akoya-tomo/koshian_del_kai/)  
+* [KOSHIAN 返信フォームを固定 改 v1.4.0](https://github.com/akoya-tomo/koshian_float_form_kai/)  
 
 2019/09/06  
 * [futaba thread highlighter K v1.6.6rev25](https://github.com/akoya-tomo/futaba_thread_highlighter_K/)  
@@ -44,9 +45,6 @@
 
 2018/09/26  
 * [futaba move to catalog v1.0.5](https://github.com/akoya-tomo/futaba_move_to_catalog/)  
-
-2018/08/09  
-* [KOSHIAN 返信フォームを固定 改 v1.3.5](https://github.com/akoya-tomo/koshian_float_form_kai/)  
 
 2018/07/26  
 * [futaba form image previewer v0.4.3](https://github.com/akoya-tomo/futaba_form_image_previewer/)  
