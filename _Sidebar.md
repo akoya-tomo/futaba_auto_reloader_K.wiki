@@ -8,6 +8,7 @@
 2019/09/11  
 * [KOSHIAN delフォームをポップアップで開く 改 v2.5.2](https://github.com/akoya-tomo/koshian_del_kai/)  
 * [KOSHIAN 返信フォームを固定 改 v1.4.0](https://github.com/akoya-tomo/koshian_float_form_kai/)  
+* [KOSHIAN 引用メニュー 改 v1.6.2](https://github.com/akoya-tomo/koshian_quote_futaba_kai/)  
 
 2019/09/06  
 * [futaba thread highlighter K v1.6.6rev25](https://github.com/akoya-tomo/futaba_thread_highlighter_K/)  
@@ -31,7 +32,6 @@
 
 2019/07/02  
 * [futaba auto reloader K v1.7.1rev8](https://github.com/akoya-tomo/futaba_auto_reloader_K/)  
-* [KOSHIAN 引用メニュー 改 v1.6.1](https://github.com/akoya-tomo/koshian_quote_futaba_kai/)  
 
 2019/06/25  
 * [赤餡 v2.0.0](https://github.com/akoya-tomo/akaan/)  
