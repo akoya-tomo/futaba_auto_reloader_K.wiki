@@ -5,6 +5,9 @@
 * [お問い合わせ](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#お問い合わせ)
 ### [赤福Extended版との併用について](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki/赤福Extended版との併用について)
 ## 更新履歴
+2019/10/06  
+* [futaba auto reloader K v1.7.1rev9](https://github.com/akoya-tomo/futaba_auto_reloader_K/)  
+
 2019/09/20  
 * [futaba catalog NG v1.7.5](https://github.com/akoya-tomo/futaba_catalog_NG/)  
 
@@ -29,9 +32,6 @@
 
 2019/07/10  
 * [KOSHIAN タブ制御 v0.1.2](https://github.com/akoya-tomo/koshian_tab_controller/)  
-
-2019/07/02  
-* [futaba auto reloader K v1.7.1rev8](https://github.com/akoya-tomo/futaba_auto_reloader_K/)  
 
 2019/06/25  
 * [赤餡 v2.0.0](https://github.com/akoya-tomo/akaan/)  
