@@ -5,8 +5,10 @@
 * [お問い合わせ](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#お問い合わせ)
 ### [赤福Extended版との併用について](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki/赤福Extended版との併用について)
 ## 更新履歴
+2019/10/18  
+* [KOSHIAN 返信フォーム拡張 改 v1.4.6](https://github.com/akoya-tomo/koshian_form_futaba_kai/)  
+
 2019/10/16  
-* [KOSHIAN 返信フォーム拡張 改 v1.4.5](https://github.com/akoya-tomo/koshian_form_futaba_kai/)  
 * [KOSHIAN リロード拡張 改 v2.3.3](https://github.com/akoya-tomo/koshian_reload_futaba_kai/)  
 
 2019/10/06  
