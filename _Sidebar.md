@@ -5,14 +5,17 @@
 * [お問い合わせ](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#お問い合わせ)
 ### [赤福Extended版との併用について](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki/赤福Extended版との併用について)
 ## 更新履歴
+2019/11/11  
+* [KOSHIAN リロード拡張 改 v2.4.0](https://github.com/akoya-tomo/koshian_reload_futaba_kai/)  
+* [KOSHIAN delフォームをポップアップで開く 改 v2.6.0](https://github.com/akoya-tomo/koshian_del_kai/)  
+* [KOSHIAN カタログマーカー 改 v2.4.0](https://github.com/akoya-tomo/koshian_catalog_marker_kai/)  
+* [KOSHIAN カタログの画像をポップアップで表示 改 v1.7.0](https://github.com/akoya-tomo/koshian_image_popuper_kai/)  
+
 2019/11/09  
 * [KOSHIAN NG 改 v1.11.4](https://github.com/akoya-tomo/koshian_ng_kai/)  
 
 2019/11/07  
 * [KOSHIAN 自動リンク生成 改 v1.3.7](https://github.com/akoya-tomo/koshian_autolink_futaba_kai/)  
-
-2019/10/23  
-* [KOSHIAN リロード拡張 改 v2.3.4](https://github.com/akoya-tomo/koshian_reload_futaba_kai/)  
 
 2019/10/18  
 * [KOSHIAN 返信フォーム拡張 改 v1.4.6](https://github.com/akoya-tomo/koshian_form_futaba_kai/)  
@@ -24,15 +27,11 @@
 * [futaba catalog NG v1.7.5](https://github.com/akoya-tomo/futaba_catalog_NG/)  
 
 2019/09/11  
-* [KOSHIAN delフォームをポップアップで開く 改 v2.5.2](https://github.com/akoya-tomo/koshian_del_kai/)  
 * [KOSHIAN 返信フォームを固定 改 v1.4.0](https://github.com/akoya-tomo/koshian_float_form_kai/)  
 * [KOSHIAN 引用メニュー 改 v1.6.2](https://github.com/akoya-tomo/koshian_quote_futaba_kai/)  
 
 2019/09/06  
 * [futaba thread highlighter K v1.6.6rev25](https://github.com/akoya-tomo/futaba_thread_highlighter_K/)  
-
-2019/09/05  
-* [KOSHIAN カタログマーカー 改 v2.3.0](https://github.com/akoya-tomo/koshian_catalog_marker_kai/)  
 
 2019/08/27  
 * [KOSHIAN 引用をポップアップで表示 改 v1.10.2](https://github.com/akoya-tomo/koshian_popup_quote_kai/)  
@@ -42,9 +41,6 @@
 
 2019/06/25  
 * [赤餡 v2.0.0](https://github.com/akoya-tomo/akaan/)  
-
-2019/06/07  
-* [KOSHIAN カタログの画像をポップアップで表示 改 v1.6.3](https://github.com/akoya-tomo/koshian_image_popuper_kai/)  
 
 2019/05/09  
 * [KOSHIAN 画像保存ボタン v1.1.0](https://github.com/akoya-tomo/koshian_image_save_button/)  
