@@ -7,6 +7,7 @@
 ## 更新履歴
 2019/11/13  
 * [KOSHIAN 引用メニュー 改 v1.7.0](https://github.com/akoya-tomo/koshian_quote_futaba_kai/)  
+* [KOSHIAN 引用をポップアップで表示 改 v1.11.0](https://github.com/akoya-tomo/koshian_popup_quote_kai/)  
 
 2019/11/12  
 * [futaba thread highlighter K v1.6.6rev27](https://github.com/akoya-tomo/futaba_thread_highlighter_K/)  
@@ -30,9 +31,6 @@
 
 2019/09/11  
 * [KOSHIAN 返信フォームを固定 改 v1.4.0](https://github.com/akoya-tomo/koshian_float_form_kai/)  
-
-2019/08/27  
-* [KOSHIAN 引用をポップアップで表示 改 v1.10.2](https://github.com/akoya-tomo/koshian_popup_quote_kai/)  
 
 2019/07/10  
 * [KOSHIAN タブ制御 v0.1.2](https://github.com/akoya-tomo/koshian_tab_controller/)  
