@@ -12,10 +12,10 @@
 2019/11/12  
 * [futaba thread highlighter K v1.6.6rev27](https://github.com/akoya-tomo/futaba_thread_highlighter_K/)  
 * [KOSHIAN NG 改 v1.11.5](https://github.com/akoya-tomo/koshian_ng_kai/)  
+* [KOSHIAN delフォームをポップアップで開く 改 v2.7.0](https://github.com/akoya-tomo/koshian_del_kai/)  
 
 2019/11/11  
 * [KOSHIAN リロード拡張 改 v2.4.0](https://github.com/akoya-tomo/koshian_reload_futaba_kai/)  
-* [KOSHIAN delフォームをポップアップで開く 改 v2.6.0](https://github.com/akoya-tomo/koshian_del_kai/)  
 * [KOSHIAN カタログマーカー 改 v2.4.0](https://github.com/akoya-tomo/koshian_catalog_marker_kai/)  
 * [KOSHIAN カタログの画像をポップアップで表示 改 v1.7.1](https://github.com/akoya-tomo/koshian_image_popuper_kai/)  
 * [futaba catalog NG v1.8.0](https://github.com/akoya-tomo/futaba_catalog_NG/)  
