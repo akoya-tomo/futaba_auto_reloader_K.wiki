@@ -7,9 +7,7 @@
 ## 更新履歴
 2019/11/19  
 * [KOSHIAN 引用メニュー 改 v1.7.2](https://github.com/akoya-tomo/koshian_quote_futaba_kai/)  
-
-2019/11/16  
-* [KOSHIAN NG 改 v1.11.6](https://github.com/akoya-tomo/koshian_ng_kai/)  
+* [KOSHIAN NG 改 v1.12.0](https://github.com/akoya-tomo/koshian_ng_kai/)  
 
 2019/11/13  
 * [KOSHIAN 引用をポップアップで表示 改 v1.11.0](https://github.com/akoya-tomo/koshian_popup_quote_kai/)  
