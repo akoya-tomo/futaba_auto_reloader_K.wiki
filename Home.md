@@ -74,7 +74,7 @@ KOSHIANは機能ごとにアドオンが分かれているので、必要な機�
 更新内容はリンク先をご確認ください。  
 　 
 ## お問い合わせ
-  Twitterまたは各リポジトリのIssuesからお気軽にどうぞ。
+  Twitterまたは各リポジトリのIssuesからお気軽にどうぞ。  
   多忙につきお問い合わせへの返信が遅れることがありますのでご了承ください。  
 
   Twitterアカウント [@akoya_tomo](https://twitter.com/akoya_tomo/)  
