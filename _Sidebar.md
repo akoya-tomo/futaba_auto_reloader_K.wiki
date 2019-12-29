@@ -5,11 +5,11 @@
 * [お問い合わせ](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#お問い合わせ)
 ### [赤福Extended版との併用について](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki/赤福Extended版との併用について)
 ## 更新履歴
+2019/12/30  
+* [KOSHIAN カタログの画像をポップアップで表示 改 v1.8.1](https://github.com/akoya-tomo/koshian_image_popuper_kai/)  
+
 2019/12/25  
 * [futaba catalog NG v1.9.0](https://github.com/akoya-tomo/futaba_catalog_NG/)  
-
-2019/12/23  
-* [KOSHIAN カタログの画像をポップアップで表示 改 v1.8.0](https://github.com/akoya-tomo/koshian_image_popuper_kai/)  
 
 2019/12/10  
 * [KOSHIAN NG 改 v1.12.2](https://github.com/akoya-tomo/koshian_ng_kai/)  
