@@ -8,6 +8,7 @@
 2020/03/03  
 * [KOSHIAN リロード拡張 改 v2.6.0](https://github.com/akoya-tomo/koshian_reload_futaba_kai/)  
 * [futaba catalog NG v1.9.1](https://github.com/akoya-tomo/futaba_catalog_NG/)  
+* [futaba thread highlighter K v1.6.6rev28](https://github.com/akoya-tomo/futaba_thread_highlighter_K/)  
 
 2020/02/27  
 * [KOSHIAN カタログの画像をポップアップで表示 改 v1.9.0](https://github.com/akoya-tomo/koshian_image_popuper_kai/)  
@@ -31,9 +32,6 @@
 
 2019/11/13  
 * [KOSHIAN カタログマーカー 改 v2.5.0](https://github.com/akoya-tomo/koshian_catalog_marker_kai/)  
-
-2019/11/12  
-* [futaba thread highlighter K v1.6.6rev27](https://github.com/akoya-tomo/futaba_thread_highlighter_K/)  
 
 2019/11/07  
 * [KOSHIAN 自動リンク生成 改 v1.3.7](https://github.com/akoya-tomo/koshian_autolink_futaba_kai/)  
