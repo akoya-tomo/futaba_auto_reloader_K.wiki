@@ -3,7 +3,7 @@
 * [ふたば支援ユーザースクリプト](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#-ふたば支援ユーザースクリプト)
 * [注意事項](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#注意事項)
 * [お問い合わせ](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#お問い合わせ)
-### [赤福Extended版との併用について](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki/赤福Extended版との併用について)
+#### [赤福Extended版との併用について](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki/赤福Extended版との併用について)
 ## 更新履歴
 2020/03/03  
 * [KOSHIAN リロード拡張 改 v2.6.0](https://github.com/akoya-tomo/koshian_reload_futaba_kai/)  
