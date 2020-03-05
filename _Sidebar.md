@@ -7,6 +7,7 @@
 ## 更新履歴
 2020/03/05  
 * [futaba auto reloader K v1.7.1rev10](https://github.com/akoya-tomo/futaba_auto_reloader_K/)  
+* [赤餡 v2.2.0](https://github.com/akoya-tomo/akaan/)  
 
 2020/03/03  
 * [KOSHIAN リロード拡張 改 v2.6.0](https://github.com/akoya-tomo/koshian_reload_futaba_kai/)  
@@ -26,9 +27,6 @@
 
 2019/12/10  
 * [KOSHIAN NG 改 v1.12.2](https://github.com/akoya-tomo/koshian_ng_kai/)  
-
-2019/12/07  
-* [赤餡 v2.1.0](https://github.com/akoya-tomo/akaan/)  
 
 2019/12/02  
 * [KOSHIAN 引用をポップアップで表示 改 v1.11.2](https://github.com/akoya-tomo/koshian_popup_quote_kai/)  
