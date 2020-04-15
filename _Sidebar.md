@@ -7,7 +7,7 @@
 ## 更新履歴
 2020/04/15  
 * [KOSHIAN リロード拡張 改 v2.6.3](https://github.com/akoya-tomo/koshian_reload_futaba_kai/)  
-* [赤餡 v2.2.2](https://github.com/akoya-tomo/akaan/)  
+* [赤餡 v2.2.3](https://github.com/akoya-tomo/akaan/)  
 
 2020/04/12  
 * [KOSHIAN カタログマーカー 改 v2.5.1](https://github.com/akoya-tomo/koshian_catalog_marker_kai/)  
