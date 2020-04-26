@@ -7,6 +7,7 @@
 ## 更新履歴
 2020/04/26  
 * [KOSHIAN カタログの画像をポップアップで表示 改 v1.9.5](https://github.com/akoya-tomo/koshian_image_popuper_kai/)  
+* [KOSHIAN NG 改 v1.12.3](https://github.com/akoya-tomo/koshian_ng_kai/)  
 
 2020/04/16  
 * [futaba thread highlighter K v1.6.6rev30](https://github.com/akoya-tomo/futaba_thread_highlighter_K/)  
@@ -34,9 +35,6 @@
 * [KOSHIAN 引用メニュー 改 v1.8.0](https://github.com/akoya-tomo/koshian_quote_futaba_kai/)  
 * [KOSHIAN 返信フォームを固定 改 v1.5.0](https://github.com/akoya-tomo/koshian_float_form_kai/)  
 * [KOSHIAN 画像保存ボタン v1.1.1](https://github.com/akoya-tomo/koshian_image_save_button/)  
-
-2019/12/10  
-* [KOSHIAN NG 改 v1.12.2](https://github.com/akoya-tomo/koshian_ng_kai/)  
 
 2019/11/07  
 * [KOSHIAN 自動リンク生成 改 v1.3.7](https://github.com/akoya-tomo/koshian_autolink_futaba_kai/)  
