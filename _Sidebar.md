@@ -5,6 +5,9 @@
 * [お問い合わせ](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#お問い合わせ)
 #### [赤福Extended版との併用について](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki/赤福Extended版との併用について)
 ## 更新履歴
+2020/05/28  
+* [赤餡 v2.2.4](https://github.com/akoya-tomo/akaan/)  
+
 2020/05/25  
 * [KOSHIAN delフォームをポップアップで開く 改 v2.9.1](https://github.com/akoya-tomo/koshian_del_kai/)  
 
@@ -20,7 +23,6 @@
 
 2020/04/15  
 * [KOSHIAN リロード拡張 改 v2.6.3](https://github.com/akoya-tomo/koshian_reload_futaba_kai/)  
-* [赤餡 v2.2.3](https://github.com/akoya-tomo/akaan/)  
 
 2020/04/05  
 * [KOSHIAN 引用をポップアップで表示 改 v1.11.4](https://github.com/akoya-tomo/koshian_popup_quote_kai/)  
