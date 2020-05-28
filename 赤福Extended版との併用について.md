@@ -6,7 +6,7 @@
   カタログの画像ポップアップで動画再生したいときに。
   - 赤福のオプション「カタログ1 → ズーム」は無効にすること。  
 * [**KOSHIAN delフォームをポップアップで開く 改**](https://github.com/akoya-tomo/koshian_del_kai/)  
-  カタログからdel送信とスレNGをワンクリックでしたいときに。  
+  del送信と同時にスレやレスをNGにしたいときに。  
   - 赤福のオプション「リンク → delフォームをインラインで開く」は無効にすること。  
 * [**KOSHIAN NG 改**](https://github.com/akoya-tomo/koshian_ng_kai/)  
   レス送信モードでレスをNGにして非表示にしたいときに。
