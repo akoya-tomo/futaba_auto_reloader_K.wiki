@@ -5,6 +5,9 @@
 * [お問い合わせ](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#お問い合わせ)
 #### [赤福Extended版との併用について](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki/赤福Extended版との併用について)
 ## 更新履歴
+2020/06/10  
+* [futaba form image previewer v0.4.4](https://github.com/akoya-tomo/futaba_form_image_previewer/)  
+
 2020/05/28  
 * [赤餡 v2.2.4](https://github.com/akoya-tomo/akaan/)  
 
@@ -49,9 +52,6 @@
 
 2018/09/26  
 * [futaba move to catalog v1.0.5](https://github.com/akoya-tomo/futaba_move_to_catalog/)  
-
-2018/07/26  
-* [futaba form image previewer v0.4.3](https://github.com/akoya-tomo/futaba_form_image_previewer/)  
 
 2018/04/02  
 * [futaba lightbox （KOSHIAN暫定対応）](https://github.com/akoya-tomo/futaba_lightbox/)  
