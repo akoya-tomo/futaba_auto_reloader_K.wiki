@@ -35,11 +35,12 @@ KOSHIANは機能ごとにアドオンが分かれているので、必要な機�
 * [~~Move　to　an　already　opened　tab　kai~~](https://github.com/akoya-tomo/move_to_an_already_opened_tab_kai#-move-to-an-already-opened-tab-kai) － 既に開いている同じタブへ移動  
 → より高機能な[**Duplicate Tabs Closer**](https://addons.mozilla.org/ja/firefox/addon/duplicate-tabs-closer/)と、ふたば限定で新しいタブを開かずに移動できる[**KOSHIAN タブ制御**](https://github.com/akoya-tomo/koshian_tab_controller#-koshian-タブ制御)がおすすめです。  
   - 修正：Firefox起動時に複数のタブが存在すると閉じることがある問題  
+* [**KOSHIAN メール欄を表示 改**](https://github.com/akoya-tomo/koshian_show_mail_kai#-koshian-メール欄を表示-改) － メール欄を表示します    
+  - 修正：ふたば標準のリロードの仕様変更に対応  
 
-なお、現在AMOで公開されていて改変版が無いオリジナルのKOSHIANは下の二つになります。  
+なお、現在AMOで公開されていて改変版が無いオリジナルのKOSHIANは下の一つになります。  
 上の改変版と併用することが出来ます。
 
-* [**KOSHIAN メール欄を表示**](https://addons.mozilla.org/ja/firefox/addon/koshian-show-mail/) － メール欄を表示します  
 * [**KOSHIAN 連投抑制**](https://addons.mozilla.org/ja/firefox/addon/koshian-%E9%80%A3%E6%8A%95%E6%8A%91%E5%88%B6/) － 連投を抑制します  
 
 下のアドオンは自作ですが、他のKOSHIANと連携しているのでKOSHIANの名前で公開しています。  
