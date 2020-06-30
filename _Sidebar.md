@@ -5,6 +5,9 @@
 * [お問い合わせ](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#お問い合わせ)
 #### [赤福Extended版との併用について](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki/赤福Extended版との併用について)
 ## 更新履歴
+2020/06/30  
+* [KOSHIAN メール欄を表示 改 v1.0.0](https://github.com/akoya-tomo/koshian_show_mail_kai/)  
+
 2020/06/10  
 * [futaba form image previewer v0.4.4](https://github.com/akoya-tomo/futaba_form_image_previewer/)  
 
