@@ -7,9 +7,7 @@
 ## 更新履歴
 2020/10/04  
 * [KOSHIAN delフォームをポップアップで開く 改 v2.9.2](https://github.com/akoya-tomo/koshian_del_kai/)  
-
-2020/08/03  
-* [KOSHIAN NG 改 v1.13.0](https://github.com/akoya-tomo/koshian_ng_kai/)  
+* [KOSHIAN NG 改 v1.13.1](https://github.com/akoya-tomo/koshian_ng_kai/)  
 
 2020/06/30  
 * [KOSHIAN メール欄を表示 改 v1.0.0](https://github.com/akoya-tomo/koshian_show_mail_kai/)  
