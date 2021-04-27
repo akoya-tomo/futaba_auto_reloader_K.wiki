@@ -5,6 +5,9 @@
 * [お問い合わせ](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#お問い合わせ)
 #### [赤福Extended版との併用について](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki/赤福Extended版との併用について)
 ## 更新履歴
+2021/04/27  
+* [KOSHIAN カタログマーカー 改 v2.6.0](https://github.com/akoya-tomo/koshian_catalog_marker_kai/)  
+
 2021/04/13  
 * [KOSHIAN リロード拡張 改 v2.7.0](https://github.com/akoya-tomo/koshian_reload_futaba_kai/)  
 
@@ -26,9 +29,6 @@
 
 2020/05/28  
 * [赤餡 v2.2.4](https://github.com/akoya-tomo/akaan/)  
-
-2020/05/23  
-* [KOSHIAN カタログマーカー 改 v2.5.2](https://github.com/akoya-tomo/koshian_catalog_marker_kai/)  
 
 2020/04/26  
 * [KOSHIAN カタログの画像をポップアップで表示 改 v1.9.5](https://github.com/akoya-tomo/koshian_image_popuper_kai/)  
