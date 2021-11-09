@@ -53,11 +53,11 @@ KOSHIANは機能ごとにアドオンが分かれているので、必要な機�
 #### 汎用（一部のアドオンを除く）
 * [**futaba auto reloader K**](https://greasyfork.org/ja/scripts/36235-futaba-auto-reloader-k) \(GreasyFork\) - スレを自動更新し、新着レス数やスレ消滅をタブに表示  
 * [**futaba thread highlighter K**](https://greasyfork.org/ja/scripts/36639-futaba-thread-highlighter-k) \(GreasyFork\) - カタログで検索ワードや既読スレをピックアップ  
-* [**futaba form image previewer**](https://greasyfork.org/ja/scripts/36659-futaba-form-image-previewer) \(GreasyFork\) - 返信フォームに添付ファイルのプレビューとドロップエリアとクリアボタンを追加  
 * [**futaba catalog NG**](https://greasyfork.org/ja/scripts/37565-futaba-catalog-ng) \(GreasyFork\) - カタログにNGワードやNG画像機能を追加  
-* [**futaba move to catalog**](https://greasyfork.org/ja/scripts/36988-futaba-move-to-catalog) \(GreasyFork\) - ダブルクリックでスレとカタログ間を移動  
 * [**futaba favicon changer**](https://greasyfork.org/ja/scripts/39342-futaba-favicon-changer) \(GreasyFork\) - ファビコンをスレ画像に変更  
 * [**futaba quick post**](https://greasyfork.org/ja/scripts/38262-futaba-quick-post) \(GreasyFork\) - shift + enterキーでレス送信    
+* [~~futaba form image previewer~~](https://github.com/akoya-tomo/futaba_form_image_previewer) \(開発終了\) - 返信フォームに添付ファイルのプレビューとドロップエリアとクリアボタンを追加  
+* [~~futaba move to catalog~~](https://github.com/akoya-tomo/futaba_move_to_catalog) \(開発終了\) - ダブルクリックでスレとカタログ間を移動  
 #### ふたクロ専用
 * [**futaba new res counter**](https://greasyfork.org/ja/scripts/37021-futaba-new-res-counter) \(GreasyFork\)　- LIVE中のタブに新着レス数やスレ消滅を表示  
 #### KOSHIAN暫定対応
@@ -70,7 +70,7 @@ KOSHIANは機能ごとにアドオンが分かれているので、必要な機�
 * GitHub上にオリジナル版のリポジトリが無く、またオリジナル版との混同を避けるため、改変したアドオンには区別がつくように名称に「改」「kai」を付けています。  
   
 ## 更新履歴  
-右のサイドバーに各ソフトの最終更新日が降順で記載されています。  
+サイドバーに各ソフトの最終更新日が降順で記載されています。  
 更新内容はリンク先をご確認ください。  
 　 
 ## お問い合わせ
