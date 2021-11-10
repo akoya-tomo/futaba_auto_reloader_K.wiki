@@ -5,6 +5,9 @@
 * [お問い合わせ](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#お問い合わせ)
 #### [赤福Extended版との併用について](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki/赤福Extended版との併用について)
 ## 更新履歴
+2021/11/10  
+* [futaba new res counter v1.1.0](https://github.com/akoya-tomo/futaba_new_res_counter/)  
+
 2021/04/28  
 * [KOSHIAN カタログマーカー 改 v2.6.1](https://github.com/akoya-tomo/koshian_catalog_marker_kai/)  
 
@@ -62,9 +65,6 @@
 2018/03/24  
 * [futaba favicon changer v1.0.1](https://github.com/akoya-tomo/futaba_favicon_changer/)  
 * [futaba quick post v1.0.3](https://github.com/akoya-tomo/futaba_quick_post/)  
-
-2018/01/04  
-* [futaba new res counter v1.0.0](https://github.com/akoya-tomo/futaba_new_res_counter/)  
 
 2017/12/15
 * [Move to an already opened tab kai v1.0.0](https://github.com/akoya-tomo/move_to_an_already_opened_tab_kai/)
