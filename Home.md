@@ -26,7 +26,7 @@ KOSHIANは機能ごとにアドオンが分かれているので、必要な機�
 * [**KOSHIAN 返信フォーム拡張 改**](https://github.com/akoya-tomo/koshian_form_futaba_kai#-koshian-%E8%BF%94%E4%BF%A1%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E6%8B%A1%E5%BC%B5-%E6%94%B9) － 返信した後のページのリロードを抑制  
   - 追加：添付ファイルの[貼り付け][クリア]ボタン、プレビュー、ドロップエリア追加・返信時に状態やエラーメッセージを表示  
   - 修正：返信後に添付ファイルがクリアされない問題  
-* [**KOSHIAN 自動リンク生成 改**](https://github.com/akoya-tomo/koshian_autolink_futaba_kai#-koshian-自動リンク生成-改) － URLや塩のファイル名からリンクを作成  
+* [**KOSHIAN 自動リンク生成 改**](https://github.com/akoya-tomo/koshian_autolink_futaba_kai#-koshian-自動リンク生成-改) － URLやあぷ・あぷ小のファイル名からリンクを作成  
   - 追加：YouTubeのプレビューの横幅を設定・引用された塩のファイル名をリンク作成しない    
 * [**KOSHIAN NG 改**](https://github.com/akoya-tomo/koshian_ng_kai#-koshian-ng-改) － NGワードを表示しないようにする  
   - 追加：判定範囲にメール欄などを追加・NGワードの「大文字/小文字を区別しない」設定・ツールバーボタンからNGワードを登録・簡易サムネ画像NG・IDが表示されたレスを隠す  
