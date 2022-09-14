@@ -62,7 +62,7 @@ KOSHIANは機能ごとにアドオンが分かれているので、必要な機�
 * [**futaba new res counter**](https://greasyfork.org/ja/scripts/37021-futaba-new-res-counter) \(GreasyFork\)　- LIVE中のタブに新着レス数やスレ消滅を表示  
 #### KOSHIAN暫定対応
 * [~~futaba lightbox~~](https://github.com/akoya-tomo/futaba_lightbox#%E3%81%AA%E3%81%AB%E3%82%B3%E3%83%AC)　- ふたば☆ちゃんねるの画像をギャラリー風に表示  
-  - オリジナル版の[**futaba lightbox**](https://github.com/himuro-majika/futaba_lightbox)がv1.2.6でKOSHIANでも動作するようになったのでこちらをご利用ください。  
+  - オリジナル版の[**futaba lightbox**](https://greasyfork.org/ja/scripts/435787-futaba-lightbox)がv1.2.6でKOSHIANでも動作するようになったのでこちらをご利用ください。  
 　 
 ## 注意事項
 * 2018年3月31日以前にインストールされたKOSHIAN改変版はアドオンの自動更新が有効になっていない場合があります。最新バージョンに自動更新されていない場合はお手数ですが手動で最新バージョンを上書きでインストールして下さい。（設定は残るので再設定は不要です）  
