@@ -5,11 +5,11 @@
 * [お問い合わせ](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki#お問い合わせ)
 #### [赤福Extended版との併用について](https://github.com/akoya-tomo/futaba_auto_reloader_K/wiki/赤福Extended版との併用について)
 ## 更新履歴
+2022/09/27  
+* [futaba catalog NG v1.9.3](https://github.com/akoya-tomo/futaba_catalog_NG/)  
+
 2022/09/14  
 * [futaba auto reloader K v1.9.0.0](https://github.com/akoya-tomo/futaba_auto_reloader_K/)  
-
-2022/09/13  
-* [futaba catalog NG v1.9.2](https://github.com/akoya-tomo/futaba_catalog_NG/)  
 
 2022/01/13  
 * [KOSHIAN 自動リンク生成 改 v1.4.0](https://github.com/akoya-tomo/koshian_autolink_futaba_kai/)  
