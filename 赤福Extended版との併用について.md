@@ -33,7 +33,7 @@
 * **KOSHIAN 画像保存ボタン**
 * **futaba quick post**
 * **futaba favicon changer**
-* **futaba form image previewer**  
+* ~~**futaba form image previewer**~~  
 
 ## 赤餡に実装されていて不要なもの
-* **futaba move to catalog**
+* ~~**futaba move to catalog**~~
